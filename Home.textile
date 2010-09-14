@@ -28,22 +28,17 @@ h2. Features
 * "LDB":http://github.com/tekkub/libdatabroker-1-1/wikis quick open/close button
 * Profile management for display settings
 
-h2. "Current Version: 0.12.2":http://github.com/Jiyambi/WoW-Pro-Guides/downloads
+h2. "Current Version: 1.0.0 - Release":http://github.com/Jiyambi/WoW-Pro-Guides/downloads
 
 *Bug Fixes:*
 
-    * Arrow resetting mid-step
-    * "total" variable in guide list and titlebar misbehaving
-    * partial completes listed full quest objectives
-    * New Guide dialog now correctly disappears
-    * Added "Reset Guide" button to new guide dialog
-    * Current guide pane now defaults to current position in guide
-    * set hearth steps will display the correct icon
-    * combat lock-down instituted
-    * savedvariables now actually save, for all display settings and mini map
-
-
-*New Features:*
-
-    * profiles system added via Ace3
-    * enable/disable system moved to Ace3
+    * Core addon and module are now independent
+    * Core addon libraries now load correctly (can be loaded without errors if no TomTom)
+    * Quest tracking text will no longer sometimes remain after the guide has moved on from that quest
+    * Quest tracking objectives will now update while in combat. However the main guide will wait until after combat to update.
+    * The LUA error caused on start up with some guide files should no longer occur - this had to do with a error in the optional quest code.
+    * The Profiles option pane will no longer conflict with other addons - it has been renamed "WoW-Pro Profiles"
+    * Guide now checks your zone on load, as well as when entering a new zone
+    * Steps should no longer get "stuck" - this was due to an error in the loop skipping optional and hidden unsticky steps.
+    * Waypoints will now correctly reset when steps are completed while in combat.
+    * Getting a flight point will no longer cause a LUA error.
