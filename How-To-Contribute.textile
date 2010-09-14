@@ -39,3 +39,40 @@ p(. First, you'll need to find the section you want to work on in the addon file
 p(. It is probably easiest to edit guides with WoW running in windowed mode. This is a mode for WoW that you can get to through your video options in game. I usually have one browser window open with a tab for the written guide and a tab or two for WoWhead, my Notepad++ window, and WoW all running at once, and alt+tab between them.
 
 Now you should be ready to start editing!
+
+h1. III. Syntax
+
+As you write or revise a guide, the most important thing to realize is that the WoW-Pro addon works in steps rather than paragraphs. This can sometimes make it a little difficult to translate "paper" guides into addon form. Follow the formatting guidelines below if you get confused.
+
+Most of the time you will be revising a guide already in place. However, if you want to create a new guide, you'll need to start off by inputting the following code:
+<pre><code>WoWPro_Leveling:RegisterGuide("HosBar1221", "The Barrens", "Hosho", "12", "21", "JamSto2122", "Horde", function()
+return [[
+
+INSERT GUIDE HERE
+]]
+end)</code></pre>
+This will of course have to be modified to accommodate the guide you're writing. The different portions of the register guide function are:
+
+# *The function*
+The actual name of the function we are calling is changing from WoWPro:RegisterGuide to WoWPro_Leveling:RegisterGuide.
+# *The Guide ID*
+The next section, "HosBar1221" in the example, is the Guide ID (or GID). This was implemented as a means to give guides a unique ID since zones and authors and level ranges separately might overlap. The GID consists of:
+ ** The first three letters of the author's name (Hos for Hosho in this case)
+ ** The first three letters of the guide zone (Bar for Barrens in this case)
+ ** The level range in double digits (1221 for 12-21 in this case. If the level is single digits, add a 0 (01 for 1, for example)
+# *The zone*
+Pretty self explanatory. "The Barrens" in the example.
+# *The author*
+Again pretty simple. "Hosho" in the example.
+# *Starting level*
+The level (in double digits) that the guide starts at. "12" in the example.
+# *End level*
+The level (in double digits) that the guide ends on. "21" in the example
+# *Next GID*
+See GID above for an explanation of how this ID code works. This is the ID code for the next guide in sequence. In this case, the guide will automatically load Jame's Horde Leveling Guide for Stonetalon Mountains, level 21 ("JamSto2122").<br>
+# *Faction*
+The faction the guide is intended for. Can be Horde, Alliance, or Neutral.
+
+The file should be saved as a .lua file with the name formatted like:
+<pre><code>SectionCode_BeginningLevel_EndingLevel_Author_Zone.lua</code></pre>
+Each step in a guide must fall under one of the following types. Each step must also have it's own line in the guide. You can separate them with blank lines (this can really help readability for people revising the guide), but make sure that those lines have NOTHING on them. It will keep the guide from loading if they have anything other than the following types of steps.
