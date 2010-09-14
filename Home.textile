@@ -1,4 +1,4 @@
-WoW-Pro's team is working on our very own addon! Though the initial use will be primarily for leveling guides, the addon will eventually encompass many of the guides which appear on this site.
+WoW-Pro's team is working on our very own addon! Though the initial use will be primarily for leveling guides, the addon will eventually encompass many of the guides which appear on the site.
 
 This does mean we are no longer supporting or updating the old, Tour Guide based guide. In addition, we will only be providing limited support for the old guide files, since most of them will become obsolete when Cataclysm is released (Outland and possibly Northrend being notable exceptions).
 
