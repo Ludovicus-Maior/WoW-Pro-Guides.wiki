@@ -27,7 +27,7 @@ h2. Features
 * "LDB":http://github.com/tekkub/libdatabroker-1-1/wikis quick open/close button
 * Profile management for display settings
 
-h2. "Current Version: 0.12.1":http://github.com/Jiyambi/WoW-Pro-Guides/downloads
+h2. "Current Version: 0.12.2":http://github.com/Jiyambi/WoW-Pro-Guides/downloads
 
 *Bug Fixes:*
 
