@@ -61,7 +61,7 @@ The next section, "HosBar1221" in the example, is the Guide ID (or GID). This wa
  ** The first three letters of the guide zone (Bar for Barrens in this case)
  ** The level range in double digits (1221 for 12-21 in this case. If the level is single digits, add a 0 (01 for 1, for example)
 # *The zone*
-Pretty self explanatory. "The Barrens" in the example.
+Pretty self explanatory. "The Barrens" in the example.  This can be any text you like, and will display under the "Zone" heading in the Leveling-Guide List.
 # *The author*
 Again pretty simple. "Hosho" in the example.
 # *Starting level*
