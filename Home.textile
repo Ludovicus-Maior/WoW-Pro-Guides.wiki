@@ -29,7 +29,7 @@ h2. Features
 * Profile management for display settings
 * Supports step skipping (the guide knows the difference between a skipped step and a completed step)
 
-h2. "Current Version: 1.2.0 - Release":http://github.com/downloads/Jiyambi/WoW-Pro-Guides/WoWPro%20v1.2.1.zip
+h2. "Current Version: 1.2.1 - Release":http://github.com/downloads/Jiyambi/WoW-Pro-Guides/WoWPro%20v1.2.1.zip
 
 *New Features*
 
