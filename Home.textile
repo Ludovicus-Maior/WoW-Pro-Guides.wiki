@@ -28,38 +28,21 @@ h2. Features
 * "LDB":http://github.com/tekkub/libdatabroker-1-1/wikis quick open/close button
 * Profile management for display settings
 
-h2. "Current Version: 1.1.0 - Release":http://github.com/Jiyambi/WoW-Pro-Guides/downloads
+h2. "Current Version: 1.1.0 - Release":http://github.com/downloads/Jiyambi/WoW-Pro-Guides/WoWPro%20v1.2.0.zip
 
 *New Features*
 
-    * Improved resize customization and logic
-    * Guides can be named with parentheses or dashes to improve ease of recognition. Example: Terokkar Forest - Scryer
-    * Titlebar and "As you go:" text can now be customized
-    * Font is now previewed within the font selection menu
-    * Option to always load next guide on guide completion
-    * Ability to set the anchor point for the guide window
-    * Ability to make coordinates visible in note text
-    * About/Help sections
-    * Auto-fetch POI coordinates and Use items from Blizzard!
-    * Localizations for zone names
-    * New right-click menu for steps! Your can:
-    ** Share quest
-    ** Re-map coordinates
-    ** Make a step sticky (save for later!)
-    ** Un-sticky a sticky quest
+    * Coordinates now pull from Lightheaded if it's installed and the coordinates aren't provided in the guide
+    * Manual resizing is now smooth and pretty. Thanks a ton, Silvann!
+    * When a step is completed in combat, it is checked off so that it's clear it is completed. Update will happen when exiting combat.
+    * When a quest objective is completed, a (C) is placed next to it in the quest tracking text.
+    * Logic is now in place for step skipping and dependencies! Guide coders: Please use |PRE| followed by the prerequisite's quest ID for any and all quests with prerequisites! Users, you can left click a step's checkbox to skip it - right clicking marks it complete manually.
+    * New tag for C (complete) type steps - add |NC| on the end for non-combat quests, this turns the icon from the crossed swords into a gear to represent the lack of combat in the step.
+    * Multiple quest objectives can be added to a single step using the |QO| tag, just use a ; semicolon in between them.
+    * Many guides have been updated. You may want to reset the guide you are on to avoid version conflicts.
 
 *Bug Fixes:*
 
-    * Many guide-specific bug fixes
-    * Guide frame will now correctly remain anchored after logout
-    * Waypoints will now update correctly in combat
-    * Quests with no objectives should no longer cause an error message
-    * Death Knight guide should now be chosen automatically when logging in with a new Death Knight.
-    * The Nil Guide (no guide loaded) should no longer cause errors
-    * Repeatable looting steps (such as those in Hellfire Peninsula's demon gates quest) should work as intended now
-    * Loot tags should now behave correctly (apparently when WoW tells you that you've received loot, you actually HAVEN'T. Awesome.)
-    * No more errors if no QID is provided in a step
-    * Improvement in handling of optional steps:
-    ** Optional steps with loot requirements no longer complete incorrectly
-    ** Steps marked optional with no loot or |PRE| tag will show up IF you have that quest in your log
-    ** Optional steps now have a "(optional)" after their name in the current guide window.
+    * Guide window will no longer move off the screen when minimized.
+    * Night Elf starter guide will no longer cause weird issues on initial load up
+    * Errors should no longer be thrown when dealing with partial quest completion steps.
