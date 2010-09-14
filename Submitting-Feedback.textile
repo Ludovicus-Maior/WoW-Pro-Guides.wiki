@@ -1,6 +1,8 @@
 **All bugs should be submitted to "GitHub":http://github.com/Jiyambi/WoW-Pro-Guides/issues/.**
 
-Please look over the list first to make sure your issue isn't listed.
+Please look over the list first to make sure your issue isn't listed. 
+
+If your issue or suggestion *is* listed, you can vote for it by clicking the small triangle in the lower left-hand corner of the line your issue is on.
 
 h2. Important info you should include
 
