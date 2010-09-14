@@ -76,3 +76,73 @@ The faction the guide is intended for. Can be Horde, Alliance, or Neutral.
 The file should be saved as a .lua file with the name formatted like:
 <pre><code>SectionCode_BeginningLevel_EndingLevel_Author_Zone.lua</code></pre>
 Each step in a guide must fall under one of the following types. Each step must also have it's own line in the guide. You can separate them with blank lines (this can really help readability for people revising the guide), but make sure that those lines have NOTHING on them. It will keep the guide from loading if they have anything other than the following types of steps.
+
+
+h2. Steps
+
+h3. A - Quest Accept
+
+*Example:*
+<pre><code>A Wanted: Dreadtalon |QID|12091|N|From the Wanted Poster just outside the door.|</code></pre>
+
+Use this every time you direct the player to accept a step.
+
+h3. C - Quest Complete
+
+*Example:*
+<pre><code>C Blood Oath of the Horde |QID|11983|N|Talk to the Taunka'le Refugees and go through the text until you complete the quest.|</code></pre>
+
+Use this when the player is completing all of the steps of a quest at once. If you are planning to split up the quest complete steps, you'll need to use a note or kill step instead with quest objective tags on it.
+
+h3. T - Quest Turn-in
+
+*Example:*
+<pre><code>T The Flesh-Bound Tome |QID|12057|N|Back at Agmar's Hammer.|</code></pre>
+
+Use this every time you direct the player to turn in a step.
+
+h3. R - Run
+F - Fly
+b - Boat/Zeppelin
+H - Hearth
+
+*Example:*
+<pre><code>H Warsong Hold |QID|11686|U|6948|</code></pre>
+
+These steps are all really variations on the same type - a location change. The step auto-completes when the subzone or zone name matches the specified one (in the example above, the step would complete when the character enters Warsong Hold). Hearth steps will automatically provide a use button with the hearth stone on it.
+
+h3. h - Set Hearth
+
+*Example:*
+<pre><code>h Warsong Hold |QID|11598|N|(41.9,54.5)|</code></pre>
+
+Make sure to spell the town's name exactly correctly, or it won't auto complete correctly. Auto-completes on the message "TOWNNAME is now your home." 
+
+h3. f - Get Flight Point
+
+*Example:*
+<pre><code>f Moa'ki Harbor|QID|11585|N|(48.5,74)|Z|Dragonblight|</code></pre>
+
+Most of the time a flight point is fairly easy to spot, but occasionally they can be a bit out of the way. In these cases, use this step to ensure the player finds it.
+
+h3. K - Kill
+
+*Example:*
+<pre><code>K Fjord Crows |QID|11227|L|33238 5|N|Until you have 5 Crow meat.|</code></pre>
+
+Whenever possible add a loot or quest objective tag so that this step will auto-complete. Remember that you can use sticky steps (explained below) for times when a quest or step is completed over time as opposed to right away.
+
+h3. N - Note
+
+*Example:*
+<pre><code>N Burn The Kur Drakkar |QID|11656|QO|The Kur Drakkar destroyed: 1/1|U|34830|N|To the north, just next to The Serpent's Maw.|</code></pre>
+
+Note steps are used when none of the above steps fit, always try to add some kind of tag to allow this to auto-complete. Use these as sparingly as possible, as the user won't get a visual cue on what to do.
+
+h3. B - Buy
+U - Use
+
+*Example:*
+<pre><code>B Fresh Pound of Flesh |QID|11309|L|33612|N|Anton patrols along the road between New Agamand and the Ancient Lift. If he's dead, he respawns at (53,74).|</code></pre>
+
+I find these two to be mostly cosmetic as you can do the same job using a Note step with a Loot and Use tag.
