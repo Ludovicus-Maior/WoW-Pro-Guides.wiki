@@ -169,9 +169,9 @@ h3. |O| - Optional
 
 This tag makes the step optional and will only show if the player has the quest in their quest log. Use this on an Accept step with a Use tag and it will only show if the player has the item in their bags, useful for quests that come from items. You can also use the |PRE| tag with it to only display the objective if the quest with the QID listed in the |PRE| tag has been completed.
 
-h3. |PRE|Quest Name| - Prerequisite
+h3. |PRE|####| - Prerequisite
 
-This is used with the Optional tag to only show the step if the player has *turned in* the quest used in this tag. Use this only on Accept steps.
+This is used with the Optional tag to only show the step if the player has *turned in* the quest with the ID used in this tag. Use this only on Accept steps.
 
 h3. |L|####| - Loot
 
