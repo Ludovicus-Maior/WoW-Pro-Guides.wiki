@@ -24,4 +24,4 @@ h2. Collaborators: Using Labels
 
 h2. Collaborators: Closing Issues
 
-If you are reasonably sure an issue has been fixed *in the "release version":http://github.com/Jiyambi/WoW-Pro-Guides/downloads * then you may close out a ticket. Go ahead and leave it open but with the Closed label if you aren't sure.
+If you are reasonably sure an issue has been fixed *in the "release version":http://github.com/Jiyambi/WoW-Pro-Guides/downloads* then you may close out a ticket. Go ahead and leave it open but with the Closed label if you aren't sure.
