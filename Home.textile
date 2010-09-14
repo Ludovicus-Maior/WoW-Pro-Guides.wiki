@@ -4,7 +4,7 @@ This does mean we are no longer supporting or updating the old, Tour Guide based
 
 "Current Version: 0.12.1":http://github.com/Jiyambi/WoW-Pro-Guides/downloads
 
-Bug Fixes:
+*Bug Fixes:*
 
     * Arrow reseting mid-step
     * "total" variable in guide list and titlebar misbehaving
@@ -16,7 +16,7 @@ Bug Fixes:
     * combat lockdown instituted
 
 
-New Features:
+*New Features:*
 
     * profiles system added via Ace3
     * enable/disable system moved to Ace3
