@@ -2,7 +2,31 @@ WoW-Pro's team is working on our very own addon! Though the initial use will be 
 
 This does mean we are no longer supporting or updating the old, Tour Guide based guide. In addition, we will only be providing limited support for the old guide files, since most of them will become obsolete when Cataclysm is released (Outland and possibly Northrend being notable exceptions).
 
-*"Current Version: 0.12.1":http://github.com/Jiyambi/WoW-Pro-Guides/downloads*
+
+h2. Features
+
+* Automatic detection of objective completion
+** Detect quest accept, completion and turnin
+** Detect travel (in any form)
+** Detection of flight point discovery
+** Detection of Hearth point change
+** Conditionals based on player's class, race, completed quests, and item possession
+* Completely cusomizable frame:
+** Size can be changed to display many steps or only one
+** Step explanations can be displayed always or only show on hover over
+** Text can be customized: font, color, and size can be changed
+** Spacing and padding of the guide window can be customized.
+** Border and background texture can be changed or removed
+** Background color can be changed
+** Titlebar displaying zone and progress can be removed
+* Integrated quest tracker (can be disabled if desired)
+* Integrated quest item buttons
+* Easily accessed view of entire guide
+* Sortable guide lists
+* Automatic mapping of coordinates with "TomTom":http://www.wowinterface.com/downloads/info7032-TomTom.html and questgiver locations from "LightHeaded":http://www.wowinterface.com/downloads/info7017-LightHeaded.html if installed
+* "LDB":http://github.com/tekkub/libdatabroker-1-1/wikis quick open/close button
+
+h2. "Current Version: 0.12.1":http://github.com/Jiyambi/WoW-Pro-Guides/downloads
 
 *Bug Fixes:*
 
