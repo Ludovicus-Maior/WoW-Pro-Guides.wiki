@@ -171,7 +171,9 @@ This tag makes the step optional and will only show if the player has the quest 
 
 h3. |PRE|####| - Prerequisite
 
-This is used with the Optional tag to only show the step if the player has *turned in* the quest with the ID used in this tag. Use this only on Accept steps.
+This is used with the Optional tag to only show the step if the player has *turned in* the quest with the ID used in this tag. Also used in quest skipping logic, so please start using it for every quest that has a prerequisite, optional or not! you only need to use this only on Accept steps, the guide will extrapolate from there.
+
+You don't need to include previous steps in the chain with this tag, just the most recent. However, you CAN include multiple prerequisites if it is applicable by adding a ; (semicolon) in between the quest IDs.
 
 h3. |L|####| - Loot
 
