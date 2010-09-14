@@ -17,3 +17,25 @@ h1. I. Glossary of Terms
 *Tag* - An addition to the step that adds detail and essential information.
 
 *QID* - the Quest ID, a unique number the game and addons use to identify a specific quest.
+
+h1. II. Getting Started
+
+h3. 1. Download the addon and it's dependencies.
+
+p(. You can find the addon and supporting files, along with instructions on how to download and use them, "here on github":http://wiki.github.com/Jiyambi/WoW-Pro-Guides/, on WoW-Pro, on WoW Interface, or Curse. Familiarize yourself with the way the guide works in game before you start working on the code.
+
+h3. 2. Decide on an editing program.
+
+p(. I highly recommend "Notepad ++":http://notepad-plus.sourceforge.net/uk/site.htm as an editing program. It organizes things very nicely and has some basic features that help with coding, and is free to download. However, you can use the basic notepad programs that come with your computer if you prefer.
+
+h3. 3. Find a section to work on.
+
+p(. Find a guide you want to work on, that [i]no one is currently signed up for[/i]. To "check out" a guide for revision, make an issue on the "issue page":http://github.com/Jiyambi/WoW-Pro-Guides/issues. Use "Revising: GUIDE FILE NAME" as the subject, replacing GUIDE FILE NAME with the name (and faction, if relevant) of the file you are revising. No one else should work on this file while the person listed is editing it. If you suspect the person is no longer working on the file, leave a comment - if it's not responded to in a few days, you can work on the file.
+
+h3. 4. Open up the file and get to work!
+
+p(. First, you'll need to find the section you want to work on in the addon files. The naming format is as follows: "002_43_44_Jame_Dustwallow_Marsh", where the first number is just a placeholder used to help organize the guides (ignore it), the second is the starting level, the third is the ending level, followed by the author and zone name.
+
+p(. It is probably easiest to edit guides with WoW running in windowed mode. This is a mode for WoW that you can get to through your video options in game. I usually have one browser window open with a tab for the written guide and a tab or two for WoWhead, my Notepad++ window, and WoW all running at once, and alt+tab between them.
+
+Now you should be ready to start editing!
