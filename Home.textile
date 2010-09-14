@@ -27,12 +27,13 @@ h2. Features
 * Automatic mapping of coordinates with "TomTom":http://www.wowinterface.com/downloads/info7032-TomTom.html
 * "LDB":http://github.com/tekkub/libdatabroker-1-1/wikis quick open/close button
 * Profile management for display settings
+* Supports step skipping (the guide knows the difference between a skipped step and a completed step)
 
-h2. "Current Version: 1.1.0 - Release":http://github.com/downloads/Jiyambi/WoW-Pro-Guides/WoWPro%20v1.2.0.zip
+h2. "Current Version: 1.2.0 - Release":http://github.com/downloads/Jiyambi/WoW-Pro-Guides/WoWPro%20v1.2.0.zip
 
 *New Features*
 
-    * Coordinates now pull from Lightheaded if it's installed and the coordinates aren't provided in the guide
+    * Coordinates now pull from Lightheaded if it's installed and the coordinates aren't provided in the guide (for interim use ONLY - all coordinates will be provided in the future)
     * Manual resizing is now smooth and pretty. Thanks a ton, Silvann!
     * When a step is completed in combat, it is checked off so that it's clear it is completed. Update will happen when exiting combat.
     * When a quest objective is completed, a (C) is placed next to it in the quest tracking text.
