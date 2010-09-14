@@ -28,17 +28,38 @@ h2. Features
 * "LDB":http://github.com/tekkub/libdatabroker-1-1/wikis quick open/close button
 * Profile management for display settings
 
-h2. "Current Version: 1.0.0 - Release":http://github.com/Jiyambi/WoW-Pro-Guides/downloads
+h2. "Current Version: 1.1.0 - Release":http://github.com/Jiyambi/WoW-Pro-Guides/downloads
+
+*New Features*
+
+    * Improved resize customization and logic
+    * Guides can be named with parentheses or dashes to improve ease of recognition. Example: Terokkar Forest - Scryer
+    * Titlebar and "As you go:" text can now be customized
+    * Font is now previewed within the font selection menu
+    * Option to always load next guide on guide completion
+    * Ability to set the anchor point for the guide window
+    * Ability to make coordinates visible in note text
+    * About/Help sections
+    * Auto-fetch POI coordinates and Use items from Blizzard!
+    * Localizations for zone names
+    * New right-click menu for steps! Your can:
+    ** Share quest
+    ** Re-map coordinates
+    ** Make a step sticky (save for later!)
+    ** Un-sticky a sticky quest
 
 *Bug Fixes:*
 
-    * Core addon and module are now independent
-    * Core addon libraries now load correctly (can be loaded without errors if no TomTom)
-    * Quest tracking text will no longer sometimes remain after the guide has moved on from that quest
-    * Quest tracking objectives will now update while in combat. However the main guide will wait until after combat to update.
-    * The LUA error caused on start up with some guide files should no longer occur - this had to do with a error in the optional quest code.
-    * The Profiles option pane will no longer conflict with other addons - it has been renamed "WoW-Pro Profiles"
-    * Guide now checks your zone on load, as well as when entering a new zone
-    * Steps should no longer get "stuck" - this was due to an error in the loop skipping optional and hidden unsticky steps.
-    * Waypoints will now correctly reset when steps are completed while in combat.
-    * Getting a flight point will no longer cause a LUA error.
+    * Many guide-specific bug fixes
+    * Guide frame will now correctly remain anchored after logout
+    * Waypoints will now update correctly in combat
+    * Quests with no objectives should no longer cause an error message
+    * Death Knight guide should now be chosen automatically when logging in with a new Death Knight.
+    * The Nil Guide (no guide loaded) should no longer cause errors
+    * Repeatable looting steps (such as those in Hellfire Peninsula's demon gates quest) should work as intended now
+    * Loot tags should now behave correctly (apparently when WoW tells you that you've received loot, you actually HAVEN'T. Awesome.)
+    * No more errors if no QID is provided in a step
+    * Improvement in handling of optional steps:
+    ** Optional steps with loot requirements no longer complete incorrectly
+    ** Steps marked optional with no loot or |PRE| tag will show up IF you have that quest in your log
+    ** Optional steps now have a "(optional)" after their name in the current guide window.
