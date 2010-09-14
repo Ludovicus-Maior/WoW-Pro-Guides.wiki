@@ -209,3 +209,80 @@ C Vile Familiars|QID|792|N|Work on your other objectives on the way to the Vile 
 C Galgar's Cactus Apple Surprise|QID|4402|N|Loot Cactus Apples from Cactuses|US|M|44.7,57.7|</code></pre>
 
 In this example, the user is instructed to pick up cactus apples while killing vile familiars. Once they kill all the familiars they need, the stickied cactus apple step becomes a normal step.
+
+
+h1. IV. Formatting Guidelines
+
+These are some guidelines to help you keep your guide file easy to read and useful to the user.
+
+h3. 1. Auto-complete whenever possible
+
+If it's at all possible to set a step to auto-complete, do so. Sometimes this means breaking something into multiple small steps. Try to put things in a logical order, and use the |N| note tag to remind players of other objectives. Make use of sticky steps!
+
+h3. 2. Use an arrow whenever possible
+
+Anytime you can provide an arrow for the player to follow, it greatly improves the guide. Rather than making them read a huge block of text as directions, just have them "follow the arrows" and list a series of coordinates. Try to be as exact as possible, since you want the series to flow naturally, so put the steps in places the player would naturally run. Make sure you test these series, since sometimes TomTom will jump to the nearest coordinate rather than the next in the series.
+
+You can even use these arrows for steps you wouldn't initially think of, such as sell/repair, hearthstone setting, flight paths, or docks/zeppelin towers. We want our users to be able to completely relax and just follow the arrows!
+
+h3. 3. Be short and to the point
+
+Try to keep it to one sentence notes when possible. The less reading, the faster leveling! Remember, use arrows instead of wordy directions. Don't hesitate to give advice for confusing or hard to complete steps, though.
+
+h3. 4. Include class quests
+
+Using the |C| class tag, you can incorporate class quests into the guide wherever they would best fit. The goal is to include all necessary class quests - please note that some are definitely NOT necessary, such as the druid poison quest or the paladin sense undead quest.
+
+h3. 5. Include optional quests
+
+Use the |O| optional tag to allow players the choice of small optional circuits. This is great for people leveling in a group who might be able to tackle mobs that are too hard for the normal leveling crowd.
+
+h3. 6. Always provide a |U| use tag when applicable
+
+Use the |U| use tag to help players complete quests without digging through their bags to locate quest items. You don't need to provide this for hearth steps, since it is added automatically.
+
+h3. 7. Warn for accidentally selling quest items
+
+Using the |B| buy tag after a sell/repair step to check if the player still has the necessary item in his or her back, and provide text warning them to buy it back if the step does not auto-complete. The warning will automatically disappear once they buy it back.
+
+h3. 8. Code in "paragraphs"
+
+Leave blank lines between steps when the location changes. This really helps when revising code.
+
+h3. Use sticky steps
+
+Sticky steps are one of the most powerful features in our addon. Use them whenever the user needs to complete multiple steps in the same small area, or needs to look out for something as they go.
+
+h1. V. Common Mistakes
+
+h3. 1. Quests with the same name
+
+It's no longer necessary to worry about quests that have the same name (such as multiple part quests) - the addon recognizes quests by their QID instead of their names. So you don't need to put (Part 1) etc. in the step name anymore - in fact, you should NOT do this!
+
+h3. 2. You MUST include a |Z| zone tag for coordinates not in the zone listed in the guide's title.
+
+If you don't do this, the coordinates will point back to the title zone. This can really lead users astray, so make sure you add the zone tags and test your guides before uploading them!
+
+h1. VI. Testing Your Guide
+
+Okay, so you've written your guide, and now what? Play-test it.
+
+If this is a new guide, first make sure it is inside the WoWPro_Leveling/Horde or WoWPro_Leveling/Alliance folder. Then, open up the Guides.xml file in that folder. This file is basically an index that tells the addon which guides to load. The syntax is:
+
+<pre><code><Script file="file name"/></code></pre>
+
+What you need to do is add your guide into this file. That's it, then you can fire up the game and it should load, ready for testing.
+
+It's often very useful to revise the guide while playing. When you make a revision, you can reload the addon without logging out by using the following macro:
+
+<pre><code>/reload</code></pre>
+
+h1. VII. Uploading Your Guide
+
+Once you have your guide up to snuff, it's time to upload it and share it with the wow-pro community. If you are comfortable using git and would like git access, please send a private message to Jiyambi here on github. This is the easiest way to upload your work, _if_ you are comfortable with it.
+
+If you aren't that's fine! Here's what you can do:
+
+* First, make a zip or rar file and put all the guide files in your guide into this file (this is only applicable if there are multiple files for one guide, like for Jame's old world leveling guide chapters). 
+* Once you have your file ready, you need to upload it somewhere. Unfortunately you can't upload it directly to WoW-Pro due to file type constraints. Some sites that are commonly used include "FileFront":http://www.filefront.com/upload.php, "MediaFire":http://www.mediafire.com, and "Google Sites":http://www.google.com/sites/help/intl/en/overview.html.
+* When your guide is uploaded, leave a comment on your open guide editing issue on the "issues page":http://github.com/Jiyambi/WoW-Pro-Guides/issues with a link to the download for the file. A moderator will put it into the git repository, so that anyone wanting to work on that guide before the next addon version comes out will be able to use your updated file. We will also leave the ticket open so people unfamiliar with git can download the updated addon files.
