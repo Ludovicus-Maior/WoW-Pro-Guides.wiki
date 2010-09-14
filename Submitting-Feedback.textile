@@ -2,7 +2,7 @@
 
 Please look over the list first to make sure your issue isn't listed. 
 
-If your issue or suggestion *is* listed, you can vote for it by clicking the small triangle in the lower left-hand corner of the line your issue is on.
+If your issue or suggestion *is* listed, you can vote for it by clicking the small triangle in the lower left-hand corner of the line your issue is on. Issues with more votes let developers know what people are most interested in seeing worked on first.
 
 h2. Important info you should include
 
