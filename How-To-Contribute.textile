@@ -146,3 +146,66 @@ U - Use
 <pre><code>B Fresh Pound of Flesh |QID|11309|L|33612|N|Anton patrols along the road between New Agamand and the Ancient Lift. If he's dead, he respawns at (53,74).|</code></pre>
 
 I find these two to be mostly cosmetic as you can do the same job using a Note step with a Loot and Use tag.
+
+h2. Tags
+
+h3. |QID|####| - Quest ID
+
+This tag is %{color:red}REQUIRED% for every step. 
+
+Even on a step that has _nothing to do with any quest_ (e.g. Hearth steps) it is still important to have this tag there as well. Use the ID of a quest which, if completed, means the user no longer needs to complete that step.
+
+h3. |QO|Some Mob slain: 10/10| - Quest Objective
+
+*Example:*
+<pre><code>N Watchtower Burned |QID|11285|QO|Winterskorn Watchtower Burned: 1/1|U|33472|N|The watchtower is directly to your west, burn it.|
+N Bridge Burned |QID|11285|QO|Winterskorn Bridge Burned: 1/1|U|33472|N|Head behind the tower and go west to the bridge, burn it.|
+N Dwelling Burned |QID|11285|QO|Winterskorn Dwelling Burned: 1/1|U|33472|N|Over the bridge, just west, is a small building, set it alight as well.|
+N Barracks Burned |QID|11285|QO|Winterskorn Barracks Burned: 1/1|U|33472|N|The final structure is to the northwest, careful not to aggro the elite when you light it up.|</code></pre>
+
+A |QID| tag is required for this tag to function. This is used for quests where you won't be completing all objectives at the same time or when the objective locations are very specific and static.
+
+h3. |O| - Optional
+
+This tag makes the step optional and will only show if the player has the quest in their quest log. Use this on an Accept step with a Use tag and it will only show if the player has the item in their bags, useful for quests that come from items. You can also use the |PRE| tag with it to only display the objective if the quest with the QID listed in the |PRE| tag has been completed.
+
+h3. |PRE|Quest Name| - Prerequisite
+
+This is used with the Optional tag to only show the step if the player has *turned in* the quest used in this tag. Use this only on Accept steps.
+
+h3. |L|####| - Loot
+
+Used when you need to make sure the player has a specific item or amount of an item in their bags. Add the quantity after the item number with a space in between. If you only need one of an item, you do not need to specify a quantity.
+
+h3. |U|####| - Use
+
+This will create a movable button for the item specified so you don't have to dig through your bags to find it. This is mandatory for every Hearthstone step (item #6948)
+
+h3. |C|Priest,Mage,...| - Class
+|R|Orc,Troll,...| - Race
+
+These will only show the step if you are playing the specified class/race. Use commas to separate entries to list more than one race or class.
+
+h3. |N|...| - Note
+
+A general note for the step to add additional information. Please try to limit these to one or two sentences.
+
+h3. |M|55.55,55.55| - Mapping
+
+List coordinates here. You can list multiple coordinates by separating them with semicolons (;). Make sure you list coordinates for every step! We are no longer using Lightheaded, and POI support has not been added yet (though it is planned).
+
+h3. |Z|Zone Name| - Zone
+
+Use this tag if the step goes outside the zone for the guide. IMPORTANT - if you don't use this tag and the coordinates are not in the guide's title zone, they will show up WRONG.
+
+h3. |S| - Sticky
+|US| - Un-Sticky
+
+These are for do-as-you-go steps. Use |S| on the do as you go message. Use |US| on a step _with the same name_ when you want to have the user actually complete the step.
+
+*Example:*
+<pre><code>C Galgar's Cactus Apple Surprise|QID|4402|N|Loot Cactus Apples from Cactuses|S|
+C Vile Familiars|QID|792|N|Work on your other objectives on the way to the Vile Familiars in the north.|M|44.7,57.7|
+C Galgar's Cactus Apple Surprise|QID|4402|N|Loot Cactus Apples from Cactuses|US|M|44.7,57.7|</code></pre>
+
+In this example, the user is instructed to pick up cactus apples while killing vile familiars. Once they kill all the familiars they need, the stickied cactus apple step becomes a normal step.
