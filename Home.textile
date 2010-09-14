@@ -31,14 +31,15 @@ h2. "Current Version: 0.12.2":http://github.com/Jiyambi/WoW-Pro-Guides/downloads
 
 *Bug Fixes:*
 
-    * Arrow reseting mid-step
+    * Arrow resetting mid-step
     * "total" variable in guide list and titlebar misbehaving
     * partial completes listed full quest objectives
-    * New Guide dialog now correctly dissappears
+    * New Guide dialog now correctly disappears
     * Added "Reset Guide" button to new guide dialog
     * Current guide pane now defaults to current position in guide
     * set hearth steps will display the correct icon
-    * combat lockdown instituted
+    * combat lock-down instituted
+    * savedvariables now actually save, for all display settings and mini map
 
 
 *New Features:*
