@@ -6,4 +6,14 @@ There are two ways to help out with the leveling guide: *%{color:#cc9933}testing
 
 *%{color:#33cc00}Revising%* guide files requires a little knowledge of the syntax (language) the addon is written in. The language is actually pretty simple and easy to learn. This guide will provide that knowledge. Both testing and revising are needed to make this guide great, but most useful if you can edit the files yourself rather than just pointing out the mistakes.
 
-*_Communication is key!_* Make sure you use the systems in place when helping us to test or revise the guides. This keeps people from editing the same guide at once and causing confusion! To "check out" a guide for revision, make an issue on the issue page. Use "Revising: GUIDE FILE NAME" as the subject, replacing GUIDE FILE NAME with the name (and faction, if relevant) of the file you are revising. No one else should work on this file while the person listed is editing it. If you suspect the person is no longer working on the file,. leave a comment - if it's not responded to in a few days, you can work on the file.
+*_Communication is key!_* Make sure you use the systems in place when helping us to test or revise the guides. This keeps people from editing the same guide at once and causing confusion! To "check out" a guide for revision, make an issue on the issue page. Use "Revising: GUIDE FILE NAME" as the subject, replacing GUIDE FILE NAME with the name (and faction, if relevant) of the file you are revising. No one else should work on this file while the person listed is editing it. If you suspect the person is no longer working on the file, leave a comment - if it's not responded to in a few days, you can work on the file.
+
+h1. I. Glossary of Terms
+
+_Syntax_ - This refers to the code the guide files are written in.
+
+_Step_ - An individual objective in the guide.
+
+_Tag_ - An addition to the step that adds detail and essential information.
+
+_QID_ - the Quest ID, a unique number the game and addons use to identify a specific quest.
