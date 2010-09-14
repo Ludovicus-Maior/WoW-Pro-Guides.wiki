@@ -23,6 +23,7 @@ h2. Collaborators: Using Labels
 | Version Number | Make sure to label any bugs that don't have this. Added features can also be labeled with a version number to note when they were added. |
 | Resolved | Indicates a feature or bug has been added or fixed in the current commit but is not yet in the release |
 | Closed | Indicates the feature or bug is added/fixed in the release version |
+| Guide Edit | Used to "check out" a guide file to edit it.  |
 
 h2. Collaborators: Closing Issues
 
