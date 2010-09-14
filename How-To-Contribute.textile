@@ -10,10 +10,10 @@ There are two ways to help out with the leveling guide: *%{color:#cc9933}testing
 
 h1. I. Glossary of Terms
 
-_Syntax_ - This refers to the code the guide files are written in.
+*Syntax* - This refers to the code the guide files are written in.
 
-_Step_ - An individual objective in the guide.
+*Step* - An individual objective in the guide.
 
-_Tag_ - An addition to the step that adds detail and essential information.
+*Tag* - An addition to the step that adds detail and essential information.
 
-_QID_ - the Quest ID, a unique number the game and addons use to identify a specific quest.
+*QID* - the Quest ID, a unique number the game and addons use to identify a specific quest.
