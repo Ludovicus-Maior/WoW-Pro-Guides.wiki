@@ -2,7 +2,7 @@ WoW-Pro's team is working on our very own addon! Though the initial use will be 
 
 This does mean we are no longer supporting or updating the old, Tour Guide based guide. In addition, we will only be providing limited support for the old guide files, since most of them will become obsolete when Cataclysm is released (Outland and possibly Northrend being notable exceptions).
 
-"Current Version: 0.12.1":http://github.com/Jiyambi/WoW-Pro-Guides/downloads
+*"Current Version: 0.12.1":http://github.com/Jiyambi/WoW-Pro-Guides/downloads*
 
 *Bug Fixes:*
 
