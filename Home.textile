@@ -33,17 +33,26 @@ h2. "Current Version: 1.2.1 - Release":http://github.com/downloads/Jiyambi/WoW-P
 
 *New Features*
 
-    * Coordinates now pull from Lightheaded if it's installed and the coordinates aren't provided in the guide (for interim use ONLY - all coordinates will be provided in the future)
-    * Manual resizing is now smooth and pretty. Thanks a ton, Silvann!
-    * When a step is completed in combat, it is checked off so that it's clear it is completed. Update will happen when exiting combat.
-    * When a quest objective is completed, a (C) is placed next to it in the quest tracking text.
-    * Logic is now in place for step skipping and dependencies! Guide coders: Please use |PRE| followed by the prerequisite's quest ID for any and all quests with prerequisites! Users, you can left click a step's checkbox to skip it - right clicking marks it complete manually.
-    * New tag for C (complete) type steps - add |NC| on the end for non-combat quests, this turns the icon from the crossed swords into a gear to represent the lack of combat in the step.
-    * Multiple quest objectives can be added to a single step using the |QO| tag, just use a ; semicolon in between them.
-    * Many guides have been updated. You may want to reset the guide you are on to avoid version conflicts.
+    * Several new tags added to help make our guides even more clear! See the "guide writers" section below for details
+    * Scrolling in the normal guide frame! You can now enable scrolling in the display options, which will also display ALL quests, including optional and skipped ones.
+    * Target button - if the guide coder provides the name of a target mob or NPC, the guide will now show a target button next to the step which will target that mob or NPC if they are in range and place a skull above their head, so you can easily locate patrolling or otherwise hard to find mobs.
+    * New step ranking system ranks the importance of steps! This allows you to choose how complete you would like your experience of a zone to be. If you just want to level and get out of there, and if you have heirloom gear or recruit a friend bonuses or run instances, you can set the addon to a lower level of completeness to skip unnecessary quests. NOTE: While this has been implemented in the addon, it has not yet been added to guides. This will happen gradually, but should be implemented in Cataclysm guides by the expansion's release.
+
+*Guide Writers*
+Several new tags and steps have been implemented:
+
+    * LVL - use this tag to denote a step that completes once the user reaches that level. There is also a new step type, L, to denote a step that completes once the user levels up.
+    * LEAD - use for lead in or breadcrumb type quests, followed by the QID for the quest it leads to. This step will be checked off if the user has already completed the quest it leads up to.
+    * T - target tag. Follow by the name of the mob or NPC you want the user to be able to target.
+    * r - Repair/restock step. Behaves exactly like a N step in that it must be checked off, but has a nice repair/restock icon.
+    * P - profession tag. Follow by the name of the profession, and optionally the level of the profession required for the step. The step will only be displayed if the character has that professions at that level.
+    * RANK - this tag should be used as much as possible from now on, and denotes how important a quest is. 1 is the most important and will NEVER be skipped. 5 is the least important. Vital quest chains with great XP and item rewards should be marked 1. Things that are neutral in rewards but which are convenient to do should be around a 3. Things that take you out of your way and aren't particularly rewarding should be marked a 5. Anything unmarked will be considered a 1. In general, a character with heirlooms and RAF should be able to get through the guide on a setting of 1, while a character with none of these bonuses and who doesn't do instances or have rested would need a setting of 5. 
 
 *Bug Fixes:*
 
-    * Guide window will no longer move off the screen when minimized.
-    * Night Elf starter guide will no longer cause weird issues on initial load up
-    * Errors should no longer be thrown when dealing with partial quest completion steps.
+    * Conflict with BlizzBugsSuck resolved
+    * The |NC| noncombat tag will now only apply to C complete steps.
+    * Several bugs due to lack of a check to make sure the QID was provided
+    * Addon should now correctly count skipped quests toward guide completion in the progress count
+    * General restructuring and streamlining of quest skipping and display functions should improve performance and reduce bugs
+
