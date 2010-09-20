@@ -147,6 +147,10 @@ U - Use
 
 I find these two to be mostly cosmetic as you can do the same job using a Note step with a Loot and Use tag.
 
+h3. r - repair/restock step. 
+
+Behaves exactly like a N step in that it must be checked off, but has a nice repair/restock icon.
+
 h2. Tags
 
 h3. |QID|####| - Quest ID
@@ -211,6 +215,30 @@ C Vile Familiars|QID|792|N|Work on your other objectives on the way to the Vile 
 C Galgar's Cactus Apple Surprise|QID|4402|N|Loot Cactus Apples from Cactuses|US|M|44.7,57.7|</code></pre>
 
 In this example, the user is instructed to pick up cactus apples while killing vile familiars. Once they kill all the familiars they need, the stickied cactus apple step becomes a normal step.
+
+h3. |LVL| - Level
+
+Use this tag to denote a step that completes once the user reaches that level. There is also a new step type, L, to denote a step that completes once the user levels up.
+
+h3. |LEAD| - Lead In Quest
+
+Use for lead in or breadcrumb type quests, followed by the QID for the quest it leads to. This step will be checked off if the user has already completed the quest it leads up to.
+
+h3. |T| - Target
+
+Follow by the name of the mob or NPC you want the user to be able to target.
+
+h3. |P| - Profession
+
+Follow by the name of the profession, and optionally the level of the profession required for the step. The step will only be displayed if the character has that professions at that level.
+
+h3. |RANK| - Rank
+
+This tag should be used as much as possible from now on, and denotes how important a quest is. 1 is the most important and will NEVER be skipped. 5 is the least important. Vital quest chains with great XP and item rewards should be marked 1. Things that are neutral in rewards but which are convenient to do should be around a 3. Things that take you out of your way and aren’t particularly rewarding should be marked a 5. Anything unmarked will be considered a 1. In general, a character with heirlooms and RAF should be able to get through the guide on a setting of 1, while a character with none of these bonuses and who doesn’t do instances or have rested would need a setting of 5.
+
+h3. |NC| - Non-Combat
+
+Used with the C step, this suppresses the display of the step if the player is in combat.
 
 
 h1. IV. Formatting Guidelines
