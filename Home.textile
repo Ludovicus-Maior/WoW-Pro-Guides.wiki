@@ -29,29 +29,17 @@ h2. Features
 * Profile management for display settings
 * Supports step skipping (the guide knows the difference between a skipped step and a completed step)
 
-h2. "Current Version: 1.3.0":http://github.com/downloads/Jiyambi/WoW-Pro-Guides/WoWPro%20v1.3.0.zip
+h2. "Current Version: 1.4.0":http://github.com/downloads/Jiyambi/WoW-Pro-Guides/WoWPro%20v1.4.0.zip
 
 *New Features*
 
-    * Several new tags added to help make our guides even more clear! See the "guide writers" section below for details
-    * Scrolling in the normal guide frame! You can now enable scrolling in the display options, which will also display ALL quests, including optional and skipped ones.
-    * Target button - if the guide coder provides the name of a target mob or NPC, the guide will now show a target button next to the step which will target that mob or NPC if they are in range and place a skull above their head, so you can easily locate patrolling or otherwise hard to find mobs.
-    * New step ranking system ranks the importance of steps! This allows you to choose how complete you would like your experience of a zone to be. If you just want to level and get out of there, and if you have heirloom gear or recruit a friend bonuses or run instances, you can set the addon to a lower level of completeness to skip unnecessary quests. NOTE: While this has been implemented in the addon, it has not yet been added to guides. This will happen gradually, but should be implemented in Cataclysm guides by the expansion's release.
-
-*Guide Writers*
-Several new tags and steps have been implemented:
-
-    * LVL - use this tag to denote a step that completes once the user reaches that level. There is also a new step type, L, to denote a step that completes once the user levels up.
-    * LEAD - use for lead in or breadcrumb type quests, followed by the QID for the quest it leads to. This step will be checked off if the user has already completed the quest it leads up to.
-    * T - target tag. Follow by the name of the mob or NPC you want the user to be able to target.
-    * r - Repair/restock step. Behaves exactly like a N step in that it must be checked off, but has a nice repair/restock icon.
-    * P - profession tag. Follow by the name of the profession, and optionally the level of the profession required for the step. The step will only be displayed if the character has that professions at that level.
-    * RANK - this tag should be used as much as possible from now on, and denotes how important a quest is. 1 is the most important and will NEVER be skipped. 5 is the least important. Vital quest chains with great XP and item rewards should be marked 1. Things that are neutral in rewards but which are convenient to do should be around a 3. Things that take you out of your way and aren't particularly rewarding should be marked a 5. Anything unmarked will be considered a 1. In general, a character with heirlooms and RAF should be able to get through the guide on a setting of 1, while a character with none of these bonuses and who doesn't do instances or have rested would need a setting of 5. 
+    * Coordinate based completion. GUIDE CODERS: Use |CC| to enable coordinate completion, and |CS| for a specific coordinate sequence, both with R type steps.
+    * Several guide files have been updated
 
 *Bug Fixes:*
 
-    * Conflict with BlizzBugsSuck resolved
-    * The |NC| noncombat tag will now only apply to C complete steps.
-    * Several bugs due to lack of a check to make sure the QID was provided
-    * Addon should now correctly count skipped quests toward guide completion in the progress count
-    * General restructuring and streamlining of quest skipping and display functions should improve performance and reduce bugs
+    * Minor bugs with mapping coordinates fixed
+    * Error causing Hellfire Peninsula guide to be unplayable has been fixed
+    * Issues in several guides caused by a lack of a QID have been fixed
+    * Faction neutral guides should now correctly show up in the guide list
+    * Accept steps with |PRE| tags will no longer be incorrectly skipped
