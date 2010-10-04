@@ -29,17 +29,19 @@ h2. Features
 * Profile management for display settings
 * Supports step skipping (the guide knows the difference between a skipped step and a completed step)
 
-h2. "Current Version: 1.4.0":http://github.com/downloads/Jiyambi/WoW-Pro-Guides/WoWPro%20v1.4.0.zip
+h2. "Current Version: 1.5.0":http://github.com/downloads/Jiyambi/WoW-Pro-Guides/WoWPro%20v1.5.0.zip
 
 *New Features*
 
-    * Coordinate based completion. GUIDE CODERS: Use |CC| to enable coordinate completion, and |CS| for a specific coordinate sequence, both with R type steps.
     * Several guide files have been updated
 
 *Bug Fixes:*
 
-    * Minor bugs with mapping coordinates fixed
-    * Error causing Hellfire Peninsula guide to be unplayable has been fixed
-    * Issues in several guides caused by a lack of a QID have been fixed
-    * Faction neutral guides should now correctly show up in the guide list
-    * Accept steps with |PRE| tags will no longer be incorrectly skipped
+    * Memory leaks causing gradual slowdown over time (especially with the scroll feature) fixed.
+    * Carbonite support has been re-enabled!
+    * Bug involving a new character with the same name, or daily quests, has been fixed.
+    * QuestPOI bug using the default interface's quest blobs fixed.
+
+*Known Issues:*
+
+    * Occasional crash/DC - the addon is causing occasional crashes and DCs. We are working to find the source of this issue - please report any occurrences of this so we can determine the problem! It may have to do with conflicting addons, so if you do experience this problem, try disabling other addons and see if that allows you to continue.
