@@ -29,18 +29,17 @@ h2. Features
 * Profile management for display settings
 * Supports step skipping (the guide knows the difference between a skipped step and a completed step)
 
-h2. "Current Version: 1.5.0":http://github.com/downloads/Jiyambi/WoW-Pro-Guides/WoWPro%20v1.5.0.zip
+h2. "Current Version: 1.6.0":http://github.com/downloads/Jiyambi/WoW-Pro-Guides/WoWPro%20v1.6.0.zip
 
 *New Features*
 
     * Several guide files have been updated
+    * Tooltip added to the minimap
+    * Sound added when you complete a step (optional, customizable)
 
 *Bug Fixes:*
 
-    * Memory leaks causing gradual slowdown over time (especially with the scroll feature) fixed.
-    * Carbonite support has been re-enabled!
-    * Bug involving a new character with the same name, or daily quests, has been fixed.
-    * QuestPOI bug using the default interface's quest blobs fixed.
+    * General cleanup of quest loop up process
 
 *Known Issues:*
 
