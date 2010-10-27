@@ -92,7 +92,9 @@ h3. C - Quest Complete
 *Example:*
 <pre><code>C Blood Oath of the Horde |QID|11983|N|Talk to the Taunka'le Refugees and go through the text until you complete the quest.|</code></pre>
 
-Use this when the player is completing all of the steps of a quest at once. If you are planning to split up the quest complete steps, you'll need to use a note or kill step instead with quest objective tags on it.
+Use this when the player is completing all of the steps of a quest at once. If you are planning to split up the quest complete steps, you can still use this type of step, but you need to add quest objective tags (|QO|) to it.
+
+If you want to mark a complete step as being non-combat, add a |NC| tag!
 
 h3. T - Quest Turn-in
 
@@ -162,12 +164,14 @@ Even on a step that has _nothing to do with any quest_ (e.g. Hearth steps) it is
 h3. |QO|Some Mob slain: 10/10| - Quest Objective
 
 *Example:*
-<pre><code>N Watchtower Burned |QID|11285|QO|Winterskorn Watchtower Burned: 1/1|U|33472|N|The watchtower is directly to your west, burn it.|
-N Bridge Burned |QID|11285|QO|Winterskorn Bridge Burned: 1/1|U|33472|N|Head behind the tower and go west to the bridge, burn it.|
-N Dwelling Burned |QID|11285|QO|Winterskorn Dwelling Burned: 1/1|U|33472|N|Over the bridge, just west, is a small building, set it alight as well.|
-N Barracks Burned |QID|11285|QO|Winterskorn Barracks Burned: 1/1|U|33472|N|The final structure is to the northwest, careful not to aggro the elite when you light it up.|</code></pre>
+<pre><code>C Watchtower Burned |QID|11285|QO|Winterskorn Watchtower Burned: 1/1|U|33472|N|The watchtower is directly to your west, burn it.|
+C Bridge Burned |QID|11285|QO|Winterskorn Bridge Burned: 1/1|U|33472|N|Head behind the tower and go west to the bridge, burn it.|
+C Dwelling Burned |QID|11285|QO|Winterskorn Dwelling Burned: 1/1|U|33472|N|Over the bridge, just west, is a small building, set it alight as well.|
+C Barracks Burned |QID|11285|QO|Winterskorn Barracks Burned: 1/1|U|33472|N|The final structure is to the northwest, careful not to aggro the elite when you light it up.|</code></pre>
 
-A |QID| tag is required for this tag to function. This is used for quests where you won't be completing all objectives at the same time or when the objective locations are very specific and static.
+A |QID| tag is required for this tag to function. This is used for quests where you won't be completing all objectives at the same time or when the objective locations are very specific and static. 
+
+Please note that the addon is smart enough to know that when you use a QO tag, you want it to be have like a QO step, NOT a C step - so you can still use the C step type to get the nice icon for users to see. The quest tracker will only track the correct quest objective, and the step will auto-complete when that objective is complete.
 
 h3. |O| - Optional
 
@@ -175,7 +179,7 @@ This tag makes the step optional and will only show if the player has the quest 
 
 h3. |PRE|####| - Prerequisite
 
-This is used with the Optional tag to only show the step if the player has *turned in* the quest with the ID used in this tag. Also used in quest skipping logic, so please start using it for every quest that has a prerequisite, optional or not! you only need to use this only on Accept steps, the guide will extrapolate from there.
+This is used with the Optional tag to only show the step if the player has *turned in* the quest with the ID used in this tag. Also used in quest skipping logic, so please start using it for every quest that has a prerequisite, optional or not! You only need to use this on Accept steps, the guide will extrapolate from there.
 
 You don't need to include previous steps in the chain with this tag, just the most recent. However, you CAN include multiple prerequisites if it is applicable by adding a ; (semicolon) in between the quest IDs.
 
@@ -313,6 +317,7 @@ Once you have your guide up to snuff, it's time to upload it and share it with t
 
 If you aren't that's fine! Here's what you can do:
 
-* First, make a zip or rar file and put all the guide files in your guide into this file (this is only applicable if there are multiple files for one guide, like for Jame's old world leveling guide chapters). 
+* First, make a zip file and put all the guide files in your guide into this file (this is only applicable if there are multiple files for one guide, like for Jame's old world leveling guide chapters). 
 * Once you have your file ready, you need to upload it somewhere. Unfortunately you can't upload it directly to WoW-Pro due to file type constraints. Some sites that are commonly used include "FileFront":http://www.filefront.com/upload.php, "MediaFire":http://www.mediafire.com, and "Google Sites":http://www.google.com/sites/help/intl/en/overview.html.
 * When your guide is uploaded, leave a comment on your open guide editing issue on the "issues page":http://github.com/Jiyambi/WoW-Pro-Guides/issues with a link to the download for the file. A moderator will put it into the git repository, so that anyone wanting to work on that guide before the next addon version comes out will be able to use your updated file. We will also leave the ticket open so people unfamiliar with git can download the updated addon files.
+* If it's easier for you, you can also directly post the code into a forum post on WoW-Pro.com.
