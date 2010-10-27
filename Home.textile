@@ -45,8 +45,10 @@ h2. "Current Version: 1.7.0":http://github.com/downloads/Jiyambi/WoW-Pro-Guides/
     * Issue related to getting quest objectives fixed
     * Issue related to getting quest entries from the log fixed
     * Taint issues introduced by checking party members fixed
+    * Addon now checks if item exists before attempting to set it as a use item.
 
 *Known Issues:*
 
+    * Unable to check off item - the step probably doesn't have a QID, which means it's a mistake in the guide file. There are sadly still a lot of these around. Try right-clicking the check box, or listing it as sticky. We'll fix these as they find them but we have to be focused more on Cataclysm guides right now. Sorry!
     * Profession Quest Error: Profession-specific quests currently cause the guide to throw an error, because of the changes to the profession window. Will be fixed in the next version!
     * Occasional crash/DC - the addon is causing occasional crashes and DCs. We are working to find the source of this issue - please report any occurrences of this so we can determine the problem! It may have to do with conflicting addons, so if you do experience this problem, try disabling other addons and see if that allows you to continue.
