@@ -29,18 +29,24 @@ h2. Features
 * Profile management for display settings
 * Supports step skipping (the guide knows the difference between a skipped step and a completed step)
 
-h2. "Current Version: 1.6.0":http://github.com/downloads/Jiyambi/WoW-Pro-Guides/WoWPro%20v1.6.0.zip
+h2. "Current Version: 1.7.0":http://github.com/downloads/Jiyambi/WoW-Pro-Guides/WoWPro%20v1.7.0.zip
 
 *New Features*
 
     * Several guide files have been updated
-    * Tooltip added to the minimap
-    * Sound added when you complete a step (optional, customizable)
+    * Keybindings added!
+    * Custom print function tells you when it's our addon talking to you
+    * RECORDER: Auto-save now enabled!
+    * RECORDER: Now records quest items!
 
 *Bug Fixes:*
 
-    * General cleanup of quest loop up process
+    * Serious crash issue related to quest items fixed!
+    * Issue related to getting quest objectives fixed
+    * Issue related to getting quest entries from the log fixed
+    * Taint issues introduced by checking party members fixed
 
 *Known Issues:*
 
+    * Profession Quest Error: Profession-specific quests currently cause the guide to throw an error, because of the changes to the profession window. Will be fixed in the next version!
     * Occasional crash/DC - the addon is causing occasional crashes and DCs. We are working to find the source of this issue - please report any occurrences of this so we can determine the problem! It may have to do with conflicting addons, so if you do experience this problem, try disabling other addons and see if that allows you to continue.
