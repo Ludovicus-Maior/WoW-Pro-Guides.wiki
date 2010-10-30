@@ -46,10 +46,9 @@ As you write or revise a guide, the most important thing to realize is that the 
 
 Most of the time you will be revising a guide already in place. However, if you want to create a new guide, you'll need to start off by inputting the following code:
 <pre><code>WoWPro_Leveling:RegisterGuide("HosBar1221", "The Barrens", "Hosho", "12", "21", "JamSto2122", "Horde", function()
-return &#91; &#91;
-
+return &#91;&#91;
 INSERT GUIDE CODE HERE
-&#93; &#93;
+&#93;&#93;
 end)</code></pre>
 This will of course have to be modified to accommodate the guide you're writing. The different portions of the register guide function are:
 
