@@ -242,7 +242,15 @@ Follow by the name of the profession, and optionally the level of the profession
 
 h3. |RANK| - Rank
 
-This tag should be used as much as possible from now on, and denotes how important a quest is. 1 is the most important and will NEVER be skipped. 3 is the least important. Vital quest chains with great XP and item rewards should be marked 1. Things that are neutral in rewards but which are convenient to do should be a 2. Things that take you out of your way and aren’t particularly rewarding should be marked a 3. Anything unmarked will be considered a 1. In general, a character with heirlooms and RAF should be able to get through the guide on a setting of 1, while a character with none of these bonuses and who doesn’t do instances or have rested would need a setting of 3.
+This tag should be used as much as possible from now on, and denotes how important a quest is. 1 is the most important and will NEVER be skipped. 3 is the least important. Vital quest chains with great XP and item rewards should be marked 1. Things that are neutral in rewards but which are convenient to do should be a 2. Things that take you out of your way and aren’t particularly rewarding should be marked a 3. Anything unmarked will be considered a 1. In general, a character with heirlooms and RAF should be able to get through the guide on a setting of 1, while a character with none of these bonuses and who doesn’t do instances or have rested would need a setting of 2. 3 is more for completionists trying to get as many quests done as possible.
+
+More specifically:
+
+|RANK|1| - You don't need to use it, it's implied if no rank is listed. Never skipped no matter what setting. Use for quest chains that lead to the "final" quest in the zone. I'm not sure how the high level zones go, but for the mid level ones there is usually one quest that yields very high quality rewards and "finishes" the story for that zone. All quests leading up to and including this kind of a quest should be rank 1.
+
+|RANK|2| - These steps are only skipped by people on the lowest completion setting. Use this for quest chains that don't lead to the "final" quest - though NOT if there are a ton of quest chains like this. I would say as a general guideline, between 1/4 and 1/3 quests should have this tag.
+
+|RANK|3| - Really our of the way or annoying quests with little return. I haven't been using it too often. Something the typical user would NOT want to do, something only completionists would want to do.
 
 h3. |NC| - Non-Combat
 
