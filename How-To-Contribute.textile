@@ -115,7 +115,7 @@ H - Hearth
 *Example:*
 <pre><code>H Warsong Hold |QID|11686|U|6948|</code></pre>
 
-These steps are all really variations on the same type - a location change. The step auto-completes when the subzone or zone name matches the specified one (in the example above, the step would complete when the character enters Warsong Hold). Hearth steps will automatically provide a use button with the hearth stone on it.
+These steps are all really variations on the same type - a location change. The step auto-completes when the subzone or zone name matches the specified one (in the example above, the step would complete when the character enters Warsong Hold). Hearth steps will automatically provide a use button with the hearth stone on it. Run steps can auto-complete when the given, specific coordinate(s), instead of the zone, is reached, using |CC| or |CS| tags (see below). 
 
 h3. h - Set Hearth
 
@@ -239,6 +239,11 @@ Follow by the name of the mob or NPC you want the user to be able to target.
 h3. |P| - Profession
 
 Follow by the name of the profession, and optionally the level of the profession required for the step. The step will only be displayed if the character has that professions at that level.
+
+h3. |CC| - Coordinate Auto-complete
+|CS| - Coordinate Auto-complete in Sequence
+
+Use either of these flags with Run (R) in order to auto-complete the step when the coordinate (or set of coordinates), given in the |M| tag, is reached. If you are using a set of coordinates, the |CS| tag will make the step auto-complete only when the player follows the coordinates in sequence, from the first to last (final) coordinate, and the |CC| tag will make it auto-complete when the player reaches the final coordinate, regardless of the previous ones. 
 
 h3. |RANK| - Rank
 
