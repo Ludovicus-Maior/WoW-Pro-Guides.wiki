@@ -243,7 +243,7 @@ Follow by the name of the profession, and optionally the level of the profession
 h3. |CC| - Coordinate Auto-complete
 |CS| - Coordinate Auto-complete in Sequence
 
-Use either of these flags with Run (R) in order to auto-complete the step when the coordinate (or set of coordinates), given in the |M| tag, is reached. If you are using a set of coordinates, the |CS| tag will make the step auto-complete only when the player follows the coordinates in sequence, from the first to last (final) coordinate, and the |CC| tag will make it auto-complete when the player reaches the final coordinate, regardless of the previous ones. 
+Use either of these flags with Run ( R ) in order to auto-complete the step when the coordinate (or set of coordinates), given in the |M| tag, is reached. If you are using a set of coordinates, the |CS| tag will make the step auto-complete only when the player follows the coordinates in sequence, from the first to last (final) coordinate, and the |CC| tag will make it auto-complete when the player reaches the final coordinate, regardless of the previous ones. 
 
 h3. |RANK| - Rank
 
