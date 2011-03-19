@@ -202,7 +202,7 @@ These will only show the step if you are playing the specified class/race. Use c
 
 h3. |N|...| - Note
 
-A general note for the step to add additional information. Please try to limit these to one or two sentences.
+A general note for the step to add additional information. \n provides a force line feed so that information can be seperated into seperate lines. Please try to limit these to one or two sentences.
 
 h3. |M|55.55,55.55| - Mapping
 
@@ -239,6 +239,14 @@ Follow by the name of the mob or NPC you want the user to be able to target.
 h3. |P| - Profession
 
 Follow by the name of the profession, and optionally the level of the profession required for the step. The step will only be displayed if the character has that professions at that level.
+
+h3. |GEN| - Gender
+
+Follow by either |Male| or |Female|. The step will only be displayed if the character is either Male or Female.
+
+h3. |REP| - Reputation
+
+Followed by Faction.  The step will only be displayed if you have that faction. Additional options seperated by commas are starting alignment and ending alignment/or faction level.  
 
 h3. |CC| - Coordinate Auto-complete
 |CS| - Coordinate Auto-complete in Sequence
