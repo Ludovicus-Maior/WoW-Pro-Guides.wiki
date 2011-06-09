@@ -200,7 +200,7 @@ h3. |C|Priest,Mage,...| - Class
 
 These will only show the step if you are playing the specified class/race. Use commas to separate entries to list more than one race or class.
 
-h3. |FACTION|alliance:horde| - Faction
+h3. |FACTION|Alliance:Horde| - Faction
 
 These will only show the step if you are playing the specified faction.
 
