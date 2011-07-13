@@ -246,11 +246,11 @@ Follow by the name of the profession, and optionally the level of the profession
 
 h3. |GEN| - Gender
 
-Follow by either |Male| or |Female|. The step will only be displayed if the character is either Male or Female.
+Follow by either Male| or Female|. The step will only be displayed if the character is either Male or Female.
 
 h3. |REP| - Reputation
 
-Followed by Faction.  The step will only be displayed if you have that faction. Additional options seperated by commas are starting alignment and ending alignment/or faction level.  
+Followed by Faction and Faction ID (ex. Scryers;934).  The step will only be displayed if you have that faction. Additional options seperated by semicolons are starting alignment and ending alignment/or faction level.  
 
 h3. |CC| - Coordinate Auto-complete
 |CS| - Coordinate Auto-complete in Sequence
