@@ -114,7 +114,7 @@ The guide registration functions are what tells the addon the overall informatio
 
 1.  The function
 	The actual name of the function we are calling: WoWPro:RegisterGuide
-	
+
 2.  The Guide ID
 
     *   The first few letters of the author’s name (Ludo for Ludovicus in this case)
@@ -131,56 +131,57 @@ The guide registration functions are what tells the addon the overall informatio
 
 4.  The zone
 	Pretty self explanatory. “Darkshore” in the example. This does not have to be a valid zone, but if it is not, a|Z| (zone) tag must be used on every line of the guide. It controls which map will be used for mapping (which can be overwritten with a |Z| tag), and also what name the guide have in the menu (ESC>Addons>WoW-Pro>Guide List) as well as the name showing at the top of the active guide pane. A better way of changing the guide name is to use the code WoWPro:GuideName(guide, 'name here') discussed below.
-	
+
     NOTE1: You can provide more information about the guide after a "-" or a "(". For example, a valid zone entry would be Scarlet Enclave (Death Knight) or Durotar - Valley of Trials.
 
 5.  The author
 	Again pretty simple. “Ludovicus” in the example.
-	
+
 6.  Faction
 	The faction the guide is intended for. Can be Horde, Alliance, or Neutral.
-	
+
 7.  The return value
 	The guide object is returned, which you can now feed into some additional functions to more fully describe the guide.
 
 ### <a name="Guide_Description_Functions">Guide Description Functions</a>
 
-*   WoWPro:GuideLevels(guide, start_level, end_level, mean_level)
-	This is now Optional.
-	The starting, ending and average level for the quests in the guide. It is not what level you will end up at by doing the guide, it is the required level to get the quests even if you have XP locked down.
+*   __WoWPro:GuideLevels(guide, start_level, end_level, mean_level)__\
+	This is now Optional.\
+	The starting, ending and average level for the quests in the guide. It is not what level you will end up at by doing the guide, it is the required level to get the quests even if you have XP locked down.\
 	The start_level controls when a guide will be offered to the user. The mean level sets the "color" of the guide to indicate difficulty. The end_level controls a warning to XP locked users that not all quests in the guide can be completed.
 
-*   WoWPro:GuideIcon(guide, icon_type, icon_reference)
-	The icon to associate with the guide. With an icon_type of "ACH", the icon_reference is the achievment number (like the "Did ## quests in Tanaris").
-	With an icon_type of "PRO", the icon_reference is a profession number.
-	With an icon_type of "ICON", the icon_reference is an icon path.
-	For Achievement guides, setting the correct icon_reference is doubly important, as it also sets the guide name, class and subclass from the game functions
+*   __WoWPro:GuideIcon(guide, icon_type, icon_reference)__\
+	The icon to associate with the guide. With an icon_type of "ACH", the icon_reference is the achievment number (like the "Did ## quests in Tanaris").\
+	With an icon_type of "PRO", the icon_reference is a profession number.\
+	With an icon_type of "ICON", the icon_reference is an icon path.\
+	For Achievement guides, setting the correct icon_reference is doubly important, as it also sets the guide name, class and subclass from the game functions.
 
-*   WoWPro:GuideClassSpecific(guide, class)
+*   __WoWPro:GuideClassSpecific(guide, class)__\
 	Tells the system that this guide is restricted to a particular class. Used for the "DeathKnight" only starting zone.
-	
-*   WoWPro:GuideRaceSpecific(guide, race)
+
+*   __WoWPro:GuideRaceSpecific(guide, race)__\
 	Tells the system that this guide is restricted to a particular race. Used for the "Goblin" or "Worgen" starting zones.
-	
-*   WoWPro:GuideProximitySort(guide)
+
+*   __WoWPro:GuideProximitySort(guide)__\
 	Tells the system to sort the steps in order of proximity every time you complete a step.
-	
-*   WoWPro:GuideNextGuide(guide,nextGID)
+
+*   __WoWPro:GuideNextGuide(guide,nextGID)__\
 	Tells the system which guide to offer as the next guide. For a neutral guide you can use two GIDs separated by a "|" for each faction (Alliance first).
-	
-*   WoWPro:GuideName(guide, name)
-	Gives the guide a custom name while displayed if you don't want it to be the same as the zone name.
-	
-*   WoWPro:GuideNickname(guide, name)
+
+*   __WoWPro:GuideName(guide, name)__\
+	If you want the guide name to be something other than the zone as defined in the guide registration parameters. This is the name that will be at the top of the guide pane and show in the list of guides.
+
+*   __WoWPro:GuideNickname(guide, name)__\
 	A nickname for the GuideID so you can call GuideNextGuide or calls to the guide in the code by a friendly readable name.
 
-*   WoWPro:GuideSort(guide, num)
+*   __WoWPro:GuideSort(guide, num)__\
 	When mean_level is equal you can specify this override to declare the order guides are sorted in the guidelist menu.
 
-*   WoWPro:GuideSteps(guide, ...
+*   __WoWPro:GuideSteps(guide, ...__\
 	Register the function which returns the big "[[ ... ]]" quoted string of all the guide steps.
-	
-*   Fancy things: But this is really LUA code we are running, so we can do fancy things here. Look at this!
+
+*   __Fancy things:__\
+	But this is really LUA code we are running, so we can do fancy things here. Look at this!
 
     <pre class="bb-code-block">WoWPro:GuideIcon(guide,"Icon",
         WoWPro:GuidePickGender(
@@ -189,9 +190,11 @@ The guide registration functions are what tells the addon the overall informatio
     </pre>
 
     This picks an icon for the Dwarf starting zone depending on the gender!
-*   WoWPro:GuideQuestTriggers(guide, 33333,33334,33335) If you want a guide to autoload when a quest is accepted. Particulaly useful for holiday and other special occasion guides. The numbers are the QID's of the quests that you want to trigger the guide loading. The user will receive a dialog box giving them the options of Switch, Not Switch Now, or Not Switch Ever (for this quest).
-*   WoWPro:GuideAutoSwitch(guide) Use Auto Switch if you want a guide to autoload when any quest from the guide is accepted. You can put the |NA| tag in to make a particular quest not cause a guide to switch. (such as for a dungeon or raid quest that the user is not likely to be completing immediately). The user will receive a dialog box giving them the options of Switch, Not Switch Now, or Not Switch Ever (for this quest).
-*   WoWPro:GuideName(guide, 'Whatever name you want') If you want the guide name to be something other than the zone as defined in the guide registration parameters. This is the name that will be at the top of the guide pane and show in the list of guides.
+*   __WoWPro:GuideQuestTriggers(guide, 33333,33334,33335)__\
+	If you want a guide to autoload when a quest is accepted. Particulaly useful for holiday and other special occasion guides. The numbers are the QID's of the quests that you want to trigger the guide loading. The user will receive a dialog box giving them the options of Switch, Not Switch Now, or Not Switch Ever (for this quest).
+
+*   __WoWPro:GuideAutoSwitch(guide)__\
+	Use Auto Switch if you want a guide to autoload when any quest from the guide is accepted. You can put the |NA| tag in to make a particular quest not cause a guide to switch. (such as for a dungeon or raid quest that the user is not likely to be completing immediately). The user will receive a dialog box giving them the options of Switch, Not Switch Now, or Not Switch Ever (for this quest).
 
 [[Back to top]](#top)<a name="opening"></a>
 
