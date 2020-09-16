@@ -112,50 +112,74 @@ In the example, where I say "INSERT GUIDE CODE HERE", you'll see many lines of c
 
 The guide registration functions are what tells the addon the overall information about the guide. It contains several important parts, as follows:
 
-3.  The function
-
-6.  The Guide ID
+1.  The function
+	The actual name of the function we are calling: WoWPro:RegisterGuide
+	
+2.  The Guide ID
 
     *   The first few letters of the author’s name (Ludo for Ludovicus in this case)
     *   The first few letters of the guide zone or type (Exp for Explore in this case and DaS for Darkshore)
     *   For leveling guides, the level range in double digits (0112 for 01-12 for example) is appended.
 
-9.  Guide Type
-
+3.  Guide Type
+	The next section, “LudoExpDaS” in the example, is the Guide ID (or GID). This was implemented as a means to give guides a unique ID since zones and authors and level ranges separately might overlap. The GID consists of:
     *   achievements
     *   leveling
     *   professions
     *   dailies
     *   worldevents
 
-12.  The zone
-
+4.  The zone
+	Pretty self explanatory. “Darkshore” in the example. This does not have to be a valid zone, but if it is not, a|Z| (zone) tag must be used on every line of the guide. It controls which map will be used for mapping (which can be overwritten with a |Z| tag), and also what name the guide have in the menu (ESC>Addons>WoW-Pro>Guide List) as well as the name showing at the top of the active guide pane. A better way of changing the guide name is to use the code WoWPro:GuideName(guide, 'name here') discussed below.
+	
     NOTE1: You can provide more information about the guide after a "-" or a "(". For example, a valid zone entry would be Scarlet Enclave (Death Knight) or Durotar - Valley of Trials.
 
-15.  The author
-
-18.  Faction
-
-*   The return value
+5.  The author
+	Again pretty simple. “Ludovicus” in the example.
+	
+6.  Faction
+	The faction the guide is intended for. Can be Horde, Alliance, or Neutral.
+	
+7.  The return value
+	The guide object is returned, which you can now feed into some additional functions to more fully describe the guide.
 
 ### <a name="Guide_Description_Functions">Guide Description Functions</a>
 
 *   WoWPro:GuideLevels(guide, start_level, end_level, mean_level)
-
-*   WoWPro:NewGuideLevels(guide, start_level, end_level, sort_level)
+	This is now Optional.
+	The starting, ending and average level for the quests in the guide. It is not what level you will end up at by doing the guide, it is the required level to get the quests even if you have XP locked down.
+	The start_level controls when a guide will be offered to the user. The mean level sets the "color" of the guide to indicate difficulty. The end_level controls a warning to XP locked users that not all quests in the guide can be completed.
 
 *   WoWPro:GuideIcon(guide, icon_type, icon_reference)
+	The icon to associate with the guide. With an icon_type of "ACH", the icon_reference is the achievment number (like the "Did ## quests in Tanaris").
+	With an icon_type of "PRO", the icon_reference is a profession number.
+	With an icon_type of "ICON", the icon_reference is an icon path.
+	For Achievement guides, setting the correct icon_reference is doubly important, as it also sets the guide name, class and subclass from the game functions
 
 *   WoWPro:GuideClassSpecific(guide, class)
-
+	Tells the system that this guide is restricted to a particular class. Used for the "DeathKnight" only starting zone.
+	
 *   WoWPro:GuideRaceSpecific(guide, race)
-
+	Tells the system that this guide is restricted to a particular race. Used for the "Goblin" or "Worgen" starting zones.
+	
 *   WoWPro:GuideProximitySort(guide)
-
+	Tells the system to sort the steps in order of proximity every time you complete a step.
+	
 *   WoWPro:GuideNextGuide(guide,nextGID)
+	Tells the system which guide to offer as the next guide. For a neutral guide you can use two GIDs separated by a "|" for each faction (Alliance first).
+	
+*   WoWPro:GuideName(guide, name)
+	Gives the guide a custom name while displayed if you don't want it to be the same as the zone name.
+	
+*   WoWPro:GuideNickname(guide, name)
+	A nickname for the GuideID so you can call GuideNextGuide or calls to the guide in the code by a friendly readable name.
+
+*   WoWPro:GuideSort(guide, num)
+	When mean_level is equal you can specify this override to declare the order guides are sorted in the guidelist menu.
 
 *   WoWPro:GuideSteps(guide, ...
-
+	Register the function which returns the big "[[ ... ]]" quoted string of all the guide steps.
+	
 *   Fancy things: But this is really LUA code we are running, so we can do fancy things here. Look at this!
 
     <pre class="bb-code-block">WoWPro:GuideIcon(guide,"Icon",
