@@ -200,6 +200,8 @@ The guide registration functions are what tells the addon the overall informatio
 
 ### <a name="The_Guide_Code">The Guide Code</a>
 
+Finally, to the meat of the guide. Each line of code represents one step in the guide. You can have blank lines if you like to help break up the big block of code, but make sure they are COMPLETELY blank. A single space on an otherwise blank line can cause the guide to not load!
+
 For each line, You have several fields of import. The first is the step type, represented by a single case-sensitive character at the front of the line followed by a space. Step types tell the addon what icon to display, and can also tell the addon how to auto-complete the step.
 
 Right after the step type, you'll see the step text. For quests, this will be the quest name. For location-based steps (run to, fly to, hearth to, etc) this will be the zone or sub-zone name. For other steps, it can vary.
@@ -217,6 +219,7 @@ After the step text come the tags, and this is where most of the "coding" comes 
 
 
 ### <a name="A__Quest_Accept">A – Quest Accept</a>
+Use this every time you direct the player to accept a step.
 
 Example:
 
@@ -224,28 +227,33 @@ Example:
 </pre>
 
 Auto-Completion:
+* When a quest of the specified QID newly appears in the user's quest log.
 
 [[Back to top]](#top)<a name="complete"></a>
 
 ### <a name="C__Quest_Complete">C – Quest Complete</a>
-
+Use this when the player is completing a quest (or part of a quest)
 Example:
 
 <pre class="bb-code-block">C Blood Oath of the Horde |QID|11983|N|Talk to the Taunka'le Refugees.|
 </pre>
 
 Auto-Completion:
-
+* When the quest of the specified QID is marked (complete) in the user's quest log.
 Modifications:
 
 *   Use a |NC| tag to mark the step as non-combat, giving it a cog icon instead of crossed swords.
+*   Use a |CHAT| tag to mark the step as chat, giving it a chat icon instead of crossed swords.
 *   Use a |QO| tag to make the step complete based on one quest objective rather than all of them.
+	+ You can also use|QO| to track each requirement of an objective count. For example if you have a quest the requires you to destroy 3 towers that are always in the same position you can you use |QO|1<1| for the first, |QO|1<2 | for the 2nd and |QO|1<3| for the last. If it shows you have 0/3 towers detstroyed you are saying, with |1<1| if Objective 1 is less than 1 (which is 0, and your progress is 0/3), likewise the final |1<3| you are saying if Objective 1 is less than 3 (your progress is 2/3 towers destroyed).
 
 [[Back to top]](#top)<a name="turnin"></a>
 
 ### <a name="T__Quest_Turnin">T – Quest Turn-in</a>
 
 ### <a name="t__Quest_Turnin_suppressible">t – Quest Turn-in (suppressible)</a>
+
+Use this every time you direct the player to turn in a step. FYI Be aware, abandoning the quest will also cause T steps to autocomplete, if that happens you need to manually un-check.
 
 Example:
 
@@ -254,12 +262,17 @@ t Test Your Strength|QID|29433|M|48.06,67.05|N|To Kerri Hicks.|
 </pre>
 
 Auto-Completion:
+*	When the quest of the specified QID disappears from the user's quest log or after viewing the completion page for the quest.
 
 Skipping:
+*	For a "T" step, if the completion criteria for the quest have not been met, the step will not be skipped. So use a C step if you need it done.
+*	For a "t" step, if the completion criteria for the quest have not been met, the step will be skipped. When it is completed, the "t" will step magically reappear.
 
 [[Back to top]](#top)<a name="run"></a>
 
 ### <a name="R__Run_F__Fly_b__BoatZeppelin_H__Hearth_P__Portal">R – Run F – Fly b – Boat/Zeppelin H – Hearth P - Portal</a>
+
+These steps are all really variations on the same type – a location change.
 
 Hearth steps will automatically provide a use button with the hearth stone on it.
 
@@ -269,17 +282,19 @@ Example:
 </pre>
 
 Auto-Completion:
+*	When the subzone or zone name matches the specified one.
 
 Modifications:
 
 *   Use a |CC| tag to make the step complete when the user reaches a coordinate, rather than a zone name.
 *   Use a |CS| tag to make the step complete when the user passes through a series of coordinates, rather than based on the zone name.
-
 *   also see [|TZ| alternate subzone name](#tzone)
 
 [[Back to top]](#top)<a name="sethearth"></a>
 
 ### <a name="h__Set_Hearth">h – Set Hearth</a>
+
+Instructs the user to set their hearthstone. Make sure to spell the town’s name exactly correctly, or it won’t auto complete correctly.
 
 Example:
 
@@ -287,10 +302,13 @@ Example:
 </pre>
 
 Auto-Completion:
+*	Auto-completes on the message “TOWNNAME is now your home.” TOWNNAME is the name of the subzone showing on your minimap when you are standing at this location, sometimes this is the name of the inn or something else more specific than actual townname
 
 [[Back to top]](#top)<a name="getfp"></a>
 
 ### <a name="f__Get_Flight_Point">f – Get Flight Point</a>
+
+Instructs the user to get the flightpath. While convention suggests you use the subzone name as the step text, it's not required.
 
 Example:
 
@@ -298,10 +316,13 @@ Example:
 </pre>
 
 Auto-Completion:
+*	Auto-completes on the UI message "New flight point discovered". Does not require or use a subzone name.
 
 [[Back to top]](#top)<a name="notetype"></a>
 
 ### <a name="K__Kill_U__Use_B__Buy_r__RepairRestock_l__Loot_L__Level_N__Note">K – Kill U – Use B – Buy r – Repair/Restock l - Loot L - Level N - Note</a>
+
+None of these steps auto-complete on their own. They all behave exactly the same, and you should supply a tag to help them auto-complete if at all possible. Avoid the N type step as much as possible since it doesn't give the user any visual cue on what to do.
 
 Example:
 
@@ -310,9 +331,13 @@ Example:
 
 Auto-Completion:
 
+*	IMPORTANT: This step has no auto-completion on it's own! You'll need to supply a tag to do that. Commonly used tags include |L| and |QO|. The above example uses a |L| tag. You can also effectively auto-complete with the use of an |ACTIVE| or |AVAILABLE| tag followed by a QID, note: -QID means when the quest is NOT active. For Note, Fly, or Run steps, using an ACTIVE tag instead of the QID will make sure that step is only active when that quest is active. Similarly, using an AVAILABLE when those steps lead you to an Accept step will complete them once the quest gets in your quest log. The only tricky thing is when an Run or Portal step is part of a quest and it involves a loading screen. Sometimes if you are lucky there is a QO tag that you may be able to use to auto-complete the step or using the zone name as the step name to complete on that basis.
+
 [[Back to top]](#top)<a name="commentstep"></a>
 
 ### <a name="__Comment_Step">; - Comment Step</a>
+
+Use this to put a comment into the guide. Since the guide lines are in a LUA bracket quote pair, you can not use a LUA double hyphen (--) to comment out a line.
 
 Example:
 
@@ -326,6 +351,8 @@ When the parser encounters a comment step, it records the line, but does nothing
 
 ### <a name="__Treasure_Step">$ - Treasure Step</a>
 
+Use this to register a quest tagged treasure in the game. Many treasures in the game have a flag quest behind them that is completed upon looting the treasure.
+
 Example:
 
 <pre class="bb-code-block">$ Gurun|QID|34839|M|47.00,55.20|Z|Frostfire Ridge|ITEM|111955|N|And [money=120.00]|
@@ -336,6 +363,8 @@ A QID is required for this type of step. The primary item should be indicated in
 [[Back to top]](#top)<a name="trash"></a>
 
 ### <a name="__Trash_Step">* - Trash Step</a>
+
+Use this to delete an item in your inventory. It requires a U tag. If the item is in your inventory, you will be prompted to get rid of the item. The step will auto complete if you delete the item or cancel the delete or if you never had the item in the first place.
 
 Example:
 
