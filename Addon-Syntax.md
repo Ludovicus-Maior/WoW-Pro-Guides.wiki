@@ -1,10 +1,6 @@
-# WoW-Pro Addon Syntax
-
-With the [WoW-Pro Recorder](http://wow-pro.com/wowpro_addon/using_wowpro_recorder), you don't really need to know the syntax (the language the guide files are written in) unless you really want to. However, taking a look at this syntax can help you understand how the addon works and can help you do a better job of writing and designing guides for the addon.
+With the WoW-Pro Recorder, you don't really need to know the syntax (the language the guide files are written in) unless you really want to. However, taking a look at this syntax can help you understand how the addon works and can help you do a better job of writing and designing guides for the addon.
 
 Remember, if you have any specific questions about the addon's syntax, feel free to ask in our Discord chat.
-
-
 
 * * *
 
