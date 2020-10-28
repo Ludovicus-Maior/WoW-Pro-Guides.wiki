@@ -61,7 +61,7 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [|PRE|####| – Prerequisite](#pre)
     *   [|QG|Some text| – Quest Gossip](#qg)
     *   [|QID|####| – Quest ID](#qid)
-    *   [|QO|Some Mob slain: 10/10| – Quest Objective](#qo)
+    *   [|QO|#| – Quest Objective](#qo)
     *   [|R|Orc,Troll,…| – Race](#classrace)
     *   [|RANK| – Rank](#rank)
     *   [|RECIPE| – Recipe](#recipe)
@@ -70,6 +70,7 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [|S!US| – Sticky without an Un-Sticky](#nounsticky)
     *   [|SPELL| – Spell](#spell)
     *   [|T| – Target](#target)
+    *   [|TAXI| - Flight path detection](#taxi)
     *   [|TZ| – Target Zone/Subzone](#tzone)
     *   [|U|####| – Use](#use)
     *   [|US| – Un-Sticky](#sticky)
@@ -865,6 +866,15 @@ This tag allows a step to not be enabled (displayed) if the character can fly in
 
 [[Back to top]](#top)
 
+### <a name="TAXI">|TAXI|flightpath name| - flight path detection </a>
+
+a step with |TAXI|flightpath name| will only show if you have the flightpath specified. When you open the flightpath UI at a flightmaster, and hover over the flightpaths, the names have to match there.
+
+A negative sign before the name i.e. |TAXI|-flightpath name| will negate the step if you don't have the flightpath.
+
+This is implicit in f/F steps, and would primarily be used in R steps to give directions on how to get to a flightpath for someone who didn't have it, 
+
+[[Back to top]](#top)
 ### <a name="TZSubzone_Name__minimap_subzone">|TZ|Subzone Name| – minimap subzone</a>
 
 Use this tag if the name for completion of a R, b, H, F step is for some reason other than what the step text is. Especially useful for you want a step to complete if they fly to a spot where the name at the flight master is NOT the same name as the minimap when they arrive, so you can have completion whether they fly from a flight path or travel there some other way.
