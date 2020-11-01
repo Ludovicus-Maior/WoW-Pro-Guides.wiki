@@ -54,7 +54,7 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [|N|…| – Note](#note)
     *   [|NA| – Not Automatic](#notauto)
     *   [|NC| – Non-Combat](#noncombat)
-    *   [|NOCACHE| - Not Cached (#nocache)
+    *   [|NOCACHE| – Not Cached](#nocache)
     *   [|M|55.55,55.55| – Mapping](#coord)
     *   [|O| – Optional](#optional)
     *   [|P| – Profession](#profession)
@@ -883,7 +883,6 @@ Use this tag if the name for completion of a R, b, H, F step is for some reason 
 also see [R Run, etc](#run)
 
 [[Back to top]](#top)
-
 ### <a name="SPELLSpell_NickNameSpell_ID_Flip__detects_spells_in_characters_spellbook">|SPELL|Spell NickName;Spell ID#; Flip| – detects spells in character's spellbook</a>
 Use this tag to detect if a character has learned a spell or skill.
 
@@ -896,8 +895,7 @@ Warning: not all spells are detectable by this method. Blizzard is not consisten
 This tests for Spells you can put on a button, essentially.
 
 [[Back to top]](#top)
-
-### <a name="NOCACHE">|NOCACHE| - detects if a step is completed by QID vs checked off</a>
+### <a name="|NOCACHE| – Not Cached">|NOCACHE| - detects if a step is completed by QID vs checked off</a>
 The NOCACHE tag is used for guides to not assume a quest is compete when reloaded.   I need to add code use the right check for A and T steps to use NOCACHE to control the query for quest completion and not to record as completed unless the API says it is completed.
 
 [[Back to top]](#top)<a name="comments"></a>
