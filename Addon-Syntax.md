@@ -56,6 +56,7 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [|NC| – Non-Combat](#noncombat)
     *   [|NOCACHE| – Not Cached](#nocache)
     *   [|M|55.55,55.55| – Mapping](#coord)
+    *   [|MID| - Mission ID](#mid)
     *   [|O| – Optional](#optional)
     *   [|P| – Profession](#profession)
     *   [|PET| – Pet Detector](#pet)
@@ -897,5 +898,9 @@ This tests for Spells you can put on a button, essentially.
 [[Back to top]](#top)
 ### <a name="NOCACHE">|NOCACHE| - detects if a step is completed by QID vs checked off</a>
 The NOCACHE tag is used for guides to not assume a quest is compete when reloaded.   I need to add code use the right check for A and T steps to use NOCACHE to control the query for quest completion and not to record as completed unless the API says it is completed.
+
+[[Back to top]](#top)
+### <a name="MID">|MID| - detects if mission has been started at the user's mission table</a>
+The MID tag is used to detect if a Mission has been started, so the step can complete before the mission completes. 
 
 [[Back to top]](#top)<a name="comments"></a>
