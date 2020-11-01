@@ -54,6 +54,7 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [|N|…| – Note](#note)
     *   [|NA| – Not Automatic](#notauto)
     *   [|NC| – Non-Combat](#noncombat)
+    *   [|NOCACHE| - Not Cached (#nocache)
     *   [|M|55.55,55.55| – Mapping](#coord)
     *   [|O| – Optional](#optional)
     *   [|P| – Profession](#profession)
