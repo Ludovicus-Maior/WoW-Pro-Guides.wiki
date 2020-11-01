@@ -897,7 +897,7 @@ This tests for Spells you can put on a button, essentially.
 
 [[Back to top]](#top)
 
-### <a name="NOCACHE">|NOCACHE| - detects if a step is completed by QID vs checked off
+### <a name="NOCACHE">|NOCACHE| - detects if a step is completed by QID vs checked off</a>
 The NOCACHE tag is used for guides to not assume a quest is compete when reloaded.   I need to add code use the right check for A and T steps to use NOCACHE to control the query for quest completion and not to record as completed unless the API says it is completed.
 
 [[Back to top]](#top)<a name="comments"></a>
