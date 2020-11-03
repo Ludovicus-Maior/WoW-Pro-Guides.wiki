@@ -607,8 +607,8 @@ Follow by the name of the mob or NPC you want the user to be able to target.
 
 Two arguments are required: the name of the profession and its "number". There are three optional arguments that follow:
 
-*	|P|Alchemy;171|
-	+ The required form, with the name and profession number. If the toon has at least 1 in Alchemy, the step will activate.
+*	|P|Alchemy;171;0|
+	+ The required form, with the name, profession number and expansion. If the toon has at least 1 in Alchemy, the step will activate.
 
 *	|P|Blacksmithing;164;0+42|
 	+ This adds the profession level, which now has a modifier for expansion (required-see below for table of values) and defaults the level to 1 for that expansion. A "*" can be used to mean max level for the expansion. If the toon has at least 42 (>=) in Blacksmithing, this step will activate.
