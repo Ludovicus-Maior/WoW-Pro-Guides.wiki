@@ -101,9 +101,9 @@ The next pair of `C` steps directs you to what you need to do to fulfill the cri
 
 The next pair of `T` steps directs you to turn-in the quests when you are done.
 
-## Step Structure
+# Step Structure
 
-### The Grammar of a Step Line
+## The Grammar of a Step Line
 
 `<Action> <Step>|<Tags>|` or `<Action> <Step>|<Tags>|; comment` or `; comment`
 There are three possible step lines.
@@ -111,3 +111,24 @@ There are three possible step lines.
 2. Comment lines, which start with a `;` which are largely ignored
 3. Action lines, which start with a single character specifying the action, followed by whitespace, followed by a step name, followed by a bunch of tags and an optional comment after a `;`
 
+### Actions
+Laundry list of actions
+
+### Step Text
+
+### Tags
+1. Tags with no argument (boolean tags)
+2. Tags with an argument
+3. Tags with multiple arguments
+   - The top level separator for most tags is a `;` marking off an ordered list of items. Some items may be composites and use `,` for the second level of separator
+   - Some quest id tags use operator separators, i.e. either `^` or `&`.  This is used to indicate that any one of the quest ids may evaluate true (`^`) or that all must evaluate true (`&`).
+   - Quest/Scenario objective tags can optionally use operator separators to specify partial completion conditions: `<`, `=`, `>`.
+
+
+# Step Processing
+
+## Action Classes
+
+### Mandatory Quest ID Actions
+
+### Optional Quest ID Actions
