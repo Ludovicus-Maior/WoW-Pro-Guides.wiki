@@ -39,4 +39,55 @@ These guides help you level up your professions.  There are two kinds of guides 
 ### World Event Guides
 These are special quest guides oriented around yearly (Midsummer) or monthly (Darkmoon Faire) events.
 
-
+## Guide Structure
+Every guide has two parts, the guide reference (in Guides.xml in some directory) and the guide file itself (say Ludo_Anglers.lua).
+### Guide Reference (aka Guides.xml).
+In every guide directory, there is a Guides.xml file that controls the loading of the guide files.
+For example, in `WoWPro_Dailies/Neutral/Guides.xml` we find:
+```xml
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+  ...
+  <Script file="Ludo_ArgDawn.lua"/>
+  <Script file="Ludo_Anglers.lua"/>
+  ...
+</Ui>
+```
+By convention, these are in alphabetical order. The Script XML element tells the addon loader to load that script.
+### Guide File
+Every guide has the same rough shape. It is a stylized Lua script that registers the guide, adds meta-information about the guide and then provides all the steps to the guide.  This is a truncated view of `Ludo_Anglers.lua` to get you started:
+```lua
+local guide = WoWPro:RegisterGuide("LudoAnglers",'Dailies', "Krasarang Wilds", "Ludovicus", "Neutral")
+WoWPro:GuideLevels(guide,90,90,90)
+WoWPro.Dailies:GuideFaction(guide,1302) --  "The Anglers Reputation"
+WoWPro:GuideSteps(guide, function()
+return [[
+...
+]]
+end)
+```
+### Guide Registration
+The guide registration is one of the two mandatory lines in a guide file.  Lets take this one apart:
+```lua
+local guide = WoWPro:RegisterGuide("LudoAnglers",'Dailies', "Krasarang Wilds", "Ludovicus", "Neutral")
+```
+The call to `WoWPro:RegisterGuide` takes 5 mandatory arguments and one optional argument:
+1. The `Guide ID`, the internal unique name for the guide.  If the guide it faction specific, it can share the same guide id as it faction twin.  This used to not be the case when we were using the wow-pro website as the primary store for the guides, so you will see faction dependent guide ids for some of the older guides.
+2. The `Guide Type`, one of `Achievements`, `Dailies`, `Leveling`, `Profession`, or `WorldEvents`.  Each guide type **may** need additional meta-data in order to work.
+3. The `Zone Name`, 
+4. The `Author Name`,
+5. The `Faction`,
+6. The `Release`
+### The Guide Steps
+The guide steps is the other mandatory part of guide file. Lets take this apart:
+```lua
+WoWPro:GuideSteps(guide, function()
+return [[
+A Quest(s) from John "Big Hook" Marsock|QID|30754^30753|M|71.7,40.1|N|From John "Big Hook" Marsock, if he is offering|
+C Bright Bait|QID|30754|M|66.50,34.08;59.67,39.42;62.08,37.11;61.45,33.88;59.40,33.70;64.41,36.00;59.51,37.07;64.05,31.48|CN|N|Go north into the forest and look for them on the roots of trees. Careful with the tigers.|
+C Frenzied Reef Shark|QID|30753|M|68.2,42.2|QO|1|N|Jump on the shark. Hit all three buttons on cooldown, 123. If you get thrown, ask John for another shark.|
+T Bright Bait|QID|30754|M|71.7,40.1|N|From John "Big Hook" Marsock|
+T Jumping the Shark|QID|30753|M|71.7,40.1|N|From John "Big Hook" Marsock|
+N All done today!|
+]]
+end)
+```
