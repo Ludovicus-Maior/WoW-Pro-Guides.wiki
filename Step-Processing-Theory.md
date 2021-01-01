@@ -132,3 +132,9 @@ Laundry list of actions
 ### Mandatory Quest ID Actions
 
 ### Optional Quest ID Actions
+
+## Tag Classes
+
+### Activation Tags
+
+### 
