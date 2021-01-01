@@ -34,6 +34,9 @@ Leveling guide quest also have a rank associated with them.  Ranks are:
 3. The zone quests and all the zone rares and treasures.
 
 ### Profession Guides
+These guides help you level up your professions.  There are two kinds of guides here.  One set of guides help you buy items for professions that can sometimes also be sold on the Auction House, i.e. purchase guides.  The rest of the guides tell you what to train for, what to buy and what to make to level up your profession skills.  If you decide to not follow the guide and make something else, that is just fine, the guide just adapts to your current skill level and makes the next recommendation.  Nearly every step in these guides are `M` or `N` steps with `P` tags.
 
 ### World Event Guides
+These are special quest guides oriented around yearly (Midsummer) or monthly (Darkmoon Faire) events.
+
 
