@@ -91,3 +91,7 @@ N All done today!|
 ]]
 end)
 ```
+In this case, we are calling the `WoWPro:GuideSteps` function and providing it with two parameters, the guide from the earlier call to `WoWPro:RegisterGuide` and a function (`function()`) which returns a long multi-line string, i.e. `return [[` and `]]; end)`.
+Each line in the guide is an instruction to the guide parser, which lays out the sequence of steps to be presented to the user.
+In this case, we need to talk to John "Big Hook" Marsock" and he may offer one of two quests.  The `QID` tag lists out the two quests he can offer by quest id, the `M` tag tells the addon where to point the TomTom arrow to help you find John, and the `N` tag contains the text to present to the user.  The step type `A` tells you this is a quest **a**ccept step and the step name, `Quest(s) from John "Big Hook" Marsock` gets displayed in a bigger font.
+
