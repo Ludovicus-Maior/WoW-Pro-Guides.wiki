@@ -92,6 +92,22 @@ N All done today!|
 end)
 ```
 In this case, we are calling the `WoWPro:GuideSteps` function and providing it with two parameters, the guide from the earlier call to `WoWPro:RegisterGuide` and a function (`function()`) which returns a long multi-line string, i.e. `return [[` and `]]; end)`.
-Each line in the guide is an instruction to the guide parser, which lays out the sequence of steps to be presented to the user.
+
+Each line in the guide is an instruction to the guide parser, which lays out the sequence of steps to be presented to the user.'
+
 In this case, we need to talk to John "Big Hook" Marsock" and he may offer one of two quests.  The `QID` tag lists out the two quests he can offer by quest id, the `M` tag tells the addon where to point the TomTom arrow to help you find John, and the `N` tag contains the text to present to the user.  The step type `A` tells you this is a quest **a**ccept step and the step name, `Quest(s) from John "Big Hook" Marsock` gets displayed in a bigger font.
+
+The next pair of `C` steps directs you to what you need to do to fulfill the criteria of the quest you got. Only one of them will show depending on which quest you got.  The other one turns itself off.
+
+The next pair of `T` steps directs you to turn-in the quests when you are done.
+
+## Step Structure
+
+### The Grammar of a Step Line
+
+`<Action> <Step>|<Tags>|` or `<Action> <Step>|<Tags>|; comment` or `; comment`
+There are three possible step lines.
+1. Empty lines consisting on whitespace, which are ignored,
+2. Comment lines, which start with a `;` which are largely ignored
+3. Action lines, which start with a single character specifying the action, followed by whitespace, followed by a step name, followed by a bunch of tags and an optional comment after a `;`
 
