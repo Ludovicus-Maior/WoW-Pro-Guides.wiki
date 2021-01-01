@@ -135,6 +135,27 @@ Laundry list of actions
 
 ## Tag Classes
 
-### Activation Tags
+### Flavor Tags
+These tags just change the appearance of a step.
+Chat, No Combat
 
-### 
+### Context Tags
+These tags provide information about the step.
+Note tag, Map tag.
+
+### Activation Tags
+These tags will prevent a step from activating unless their condition is met.  However, they will not complete a step if their condition is not met.
+PRE, ACTIVE, 
+
+Some activation tags work at the parsing process, because their conditions are immutable.
+Sex, race, class, and faction (mostly). The panda problem.
+
+### Completion Tags
+These tags will complete a step if their condition is met.
+LEAD
+
+### Combination Tags
+These tags will prevent a step from activating until their activating condition is met.
+Once their completion condition is met, they will complete the step.
+
+Reputation, Profession
