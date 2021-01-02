@@ -613,10 +613,10 @@ Two arguments are required: the name of the profession and its "number". There a
 *	|P|Blacksmithing;164;0+42|
 	+ This adds the profession level, which now has a modifier for expansion (required-see below for table of values) and defaults the level to 1 for that expansion. A "*" can be used to mean max level for the expansion. If the toon has at least 42 (>=) in Blacksmithing, this step will activate.
 
-*	|P|Enchanting;333;0+42;1|
-	+ This sets the profession max level flag. A non zero value flips the sense of the profession level test. I.e. the toon would need less than 42 in Enchanting for this step to activate.
+*	|P|Enchanting;333;0+42;true|
+	+ This sets the profession flip flag. A true/non-zero value flips the sense of the profession level test. I.e. the toon would need less than 42 in Enchanting for this step to activate.
 
-*	|P|Engineering;202;0+*;0;150|
+*	|P|Engineering;202;0+*;false;150|
 	+ This sets the profession max skill level. This defaults to 0. It will active the step if the current max profession level the toon could get without re-training is less than the argument. So this would require the toon to have Engineering(200).
 
 The allowed values for the profession names and numbers are:
@@ -650,6 +650,7 @@ The allowed values for the Expansion variable are
 *	8 SL - Max 175
 
 In addition, if the step is an "A" step and you do not have the profession, the step and QID are marked as skipped.
+If this is an "M" step, any racial modifiers will be subtracted from the profession level and the max skill level.
 
 [[Back to top]](#top)<a name="waycomplete"></a>
 
