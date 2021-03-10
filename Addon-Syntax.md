@@ -48,8 +48,9 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [|CS| – Coordinate Auto-complete in Sequence](#waycomplete)
     *   [|FLY|XXX| – Step will not be enabled if the character can fly in the referenced content](#fly)
     *   [|ITEM|######| - Links an item at the beginning of the step note](#item)
+    *   [|IZ|Zone| - In Zone] (#inzone)  
     *   [|L|####| – Loot](#loot)
-    *   [|LEAD| – Lead In Quest](#lead)
+    *   [|LEAD|qid| – Lead In Quest](#lead)
     *   [|LVL| – Level](#level)
     *   [|N|…| – Note](#note)
     *   [|NA| – Not Automatic](#notauto)
@@ -571,6 +572,13 @@ Auto-Completion:
 ### <a name="ITEM__Item__followed_by_item_number">|ITEM|######| – Item - followed by item number</a>
 
 Use this tag to show an item related to the step. The icon (which can be moused over for details) and the item name will be prepended to the note text. (i.e. placed in front of the text that follows the |N|) Usually this would be the drop from the rare mob or treasure. This is a link, not a clickable "use" item. (for Use items use the |U| tag)
+
+[[Back to top]](#top)<a name="level"></a>
+
+### <a name="IZ_followed_by_zone">|IZ|Zone| – IZ - followed by zone name</a>
+
+Use this tag to show a step only when in a particular zone.  This can be used with floating stickies S!US or C steps
+where the mobs are only found in a particular Zone or Sub-zone.
 
 [[Back to top]](#top)<a name="level"></a>
 
