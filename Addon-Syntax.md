@@ -575,7 +575,7 @@ Use this tag to show an item related to the step. The icon (which can be moused 
 
 [[Back to top]](#top)<a name="level"></a>
 
-### <a name="IZ_followed_by_zone">|IZ|Zone| – IZ - followed by zone name</a>
+### <a name="INZONE_followed_by_zone">|IZ|Zone| – IZ - followed by zone name</a>
 
 Use this tag to show a step only when in a particular zone.  This can be used with floating stickies S!US or C steps
 where the mobs are only found in a particular Zone or Sub-zone.
