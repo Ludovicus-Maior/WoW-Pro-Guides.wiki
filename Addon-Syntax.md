@@ -539,7 +539,7 @@ A general note for the step to add additional information. Please try to limit t
 
 [[Back to top]](#top)
 
-### <a name="coord">|M|55.55;55.55| – Mapping</a>
+### <a name="coord">|M|55.55,55.55| – Mapping</a>
 
 List coordinates here. You can list multiple coordinates by separating them with semicolons ";". Make sure you list coordinates for every step! The addon CAN get coordinates from the in-game quest blobs, but we'd rather have our own coordinates listed.
 
