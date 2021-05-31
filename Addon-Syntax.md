@@ -612,7 +612,7 @@ Alternate usage - Step - hiding:
 
 ### <a name="lead">|LEAD| – Lead In Quest</a>
 
-Use for lead in or breadcrumb type quests, followed by the QID for the quest it leads to. This step will be checked off if the user has already completed the quest it leads up to.
+Use for lead in or breadcrumb type quests, followed by the QID for the quest it leads to. This step will be checked off if the user has already completed the quest it leads up to or has the quest it leads up to active in their log.
 
 Auto-Completion:
 
