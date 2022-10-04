@@ -14,10 +14,12 @@ TABLE OF CONTENTS
 
 DOWNLOADING THE RECORDER 
 
-To get started, you’ll need to download the guide recorder. There are versions available on Curse and WoW Interface, but I’ve got a handy link here that includes: 
+To get started, you’ll need to download the guide recorder but I’ve got a handy link here that includes: 
 •	The In-Dev (most up to date) version of the WoW-Pro Addon 
 •	The most current guides 
 •	WoW-Pro Recorder 
+
+[Download Here](https://github.com/Ludovicus-Maior/WoW-Pro-Guides)
 
 Unzip the file into your beta addons folder. You should have eight separate folders: 
 •	WoWPro 
