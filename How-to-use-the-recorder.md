@@ -142,6 +142,7 @@ Well, lucky you, it’s really easy to submit your code to the addon! All you ha
 Remember that not only are we trying to get a lot of addon guides done, we also want to make more « paper » guides – guides here on our website. If you’d like to make a paper guide based on your (or someone else’s) recorded guide, go ahead! You already have most of the information you need for your guide at your fingertips – all you need are maps and screenshots. The recorder file makes a very nice outline, as well, with steps that can be easily moved around to make the best questing route. 
 
 FREQUENTLY ASKED QUESTIONS 
+
 Register Guide doesn’t seem to do anything – I don’t see my guide being recorded! Is the addon broken? 
 •	No – you probably didn’t hit enter for every single field. Go through them and try hitting enter for each. 
 
