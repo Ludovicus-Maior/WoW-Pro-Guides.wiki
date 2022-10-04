@@ -194,9 +194,13 @@ Step Name:
   
 Tags: 
 •	The rest of the step is defined by tags. Tags basically either flag the step for a special function, or feed a piece of information to the addon. The most common tags are map tags, note tags, and quest ID tags. There are a LOT more tags, too, but I won’t cover them all here. 
+
 o	|QID|24504| = Tags the step as being tied to quest #24504. EVERY step must have a quest ID! 
+
 o	|M|37.36,16.70| = Tells TomTom where to map it’s arrow to. 
+
 o	|N|To Tunawa Stillwind.| = Displays “To Tunawa Stillwind” as a note for this step. These should be limited to one or two sentences – we want to minimize reading as much as possible! 
+
   
 This covers the basics of the pseudo-code. It would be really awesome if people wanted to improve their guide file code before submitting it, since it’s pretty bare-bones otherwise. However, some guide code is MUCH better than no guide code, so if you don’t feel comfortable doing this, don’t worry about it! 
 If you’d like to learn more about the pseudo-code and how to use it, check out the addon’s documentation page! 
