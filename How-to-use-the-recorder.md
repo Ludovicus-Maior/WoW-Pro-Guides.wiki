@@ -136,12 +136,19 @@ Note that with the advanced features recently added to the recorder, it’s no l
 If you would like to do a bit more advanced work with the guide file, please read this section. No coding knowledge of any sort is needed – the guide files are written in pseudo-code and they are very easy to understand once you have a key. 
 First of all, open up your favourite simple text editor. I prefer Notepad++, it’s a WONDERFUL editor with lots of very nice features. 
 Open up a new text file. Now, hit the save button on the recorder to bring up the code for your guide. Select all (Ctrl+A for PC users) and copy (Ctrl+C for PC users). Paste your code into your new file. 
+
 You should see something that looks similar to this: 
+
 A Clear the High Road|QID|24504|M|31.42,13.32|N|From Nura Pathfinder.| 
+
 f Hunter's Hill|QID|24504|M|39.75,20.18|N|At Unega.| 
+
 h Hunter's Hill|QID|24504|M|39.30,20.05|N|At Innkeeper Hurnahet.| 
+
 C Clear the High Road|QID|24504|M|35.93,15.58| 
+
 L Level 30|QID|24504|N|You should be around level 30 by this point| 
+
 T Clear the High Road|QID|24504|M|37.36,16.70|N|To Tunawa Stillwind.| 
   
 First, I’ll explain how to read this stuff and what it means. Then, I’ll tell you how you can improve your guide file’s code to make it even better! 
