@@ -1,6 +1,5 @@
 In this guide, I’ll go over how to use the WoW-Pro Recorder to help you write leveling guides.
 
-Coming Soon: The Recorder will soon have the ability to add notes to quests, add custom steps, and delete steps on the fly, but right now all it can do is record automated steps. I’ll post comments on this guide, as well as update the guide, when the new features are added to the recorder. 
 TABLE OF CONTENTS 
   
 1.	Downloading the Recorder 
@@ -12,7 +11,9 @@ TABLE OF CONTENTS
 7.	Submitting Your Work 
 8.	Frequently Asked Questions 
 9.	Comments 
+
 DOWNLOADING THE RECORDER 
+
 To get started, you’ll need to download the guide recorder. There are versions available on Curse and WoW Interface, but I’ve got a handy link here that includes: 
 •	The In-Dev (most up to date) version of the WoW-Pro Addon 
 •	The most current guides 
@@ -30,6 +31,7 @@ Unzip the file into your beta addons folder. You should have eight separate fold
 Everything should be ready to go – fire up the client and log in! By default WoWPro_Recorder is disabled, so you need to enable it in your addons list for each character you will use it on. 
 
 CREATING A NEW GUIDE 
+
 If you’d like to append a guide that’s already been created, skip to the Editing an Existing Guide section below. 
 To create a new guide, simply click on the « new » button. It’s toward the right side of the Recorder’s bar, and it looks like a piece of blank paper. 
 This will bring up a dialog box asking what type of guide you’d like to create. For now, we only have one type, and that’s Leveling! Select it. 
@@ -41,11 +43,13 @@ Once all of the fields are filled out, just hit « Register Guide ». If you did
 Now that you have a new guide, you can start recording! Skip to the Recording section below. 
 
 EDITING AN EXISTING GUIDE 
+
 If you want to add to one of the guides that’s already included in the addon, OR if you have saved a guide using the recorder and would like to edit it, this section will explain how to do that. 
 All you need to do is open up the guide you want from the guide list, just as you would if you wanted to play it! Don’t worry if it’s already completed – if the recorder is enabled, the addon doesn’t automatically ask if you want to go to the next guide. 
 Note: Guides saved with the recorder currently aren’t displayed on the guide list. Instead, you can access them by clicking the « Open Guide » button (it looks like a folder). This will open a dialog where you can select the guide you want to edit. This list will contain ALL guides, both those in the WoWPro_Leveling folder, and those you’ve saved using the Recorder. 
 
 RECORDING 
+
 First of all – the recorder is set to « REC » or record, by default. You can use the record (circle) and stop (square) buttons to toggle between recording and not recording. This can be useful in several situations. Say for example you take a break to do an instance – you can stop recording during the instance so instance quests aren’t tracked. Similarly, if you for example need to abandon and re-accept a quest, you can stop the recorder so the second accept step isn’t tracked. 
 Once you have the guide you want loaded and the recorder is set to « REC », you really don’t have to do anything – just play the game! It can be useful, however, to keep in mind the things that the guide recorder records. 
 •	Accept steps: 
@@ -76,13 +80,16 @@ o	Innkeeper name (if you have them targeted)
 •	Level Up Steps: 
 o	Your level as the title 
 o	Quest ID of the last quest you accepted 
+
 If you make a mistake while recording, you can delete the last step recorded by using the minus (-) button. 
 I recommend recording while in scroll mode. This will allow you to see what you are recording. You’ll note that the bottom step will be highlighted – this is the active recorder step. New steps will be placed AFTER this step. This is also the step that will be edited when using the edit or delete buttons. 
 To change steps, simply left-click on a different step! You can also right-click a step to open a small menu. With this menu, you can move the step up, down, or clone it. 
 You can add new steps by clicking the « Add Step » button – it looks like a plus (+) sign. You can choose to have the recorder automatically fill in information from one of your quests, or you can fill everything in for a step from scratch. 
 You can also edit the selected step by clicking the « Edit Step » button – it looks like a pencil. 
 Now that you know how to record, you need to know what to do with the data you are gathering. 
+
 SAVING YOUR WORK 
+
 Though the recorder does save your work automatically when a new step is added, it’s still wise to save it manually, and often! That’s because when WoW closes unexpectedly, it doesn’t always save it’s saved variables, and your data may be lost! 
 You can save your work at any time by clicking on the save button. It’s on the far right of the Recorder’s bar, and it looks like a little disk. 
 Clicking this button does two things. 
@@ -91,6 +98,7 @@ SECOND: It will open a dialog box which contains the code for your guide. This i
 Just hit that save button often and you’ll be okay, I’ll try to get an auto-save feature enabled soon! 
 
 WORKING WITH THE FILE 
+
 Note that with the advanced features recently added to the recorder, it’s no longer necessary to work directly with the file. Reading this section still may give you some insight into how the files work, though, which can be useful. 
 If you would like to do a bit more advanced work with the guide file, please read this section. No coding knowledge of any sort is needed – the guide files are written in pseudo-code and they are very easy to understand once you have a key. 
 First of all, open up your favourite simple text editor. I prefer Notepad++, it’s a WONDERFUL editor with lots of very nice features. 
@@ -137,6 +145,7 @@ This covers the basics of the pseudo-code. It would be really awesome if people 
 If you’d like to learn more about the pseudo-code and how to use it, check out the addon’s documentation page! 
  
 SUBMITTING YOUR WORK 
+
 So now you’ve got some stuff recorded – maybe you even edited the code to make it a bit nicer. What do you do with it? 
 Well, lucky you, it’s really easy to submit your code to the addon! All you have to do is make a comment on this page containing your copy/pasted code! Be sure to disable rich text and set the input format to bbcode so the line break don’t get wrapped. I’ll look it over, and if it seems sound, I’ll put it into the addon! 
 Remember that not only are we trying to get a lot of addon guides done, we also want to make more « paper » guides – guides here on our website. If you’d like to make a paper guide based on your (or someone else’s) recorded guide, go ahead! You already have most of the information you need for your guide at your fingertips – all you need are maps and screenshots. The recorder file makes a very nice outline, as well, with steps that can be easily moved around to make the best questing route. 
