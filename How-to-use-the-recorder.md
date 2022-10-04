@@ -140,11 +140,17 @@ Open up a new text file. Now, hit the save button on the recorder to bring up th
 You should see something that looks similar to this: 
 
 A Clear the High Road|QID|24504|M|31.42,13.32|N|From Nura Pathfinder.| 
+
 f Hunter's Hill|QID|24504|M|39.75,20.18|N|At Unega.| 
+
 h Hunter's Hill|QID|24504|M|39.30,20.05|N|At Innkeeper Hurnahet.| 
+
 C Clear the High Road|QID|24504|M|35.93,15.58| 
+
 L Level 30|QID|24504|N|You should be around level 30 by this point| 
+
 T Clear the High Road|QID|24504|M|37.36,16.70|N|To Tunawa Stillwind.| 
+
   
 First, I’ll explain how to read this stuff and what it means. Then, I’ll tell you how you can improve your guide file’s code to make it even better! 
 Anatomy of a guide step: Each step is only ONE LINE of code. A new line means a new step to the addon. 
