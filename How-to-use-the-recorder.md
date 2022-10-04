@@ -26,14 +26,23 @@ To get started, you’ll need to download the guide recorder but I’ve got a ha
 [Download Here](https://github.com/Ludovicus-Maior/WoW-Pro-Guides)
 
 Unzip the file into your beta addons folder. You should have eight separate folders: 
+
 •	WoWPro 
+
 •	WoWPro_Achievements 
+
 •	WoWPro_Dailies 
+
 •	WoWPro_Leveling 
+
 •	WoWPro_Profession 
+
 •	WoWPro_Recorder (disabled by default) 
+
 •	WoWPro_Utilities (not an addon) 
+
 •	WoWPro_WorldEvents 
+
 Everything should be ready to go – fire up the client and log in! 
 By default WoWPro_Recorder is disabled, so you need to enable it in your addons list for each character you will use it on. 
 
