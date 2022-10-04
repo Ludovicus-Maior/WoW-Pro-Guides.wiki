@@ -30,7 +30,8 @@ Unzip the file into your beta addons folder. You should have eight separate fold
 •	WoWPro_Recorder (disabled by default) 
 •	WoWPro_Utilities (not an addon) 
 •	WoWPro_WorldEvents 
-Everything should be ready to go – fire up the client and log in! By default WoWPro_Recorder is disabled, so you need to enable it in your addons list for each character you will use it on. 
+Everything should be ready to go – fire up the client and log in! 
+By default WoWPro_Recorder is disabled, so you need to enable it in your addons list for each character you will use it on. 
 
 CREATING A NEW GUIDE 
 
@@ -38,7 +39,9 @@ If you’d like to append a guide that’s already been created, skip to the Edi
 To create a new guide, simply click on the « new » button. It’s toward the right side of the Recorder’s bar, and it looks like a piece of blank paper. 
 This will bring up a dialog box asking what type of guide you’d like to create. For now, we only have one type, and that’s Leveling! Select it. 
 This will being up a new window. Now, some of these fields will be automatically filled out. I need to make this very very clear: 
+
 YOU HAVE TO HIT « ENTER » FOR EVERY SINGLE FIELD EVEN IF IT’S ALREADY FILLED OUT! 
+
 I plan to fix this in the future but for now please just hit enter in each field. Sorries! 
 Note that the stuff you put in these fields isn’t really that important, and can always be edited later. 
 Once all of the fields are filled out, just hit « Register Guide ». If you did it correctly, your guide window will change to a mostly blank guide with one step, called « First Step ». If it doesn’t change, it means you didn’t hit enter for every field – try going through them all again. 
@@ -54,33 +57,61 @@ RECORDING
 
 First of all – the recorder is set to « REC » or record, by default. You can use the record (circle) and stop (square) buttons to toggle between recording and not recording. This can be useful in several situations. Say for example you take a break to do an instance – you can stop recording during the instance so instance quests aren’t tracked. Similarly, if you for example need to abandon and re-accept a quest, you can stop the recorder so the second accept step isn’t tracked. 
 Once you have the guide you want loaded and the recorder is set to « REC », you really don’t have to do anything – just play the game! It can be useful, however, to keep in mind the things that the guide recorder records. 
+
 •	Accept steps: 
+
 o	Quest Name 
+
 o	Quest ID 
+
 o	Location (including zone if it’s different from the title zone) 
+
 o	Quest giver name (if you have them targeted) 
+
 •	Complete steps: 
+
 o	Quest Name 
+
 o	Quest ID 
+
 o	Location of the LAST place you completed a quest objective 
+
 o	Use items for the quest 
+
 •	Turn-In steps: 
+
 o	Quest Name 
+
 o	Quest ID 
+
 o	Location (including zone if it’s different from the title zone) 
+
 o	Quest giver name (if you have them targeted) 
+
 •	Get Flight Path Steps: 
+
 o	Location as the title 
+
 o	Quest ID of the last quest you accepted 
+
 o	Location (including zone if it’s different from the title zone) 
+
 o	Flight master name (if you have them targeted) 
+
 •	Set Hearth Steps: 
+
 o	Location as the title 
+
 o	Quest ID of the last quest you accepted 
+
 o	Location (including zone if it’s different from the title zone) 
+
 o	Innkeeper name (if you have them targeted) 
+
 •	Level Up Steps: 
+
 o	Your level as the title 
+
 o	Quest ID of the last quest you accepted 
 
 If you make a mistake while recording, you can delete the last step recorded by using the minus (-) button. 
