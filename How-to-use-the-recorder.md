@@ -227,11 +227,14 @@ Remember that not only are we trying to get a lot of addon guides done, we also 
 FREQUENTLY ASKED QUESTIONS 
 
 Register Guide doesn’t seem to do anything – I don’t see my guide being recorded! Is the addon broken? 
+
 •	No – you probably didn’t hit enter for every single field. Go through them and try hitting enter for each. 
 
 My guide won’t save, what’s going on? I’m getting lua errors when I try to save! 
+
 •	In all likelihood, you didn’t actually make a new guide and instead tried to record on the « Nil Guide » – the « No guide is currently loaded » guide. This will indeed produce errors. Make sure you click that « New Guide » button before starting! 
 
 I was testing a guide, and when I got to the end, it started repeating! What happened? 
+
 •	You probably accidentally had REC on while you were testing! Don’t worry – the Recorder can’t actually modify any of the files included with the levelling addon, so the double steps won’t be saved over the real guide. However you WILL need to delete your WTF file for the Recorder before you can access the original guide. Make sure to back up your work first!
 
