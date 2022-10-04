@@ -115,21 +115,37 @@ First, I’ll explain how to read this stuff and what it means. Then, I’ll tel
 Anatomy of a guide step: Each step is only ONE LINE of code. A new line means a new step to the addon. 
 Step Type: 
 •	The first letter that you see all by it self at the beginning of the line is the step type. Every step has a step type. These are the types of steps that the addon can process: 
+
 o	A = “Accept” 
+
 o	C = “Complete” 
+
 o	T = “Turn in” 
+
 o	K = “Kill” 
+
 o	R = “Run to” 
+
 o	H = “Hearth to” 
+
 o	h = “Set hearth to” 
+
 o	F = “Fly to” 
+
 o	f = “Get flight path for” 
+
 o	N = “Note:” 
+
 o	B = “Buy” 
+
 o	b = “Boat or Zeppelin” 
+
 o	U = “Use” 
+
 o	L = “Level” 
+
 o	r = “Repair/Restock” 
+
 •	The Recorder only automatically creates A, C, T, h, f, and L type steps. If you want the guide to have other types of steps, you’ll need to add them in yourself. 
   
 Step Name: 
