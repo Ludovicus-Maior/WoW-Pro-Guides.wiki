@@ -15,9 +15,13 @@ TABLE OF CONTENTS
 DOWNLOADING THE RECORDER 
 
 To get started, you’ll need to download the guide recorder but I’ve got a handy link here that includes: 
+
 •	The In-Dev (most up to date) version of the WoW-Pro Addon 
+
 •	The most current guides 
+
 •	WoW-Pro Recorder 
+
 
 [Download Here](https://github.com/Ludovicus-Maior/WoW-Pro-Guides)
 
