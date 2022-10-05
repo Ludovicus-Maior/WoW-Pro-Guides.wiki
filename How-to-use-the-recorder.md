@@ -73,59 +73,59 @@ Once you have the guide you want loaded and the recorder is set to « REC », yo
 
 •	Accept steps: 
 
-o	Quest Name 
+•	Quest Name 
 
-o	Quest ID 
+•	Quest ID 
 
-o	Location (including zone if it’s different from the title zone) 
+•	Location (including zone if it’s different from the title zone) 
 
-o	Quest giver name (if you have them targeted) 
+•	Quest giver name (if you have them targeted) 
 
 •	Complete steps: 
 
-o	Quest Name 
+•	Quest Name 
 
-o	Quest ID 
+•	Quest ID 
 
-o	Location of the LAST place you completed a quest objective 
+•	Location of the LAST place you completed a quest objective 
 
-o	Use items for the quest 
+•	Use items for the quest 
 
 •	Turn-In steps: 
 
-o	Quest Name 
+•	Quest Name 
 
-o	Quest ID 
+•	Quest ID 
 
-o	Location (including zone if it’s different from the title zone) 
+•	Location (including zone if it’s different from the title zone) 
 
-o	Quest giver name (if you have them targeted) 
+•	Quest giver name (if you have them targeted) 
 
 •	Get Flight Path Steps: 
 
-o	Location as the title 
+•	Location as the title 
 
-o	Quest ID of the last quest you accepted 
+•	Quest ID of the last quest you accepted 
 
-o	Location (including zone if it’s different from the title zone) 
+•	Location (including zone if it’s different from the title zone) 
 
-o	Flight master name (if you have them targeted) 
+•	Flight master name (if you have them targeted) 
 
 •	Set Hearth Steps: 
 
-o	Location as the title 
+•	Location as the title 
 
-o	Quest ID of the last quest you accepted 
+•	Quest ID of the last quest you accepted 
 
-o	Location (including zone if it’s different from the title zone) 
+•	Location (including zone if it’s different from the title zone) 
 
-o	Innkeeper name (if you have them targeted) 
+•	Innkeeper name (if you have them targeted) 
 
 •	Level Up Steps: 
 
-o	Your level as the title 
+•	Your level as the title 
 
-o	Quest ID of the last quest you accepted 
+•	Quest ID of the last quest you accepted 
 
 If you make a mistake while recording, you can delete the last step recorded by using the minus (-) button. 
 I recommend recording while in scroll mode. This will allow you to see what you are recording. You’ll note that the bottom step will be highlighted – this is the active recorder step. New steps will be placed AFTER this step. This is also the step that will be edited when using the edit or delete buttons. 
@@ -170,35 +170,35 @@ Anatomy of a guide step: Each step is only ONE LINE of code. A new line means 
 Step Type: 
 •	The first letter that you see all by it self at the beginning of the line is the step type. Every step has a step type. The types of steps that the addon can process are found [Here](https://github.com/Ludovicus-Maior/WoW-Pro-Guides/wiki/Addon-Syntax) They include but are not limited to:
 
-o	A = “Accept” 
+•	A = “Accept” 
 
-o	C = “Complete” 
+•	C = “Complete” 
 
-o	T = “Turn in” 
+•	T = “Turn in” 
 
-o	K = “Kill” 
+•	K = “Kill” 
 
-o	R = “Run to” 
+•	R = “Run to” 
 
-o	H = “Hearth to” 
+•	H = “Hearth to” 
 
-o	h = “Set hearth to” 
+•	h = “Set hearth to” 
 
-o	F = “Fly to” 
+•	F = “Fly to” 
 
-o	f = “Get flight path for” 
+•	f = “Get flight path for” 
 
-o	N = “Note:” 
+•	N = “Note:” 
 
-o	B = “Buy” 
+•	B = “Buy” 
 
-o	b = “Boat or Zeppelin” 
+•	b = “Boat or Zeppelin” 
 
-o	U = “Use” 
+•	U = “Use” 
 
-o	L = “Level” 
+•	L = “Level” 
 
-o	r = “Repair/Restock” 
+•	r = “Repair/Restock” 
 
 •	The Recorder only automatically creates A, C, T, h, f, and L type steps. If you want the guide to have other types of steps, you’ll need to add them in yourself. 
   
@@ -208,19 +208,19 @@ Step Name:
 Tags: 
 •	The rest of the step is defined by tags. Tags basically either flag the step for a special function, or feed a piece of information to the addon. The most common tags are map tags, note tags, and quest ID tags. There are a LOT more tags, too, but I won’t cover them all here. 
 
-o	|QID|24504| = Tags the step as being tied to quest #24504. EVERY step must have a quest ID! 
+•	|QID|24504| = Tags the step as being tied to quest #24504. EVERY step must have a quest ID! 
 
-o	|M|37.36,16.70| = Tells TomTom where to map it’s arrow to. 
+•	|M|37.36,16.70| = Tells TomTom where to map it’s arrow to. 
 
-o	|N|To Tunawa Stillwind.| = Displays “To Tunawa Stillwind” as a note for this step. These should be limited to one or two sentences – we want to minimize reading as much as possible! The recorder will automatically put what ever the quest step was, PLEASE edit this, with something a bit more descriptive if needed.  i.e. instead of |N|10 bear hides collected, put |N|Kill bears until you get the needed hides. (sometimes what it says doesn't need editing - but usually it does.)
+•	|N|To Tunawa Stillwind.| = Displays “To Tunawa Stillwind” as a note for this step. These should be limited to one or two sentences – we want to minimize reading as much as possible! The recorder will automatically put what ever the quest step was, PLEASE edit this, with something a bit more descriptive if needed.  i.e. instead of |N|10 bear hides collected, put |N|Kill bears until you get the needed hides. (sometimes what it says doesn't need editing - but usually it does.)
 
 In the syntax guide you can see other modifiers you can use to help understand a step at a glance such as:
 
-o       |CHAT| changes the steps' icon to a chat bubble, symbolizing you need to talk to someone.
+•      |CHAT| changes the steps' icon to a chat bubble, symbolizing you need to talk to someone.
 
-o       |NC| changes the steps' icon to a gear, symbolizing it is done out of combat or doesn't require fighting.
+•      |NC| changes the steps' icon to a gear, symbolizing it is done out of combat or doesn't require fighting.
 
-o       |V| changes the steps' icon to a vehicle arrow, symbolizing you click to mount up.
+•      |V| changes the steps' icon to a vehicle arrow, symbolizing you click to mount up.
 
 This covers the basics of the pseudo-code. It would be really awesome if people wanted to improve their guide file code before submitting it, since it’s pretty bare-bones otherwise. However, some guide code is MUCH better than no guide code, so if you don’t feel comfortable doing this, don’t worry about it! 
 
