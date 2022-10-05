@@ -168,7 +168,7 @@ T Clear the High Road|QID|24504|M|37.36,16.70|N|To Tunawa Stillwind.|
 First, I’ll explain how to read this stuff and what it means. Then, I’ll tell you how you can improve your guide file’s code to make it even better! 
 Anatomy of a guide step: Each step is only ONE LINE of code. A new line means a new step to the addon. 
 Step Type: 
-•	The first letter that you see all by it self at the beginning of the line is the step type. Every step has a step type. These are the types of steps that the addon can process: 
+•	The first letter that you see all by it self at the beginning of the line is the step type. Every step has a step type. The types of steps that the addon can process are found [Here](https://github.com/Ludovicus-Maior/WoW-Pro-Guides/wiki/Addon-Syntax) They include but are not limited to:
 
 o	A = “Accept” 
 
@@ -212,17 +212,27 @@ o	|QID|24504| = Tags the step as being tied to quest #24504. EVERY step must hav
 
 o	|M|37.36,16.70| = Tells TomTom where to map it’s arrow to. 
 
-o	|N|To Tunawa Stillwind.| = Displays “To Tunawa Stillwind” as a note for this step. These should be limited to one or two sentences – we want to minimize reading as much as possible! 
+o	|N|To Tunawa Stillwind.| = Displays “To Tunawa Stillwind” as a note for this step. These should be limited to one or two sentences – we want to minimize reading as much as possible! The recorder will automatically put what ever the quest step was, PLEASE edit this, with something a bit more descriptive if needed.  i.e. instead of |N|10 bear hides collected, put |N|Kill bears until you get the needed hides. (sometimes what it says doesn't need editing - but usually it does.)
 
-  
+In the syntax guide you can see other modifiers you can use to help understand a step at a glance such as:
+
+o       |CHAT| changes the steps' icon to a chat bubble, symbolizing you need to talk to someone.
+
+o       |NC| changes the steps' icon to a gear, symbolizing it is done out of combat or doesn't require fighting.
+
+o       |V| changes the steps' icon to a vehicle arrow, symbolizing you click to mount up.
+
 This covers the basics of the pseudo-code. It would be really awesome if people wanted to improve their guide file code before submitting it, since it’s pretty bare-bones otherwise. However, some guide code is MUCH better than no guide code, so if you don’t feel comfortable doing this, don’t worry about it! 
-If you’d like to learn more about the pseudo-code and how to use it, check out the addon’s documentation page! 
+
+If you’d like to learn more about the pseudo-code and how to use it, check out the addon’s documentation page [here](https://github.com/Ludovicus-Maior/WoW-Pro-Guides/wiki/Addon-Syntax)
  
 SUBMITTING YOUR WORK 
 
 So now you’ve got some stuff recorded – maybe you even edited the code to make it a bit nicer. What do you do with it? 
-Well, lucky you, it’s really easy to submit your code to the addon! All you have to do is make a comment on this page containing your copy/pasted code! Be sure to disable rich text and set the input format to bbcode so the line break don’t get wrapped. I’ll look it over, and if it seems sound, I’ll put it into the addon! 
-Remember that not only are we trying to get a lot of addon guides done, we also want to make more « paper » guides – guides here on our website. If you’d like to make a paper guide based on your (or someone else’s) recorded guide, go ahead! You already have most of the information you need for your guide at your fingertips – all you need are maps and screenshots. The recorder file makes a very nice outline, as well, with steps that can be easily moved around to make the best questing route. 
+
+First, you should add it to your own game install and play thru it with a different character, just to be sure you didn't miss anything really obvious.  Instructions for adding your own guides to your own game install can be found [here](https://github.com/Ludovicus-Maior/WoW-Pro-Guides/wiki/Adding-guides-to-addon)
+
+Next, you need to make a github account and submit a pull request. I’ll look it over, and if it seems sound, I’ll put it into the addon! Alternatively, you can ask one of the nice "authors" on discord to do that step for you.
 
 FREQUENTLY ASKED QUESTIONS 
 
