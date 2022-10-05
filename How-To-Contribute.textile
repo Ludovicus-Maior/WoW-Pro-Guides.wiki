@@ -1,4 +1,4 @@
-Thanks for your interest in improving the "WoW-Pro Addon":http://wiki.github.com/Ludovicus-Maior/WoW-Pro-Guides/!
+Thanks for your interest in improving the "WoW-Pro Addon":http://github.com/Ludovicus-Maior/WoW-Pro-Guides/!
 
 There are two ways to help out with the leveling guide: *%{color:#cc9933}testing%* and *%{color:#33cc00}revising%*. 
 
