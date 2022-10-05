@@ -350,11 +350,8 @@ It's often very useful to revise the guide while playing. When you make a revisi
 
 h1. VII. Uploading Your Guide
 
-Once you have your guide up to snuff, it's time to upload it and share it with the wow-pro community. If you are comfortable using git and would like git access, please send a private message to Jiyambi here on github. This is the easiest way to upload your work, _if_ you are comfortable with it.
+Once you have your guide up to snuff, it's time to upload it and share it with the wow-pro community. If you are comfortable using git and would like git access, please send a private message to Ludovicus on Discord. This is the easiest way to upload your work, _if_ you are comfortable with it.
 
 If you aren't that's fine! Here's what you can do:
 
-* First, make a zip file and put all the guide files in your guide into this file (this is only applicable if there are multiple files for one guide, like for Jame's old world leveling guide chapters). 
-* Once you have your file ready, you need to upload it somewhere. Unfortunately you can't upload it directly to WoW-Pro due to file type constraints. Some sites that are commonly used include "FileFront":http://www.filefront.com/upload.php, "MediaFire":http://www.mediafire.com, and "Google Sites":http://www.google.com/sites/help/intl/en/overview.html.
-* When your guide is uploaded, leave a comment on your open guide editing issue on the "issues page":http://github.com/Jiyambi/WoW-Pro-Guides/issues with a link to the download for the file. A moderator will put it into the git repository, so that anyone wanting to work on that guide before the next addon version comes out will be able to use your updated file. We will also leave the ticket open so people unfamiliar with git can download the updated addon files.
-* If it's easier for you, you can also directly post the code into a forum post on WoW-Pro.com.
+* If it's easier for you, you can also attach the file to a support post on WoW-Pro's Discord.
