@@ -2,7 +2,7 @@ Thanks for your interest in improving the "WoW-Pro Addon":http://github.com/Ludo
 
 There are two ways to help out with the leveling guide: *%{color:#cc9933}testing%* and *%{color:#33cc00}revising%*. 
 
-*%{color:#cc9933}Testing%* doesn't require anything but the newest addon files and a character of the appropriate level. Simply take detailed notes as you play through the guide and post any mistakes you find using our "Bug Reporting":https://github.com/Ludovicus-Maior/WoW-Pro-Guides/issues page. It will be corrected next time that section is worked on.
+*%{color:#cc9933}Testing%* doesn't require anything but the newest addon files and a character of the appropriate level. Simply take detailed notes as you play through the guide and post any mistakes you find using our "Bug Reporting":https://github.com/Ludovicus-Maior/WoW-Pro-Guides/issues page or in the addons "Discord Server":https://discord.gg/aarduk7. It will be corrected next time that section is worked on.
 
 *%{color:#33cc00}Revising%* guide files requires a little knowledge of the syntax (language) the addon is written in. The language is actually pretty simple and easy to learn. This guide will provide that knowledge. Both testing and revising are needed to make this guide great, but most useful if you can edit the files yourself rather than just pointing out the mistakes.
 
