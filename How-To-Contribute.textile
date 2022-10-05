@@ -22,7 +22,7 @@ h1. II. Getting Started
 
 h3. 1. Download the addon and it's dependencies.
 
-p(. You can find the addon and supporting files, along with instructions on how to download and use them, "here on github":http://wiki.github.com/Ludovicus-Maior/WoW-Pro-Guides/, on WoW-Pro, on WoW Interface, or Curse. Familiarize yourself with the way the guide works in game before you start working on the code.
+p(. You can find the addon and supporting files, along with instructions on how to download and use them, "here on github":http://github.com/Ludovicus-Maior/WoW-Pro-Guides/, on WoW-Pro, on WoW Interface, or Curse. Familiarize yourself with the way the guide works in game before you start working on the code.
 
 h3. 2. Decide on an editing program.
 
