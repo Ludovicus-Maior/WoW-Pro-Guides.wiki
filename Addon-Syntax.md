@@ -889,8 +889,8 @@ This tag allows a step to not be enabled (displayed) if the character can fly in
 	+   LEGION - Broken Isles
 	+   WOD - Draenor
 	+   OLD - Everything that did not require a "Pathfinder" achievement
-        +   BC - Classic TBC flying
-        +   WOTLK - Classic Cold Weather Flying
+	+   BC - Classic TBC flying
+	+   WOTLK - Classic Cold Weather Flying
 
 [[Back to top]](#top)
 
