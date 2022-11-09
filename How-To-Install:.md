@@ -1,4 +1,4 @@
-1. Download the addon from the #releases channel on this Discord.
+1. Download the addon from the #releases channel on this [Discord](https://discord.gg/aarduk7).
 2. Download TomTom from WoW Interface or Curse. TomTom is important! Without it, you won’t see the arrow telling you where to go! Get version 3.3.4 or later.
 	
 	* [Download from WoW Interface](https://www.wowinterface.com/downloads/download7032-TomTom)
