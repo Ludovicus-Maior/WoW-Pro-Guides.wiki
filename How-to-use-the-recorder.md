@@ -46,11 +46,15 @@ Unzip the file into your beta addons folder. You should have eight separate fold
 Everything should be ready to go – fire up the client and log in! 
 By default WoWPro_Recorder is disabled, so you need to enable it in your addons list for each character you will use it on. 
 
+Once you are loaded into game, you should see the recorder 
+
+![image](https://user-images.githubusercontent.com/6922184/201474436-e888e5f0-9e83-49ea-803b-c92a8e01bc8e.png)
+
+
 CREATING A NEW GUIDE 
 
 If you’d like to append a guide that’s already been created, skip to the Editing an Existing Guide section below. 
 To create a new guide, simply click on the « new » button 
-![image](https://user-images.githubusercontent.com/6922184/201474386-59d12a11-b7f2-4568-9606-687dd8ba0651.png)
 . It’s toward the right side of the Recorder’s bar, and it looks like a piece of blank paper. 
 This will bring up a dialog box asking what type of guide you’d like to create. For now, we only have one type, and that’s Leveling! Select it. 
 This will being up a new window. Now, some of these fields will be automatically filled out. I need to make this very very clear: 
