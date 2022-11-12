@@ -46,7 +46,7 @@ Unzip the file into your beta addons folder. You should have eight separate fold
 Everything should be ready to go – fire up the client and log in! 
 By default WoWPro_Recorder is disabled, so you need to enable it in your addons list for each character you will use it on. 
 
-Once you are loaded into game, you should see the recorder 
+Once you are loaded into game, you should see the recorder in its basic form
 
 ![image](https://user-images.githubusercontent.com/6922184/201474436-e888e5f0-9e83-49ea-803b-c92a8e01bc8e.png)
 
@@ -145,7 +145,6 @@ Once you have the guide you want loaded and the recorder is set to « REC », yo
 
 •	Quest ID of the last quest you accepted 
 
-If you make a mistake while recording, you can delete the last step recorded by using the minus (-) button. 
 I recommend recording while in scroll mode. This will allow you to see what you are recording. You’ll note that the bottom step will be highlighted – this is the active recorder step. New steps will be placed AFTER this step. This is also the step that will be edited when using the edit or delete buttons. 
 To change steps, simply left-click on a different step! You can also right-click a step to open a small menu. With this menu, you can move the step up, down, or clone it. 
 You can add new steps by clicking the « Add Step » button – it looks like a plus (+) sign. You can choose to have the recorder automatically fill in information from one of your quests, or you can fill everything in for a step from scratch. 
@@ -184,8 +183,11 @@ T Clear the High Road|QID|24504|M|37.36,16.70|N|To Tunawa Stillwind.|
 
   
 First, I’ll explain how to read this stuff and what it means. Then, I’ll tell you how you can improve your guide file’s code to make it even better! 
+
 Anatomy of a guide step: Each step is only ONE LINE of code. A new line means a new step to the addon. 
+
 Step Type: 
+
 •	The first letter that you see all by it self at the beginning of the line is the step type. Every step has a step type. The types of steps that the addon can process are found [Here](https://github.com/Ludovicus-Maior/WoW-Pro-Guides/wiki/Addon-Syntax) They include but are not limited to:
 
 •	A = “Accept” 
