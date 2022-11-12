@@ -55,7 +55,9 @@ CREATING A NEW GUIDE
 
 If you’d like to append a guide that’s already been created, skip to the Editing an Existing Guide section below. 
 To create a new guide, simply click on the « new » button which is the third icon show in the above picture, it looks like a piece of blank paper. 
-This will bring up a dialog box asking what type of guide you’d like to create. For now, we only have one type, and that’s Leveling! Select it from the dropdown box
+This will bring up a dialog box asking what type of guide you’d like to create. For now, we only have one type, and that’s Levelling! 
+
+Select it from the dropdown box
 
 ![image](https://user-images.githubusercontent.com/6922184/201474506-63e7ef45-6a64-441d-9232-5f56f669e556.png)
 
