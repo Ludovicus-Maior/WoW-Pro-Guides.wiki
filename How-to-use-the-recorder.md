@@ -53,8 +53,6 @@ Once you are loaded into game, you should see the recorder in its basic form
 
 **CREATING A NEW GUIDE**
 
-If you’d like to append a guide that’s already been created, skip to the Editing an Existing Guide section below. 
-
 To create a new guide, simply click on the « new » button which is the third icon show in the above picture, it looks like a piece of blank paper. 
 This will bring up a dialog box asking what type of guide you’d like to create. For now, we only have one type, and that’s Levelling! 
 
@@ -78,13 +76,7 @@ Once all of the fields are filled out, just hit « Register Guide ». If you did
 
 ![image](https://user-images.githubusercontent.com/6922184/201474710-721957ed-f876-4608-b83b-f25576fff08e.png)
 
-Now that you have a new guide, you can start recording! Skip to the Recording section below. 
-
-**EDITING AN EXISTING GUIDE**
-
-If you want to add to one of the guides that’s already included in the addon, OR if you have saved a guide using the recorder and would like to edit it, this section will explain how to do that. 
-All you need to do is open up the guide you want from the guide list, just as you would if you wanted to play it! Don’t worry if it’s already completed – if the recorder is enabled, the addon doesn’t automatically ask if you want to go to the next guide. 
-Note: Guides saved with the recorder currently aren’t displayed on the guide list. Instead, you can access them by clicking the « Open Guide » button (it looks like a folder). This will open a dialog where you can select the guide you want to edit. This list will contain ALL guides, both those in the WoWPro_Leveling folder, and those you’ve saved using the Recorder. 
+Now that you have a new guide, you can start recording! 
 
 **RECORDING**
 
@@ -152,6 +144,12 @@ To change steps, simply left-click on a different step! You can also right-click
 You can add new steps by clicking the « Add Step » button – it looks like a plus (+) sign. You can choose to have the recorder automatically fill in information from one of your quests, or you can fill everything in for a step from scratch. 
 You can also edit the selected step by clicking the « Edit Step » button – it looks like a pencil. 
 Now that you know how to record, you need to know what to do with the data you are gathering. 
+
+**EDITING AN EXISTING GUIDE**
+
+If you want to add to one of the guides that’s already included in the addon, OR if you have saved a guide using the recorder and would like to edit it, this section will explain how to do that. 
+All you need to do is open up the guide you want from the guide list, just as you would if you wanted to play it! Don’t worry if it’s already completed – if the recorder is enabled, the addon doesn’t automatically ask if you want to go to the next guide. 
+Note: Guides saved with the recorder currently aren’t displayed on the guide list. Instead, you can access them by clicking the « Open Guide » button (it looks like a folder). This will open a dialog where you can select the guide you want to edit. This list will contain ALL guides, both those in the WoWPro_Leveling folder, and those you’ve saved using the Recorder.
 
 **SAVING YOUR WORK**
 
