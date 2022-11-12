@@ -140,9 +140,7 @@ Once you have the guide you want loaded and the recorder is set to « REC », yo
 •	Quest ID of the last quest you accepted 
 
 I recommend recording while in scroll mode. This will allow you to see what you are recording. You’ll note that the bottom step will be highlighted – this is the active recorder step. New steps will be placed AFTER this step. This is also the step that will be edited when using the edit or delete buttons. 
-To change steps, simply left-click on a different step! You can also right-click a step to open a small menu. With this menu, you can move the step up, down, or clone it. 
-You can add new steps by clicking the « Add Step » button – it looks like a plus (+) sign. You can choose to have the recorder automatically fill in information from one of your quests, or you can fill everything in for a step from scratch. 
-You can also edit the selected step by clicking the « Edit Step » button – it looks like a pencil. 
+
 Now that you know how to record, you need to know what to do with the data you are gathering. 
 
 **EDITING AN EXISTING GUIDE**
@@ -162,7 +160,6 @@ Just hit that save button often and you’ll be okay, I’ll try to get an auto-
 
 **WORKING WITH THE FILE**
 
-Note that with the advanced features recently added to the recorder, it’s no longer necessary to work directly with the file. Reading this section still may give you some insight into how the files work, though, which can be useful. 
 If you would like to do a bit more advanced work with the guide file, please read this section. No coding knowledge of any sort is needed – the guide files are written in pseudo-code and they are very easy to understand once you have a key. 
 First of all, open up your favourite simple text editor. I prefer Notepad++, it’s a WONDERFUL editor with lots of very nice features. 
 Open up a new text file. Now, hit the save button on the recorder to bring up the code for your guide. Select all (Ctrl+A for PC users) and copy (Ctrl+C for PC users). Paste your code into your new file. 
@@ -260,7 +257,7 @@ Register Guide doesn’t seem to do anything – I don’t see my guide being re
 
 * No – you probably didn’t hit enter for every single field. Go through them and try hitting enter for each. 
 
-My guide won’t save, what’s going on? I’m getting lua errors when I try to save!
+My guide won’t save, what’s going on? I’m getting LUA errors when I try to save!
 
 * In all likelihood, you didn’t actually make a new guide and instead tried to record on the « Nil Guide » – the « No guide is currently loaded » guide. This will indeed produce errors. Make sure you click that « New Guide » button before starting! 
 
