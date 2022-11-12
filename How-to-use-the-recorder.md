@@ -4,8 +4,8 @@ TABLE OF CONTENTS
   
 1.	Downloading the Recorder 
 2.	Creating a New Guide 
-3.	Editing an Existing Guide 
-4.	Recording 
+3.	Recording 
+4.	Editing an Existing Guide 
 5.	Saving Your Work 
 6.	Working With the File 
 7.	Submitting Your Work 
