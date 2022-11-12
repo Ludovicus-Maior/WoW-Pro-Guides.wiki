@@ -12,7 +12,7 @@ TABLE OF CONTENTS
 8.	Frequently Asked Questions 
 9.	Comments 
 
-******DOWNLOADING THE RECORDER**** **
+DOWNLOADING THE RECORDER
 
 To get started, you’ll need to download the guide recorder but I’ve got a handy link here that includes: 
 
@@ -51,7 +51,7 @@ Once you are loaded into game, you should see the recorder
 ![image](https://user-images.githubusercontent.com/6922184/201474436-e888e5f0-9e83-49ea-803b-c92a8e01bc8e.png)
 
 
-**CREATING A NEW GUIDE **
+**CREATING A NEW GUIDE**
 
 If you’d like to append a guide that’s already been created, skip to the Editing an Existing Guide section below. 
 
@@ -78,13 +78,13 @@ Once all of the fields are filled out, just hit « Register Guide ». If you did
 
 Now that you have a new guide, you can start recording! Skip to the Recording section below. 
 
-**EDITING AN EXISTING GUIDE **
+**EDITING AN EXISTING GUIDE**
 
 If you want to add to one of the guides that’s already included in the addon, OR if you have saved a guide using the recorder and would like to edit it, this section will explain how to do that. 
 All you need to do is open up the guide you want from the guide list, just as you would if you wanted to play it! Don’t worry if it’s already completed – if the recorder is enabled, the addon doesn’t automatically ask if you want to go to the next guide. 
 Note: Guides saved with the recorder currently aren’t displayed on the guide list. Instead, you can access them by clicking the « Open Guide » button (it looks like a folder). This will open a dialog where you can select the guide you want to edit. This list will contain ALL guides, both those in the WoWPro_Leveling folder, and those you’ve saved using the Recorder. 
 
-**RECORDING **
+**RECORDING**
 
 First of all – the recorder is set to « REC » or record, by default. You can use the record (circle) and stop (square) buttons to toggle between recording and not recording. This can be useful in several situations. Say for example you take a break to do an instance – you can stop recording during the instance so instance quests aren’t tracked. Similarly, if you for example need to abandon and re-accept a quest, you can stop the recorder so the second accept step isn’t tracked. 
 Once you have the guide you want loaded and the recorder is set to « REC », you really don’t have to do anything – just play the game! It can be useful, however, to keep in mind the things that the guide recorder records. 
@@ -152,7 +152,7 @@ You can add new steps by clicking the « Add Step » button – it looks like a 
 You can also edit the selected step by clicking the « Edit Step » button – it looks like a pencil. 
 Now that you know how to record, you need to know what to do with the data you are gathering. 
 
-**SAVING YOUR WORK **
+**SAVING YOUR WORK**
 
 Though the recorder does save your work automatically when a new step is added, it’s still wise to save it manually, and often! That’s because when WoW closes unexpectedly, it doesn’t always save it’s saved variables, and your data may be lost! 
 You can save your work at any time by clicking on the save button. It’s on the far right of the Recorder’s bar, and it looks like a little disk. 
@@ -161,7 +161,7 @@ FIRST: It will save your data in the WTF file. When you quit and log back in, yo
 SECOND: It will open a dialog box which contains the code for your guide. This is how you will submit your guide, and also the best way to manually save to make sure you don’t lose your work – just copy/paste the stuff in the box into a text file and save it. You can also use this to work with your guide to fill it out, change the order, and more – we’ll cover that later in the Working With the File section. For now, just know that you can safely close this box without doing anything to it if you want to. 
 Just hit that save button often and you’ll be okay, I’ll try to get an auto-save feature enabled soon! 
 
-**WORKING WITH THE FILE **
+**WORKING WITH THE FILE**
 
 Note that with the advanced features recently added to the recorder, it’s no longer necessary to work directly with the file. Reading this section still may give you some insight into how the files work, though, which can be useful. 
 If you would like to do a bit more advanced work with the guide file, please read this section. No coding knowledge of any sort is needed – the guide files are written in pseudo-code and they are very easy to understand once you have a key. 
@@ -244,7 +244,7 @@ This covers the basics of the pseudo-code. It would be really awesome if people 
 
 If you’d like to learn more about the pseudo-code and how to use it, check out the addon’s documentation page [here](https://github.com/Ludovicus-Maior/WoW-Pro-Guides/wiki/Addon-Syntax)
  
-**SUBMITTING YOUR WORK **
+**SUBMITTING YOUR WORK**
 
 So now you’ve got some stuff recorded – maybe you even edited the code to make it a bit nicer. What do you do with it? 
 
