@@ -54,6 +54,7 @@ Once you are loaded into game, you should see the recorder
 CREATING A NEW GUIDE 
 
 If you’d like to append a guide that’s already been created, skip to the Editing an Existing Guide section below. 
+
 To create a new guide, simply click on the « new » button which is the third icon show in the above picture, it looks like a piece of blank paper. 
 This will bring up a dialog box asking what type of guide you’d like to create. For now, we only have one type, and that’s Levelling! 
 
