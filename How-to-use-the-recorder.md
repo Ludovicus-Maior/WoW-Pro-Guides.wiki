@@ -12,7 +12,7 @@ TABLE OF CONTENTS
 8.	Frequently Asked Questions 
 9.	Comments 
 
-DOWNLOADING THE RECORDER
+**DOWNLOADING THE RECORDER**
 
 To get started, you’ll need to download the guide recorder but I’ve got a handy link here that includes: 
 
