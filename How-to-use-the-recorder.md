@@ -54,16 +54,25 @@ Once you are loaded into game, you should see the recorder
 CREATING A NEW GUIDE 
 
 If you’d like to append a guide that’s already been created, skip to the Editing an Existing Guide section below. 
-To create a new guide, simply click on the « new » button 
-. It’s toward the right side of the Recorder’s bar, and it looks like a piece of blank paper. 
-This will bring up a dialog box asking what type of guide you’d like to create. For now, we only have one type, and that’s Leveling! Select it. 
-This will being up a new window. Now, some of these fields will be automatically filled out. I need to make this very very clear: 
+To create a new guide, simply click on the « new » button which is the third icon show in the above picture, it looks like a piece of blank paper. 
+This will bring up a dialog box asking what type of guide you’d like to create. For now, we only have one type, and that’s Leveling! Select it from the dropdown box
 
-YOU HAVE TO HIT « ENTER » FOR EVERY SINGLE FIELD EVEN IF IT’S ALREADY FILLED OUT! 
+![image](https://user-images.githubusercontent.com/6922184/201474506-63e7ef45-6a64-441d-9232-5f56f669e556.png)
 
-I plan to fix this in the future but for now please just hit enter in each field. Sorries! 
-Note that the stuff you put in these fields isn’t really that important, and can always be edited later. 
-Once all of the fields are filled out, just hit « Register Guide ». If you did it correctly, your guide window will change to a mostly blank guide with one step, called « First Step ». If it doesn’t change, it means you didn’t hit enter for every field – try going through them all again. 
+This will being up a new window. 
+
+![image](https://user-images.githubusercontent.com/6922184/201474543-38247040-61e5-4a2a-8fbe-28eba1f96655.png)
+
+Fill in the guide name box with whatever your guide name will be
+* Note that the stuff you put in these fields isn’t really that important, and can always be edited later. but what is IMPORTANT is that you hit ok on this box
+
+![image](https://user-images.githubusercontent.com/6922184/201474665-0622f0b7-2cdb-489a-8e44-ade7e171cf94.png)
+
+
+Once all of the fields are filled out, just hit « Register Guide ». If you did it correctly, your guide window will change to show that the guide name you have chosen in the previous step is now loaded and recording. If it doesn’t change, it means you didn’t hit enter for every field – try going through them all again. 
+
+![image](https://user-images.githubusercontent.com/6922184/201474710-721957ed-f876-4608-b83b-f25576fff08e.png)
+
 Now that you have a new guide, you can start recording! Skip to the Recording section below. 
 
 EDITING AN EXISTING GUIDE 
