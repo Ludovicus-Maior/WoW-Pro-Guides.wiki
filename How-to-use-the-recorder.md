@@ -67,9 +67,11 @@ This will bring up a new window.
 ![image](https://user-images.githubusercontent.com/6922184/201474543-38247040-61e5-4a2a-8fbe-28eba1f96655.png)
 
 Fill in the guide name box with whatever your guide name will be
-* Note that the stuff you put in these fields isn’t really that important, and can always be edited later. but what is IMPORTANT is that you hit ok on this box. For the purposes of this guide we will name our guide 'Example Guide'
+* Note that the stuff you put in these fields isn’t really that important, and can always be edited later. For the purposes of this guide we will name our guide 'Example Guide'
 
-![image](https://user-images.githubusercontent.com/6922184/201474665-0622f0b7-2cdb-489a-8e44-ade7e171cf94.png)
+![image](https://user-images.githubusercontent.com/6922184/201485256-ab22c86d-f6d9-453d-b9ed-e4ef844693d4.png)
+
+We cannot stress how important it is to make sure you press the 'Okay' button after choosing your guide name!
 
 
 Once all of the fields are filled out, just hit « Register Guide ». If you did it correctly, your guide window will change to show that the guide name you have chosen in the previous step is now loaded and recording. If it doesn’t change, it means you didn’t hit enter for every field – try going through them all again. 
