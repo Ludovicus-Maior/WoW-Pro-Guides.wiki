@@ -59,7 +59,7 @@ This will bring up a dialog box asking what type of guide you’d like to create
 
 ![image](https://user-images.githubusercontent.com/6922184/201474506-63e7ef45-6a64-441d-9232-5f56f669e556.png)
 
-This will being up a new window. 
+This will bring up a new window. 
 
 ![image](https://user-images.githubusercontent.com/6922184/201474543-38247040-61e5-4a2a-8fbe-28eba1f96655.png)
 
