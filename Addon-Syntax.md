@@ -671,6 +671,7 @@ The allowed values for the Expansion variable are
 *	6 Legion - Max 100
 *	7 BFA - Max 175
 *	8 SL - Max 175
+*	9 DF - Max 100
 
 In addition, if the step is an "A" step and you do not have the profession, the step and QID are marked as skipped.
 If this is an "M" step, any racial modifiers will be subtracted from the profession level and the max skill level.
