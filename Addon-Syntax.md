@@ -768,6 +768,7 @@ A reputation range is separated by a '-' like neutral-exalted. If only one eleme
 |REP|Operation: Shieldwall;1376;revered;nobonus|
 
 *	The last argument is the reputation bonus detector. In the example, it specifies that you need to be revered and not have purchased and used the "Grand Commendation of Operation: Shieldwall". This can be used in guides to prompt the user to buy the commendation at the right rep level. The last argument could also be "bonus" to detect that you have the bonus, but we did that for completeness rather than utility.
+
 [[Back to top]](#top)
 
 ### <a name="dfren">|DFREN| - Dragonflight Renown
@@ -786,6 +787,7 @@ The last parameter is level of renown required, with + number being ">=" and neg
 DFREN|maruuk;2503;-14| shows if you your maruuk is under renown 14
 
 DFREN|maruuk;2503;14| shows if you your maruuk is at or over 14
+
 [[Back to top]](#top)
 
 ### <a name="achievement">|ACH| – Achievement</a>
