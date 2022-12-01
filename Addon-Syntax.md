@@ -46,7 +46,10 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [|CHAT| – Chat](#chat)
     *   [|CN| – No Coordinate Auto-complete](#waycomplete)
     *   [|CS| – Coordinate Auto-complete in Sequence](#waycomplete)
+    *   [|DFREN| - Dragonflight Renown Level] (#dfren)    
     *   [|FLY|XXX| – Step will not be enabled if the character can fly in the referenced content](#fly)
+    *   [|H| - Hand](#noncombat)
+    *   [|I| - Inspect](#noncombat)
     *   [|ITEM|######| - Links an item at the beginning of the step note](#item)
     *   [|IZ|Zone| - In Zone](#inzone)  
     *   [|L|####| – Loot](#loot)
@@ -62,7 +65,6 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [|P| – Profession](#profession)
     *   [|PET| – Pet Detector](#pet)
     *   [|PRE|####| – Prerequisite](#pre)
-    *   [|P| – Profession| – Profession](#profession)
     *   [|QG|Some text| – Quest Gossip](#qg)
     *   [|QID|####| – Quest ID](#qid)
     *   [|QO|#| – Quest Objective](#qo)
@@ -714,9 +716,11 @@ More specific descriptions:
 
 [[Back to top]](#top)
 
-### <a name="noncombat">|NC| – Non-Combat</a>
-
-Used with the C step, This changes the step icon to a cog, giving a visual clue that the user needs to click on something (rather than kill something) to complete it.
+### <a name="noncombat">|NC| – Non-Combat; |H| - Hand:  |I| Inspect</a>
+Used with the C step, |H| changes the step icon to a hand
+Used with the C step, |I| changes the step icon to a spyglass
+Used with the C step, |NC| changes the step icon to a cog
+All of these are to give a visual clue that the user needs to click on something (rather than kill something) to complete it.  We try to match the icon used by blizzard when doing the action, with |NC| (cog) being the default.
 
 [[Back to top]](#top)
 
@@ -764,6 +768,24 @@ A reputation range is separated by a '-' like neutral-exalted. If only one eleme
 |REP|Operation: Shieldwall;1376;revered;nobonus|
 
 *	The last argument is the reputation bonus detector. In the example, it specifies that you need to be revered and not have purchased and used the "Grand Commendation of Operation: Shieldwall". This can be used in guides to prompt the user to buy the commendation at the right rep level. The last argument could also be "bonus" to detect that you have the bonus, but we did that for completeness rather than utility.
+[[Back to top]](#top)
+
+### <a name ="dfren">|DFREN| - Dragonflight Renown
+
+This is used to limit a step from being active based on the character's renown level with the major dragonflight factions.
+
+|DFREN|text name;id #;##|
+the ID #s are
+*	Dragonscale;2507 -- predominately found in Waking Shore
+*	Maruuk;2503 -- predominately found in Ohn'ahran Plains
+*	Tuskarr;2511 -- predominately found in Azure Span
+*	Voldrakken;2510 -- predominately found in in Thaldraszus
+
+The last parameter is level of renown required, with + number being ">=" and negative number to be "<".
+
+DFREN|maruuk;2503;-14| shows if you your maruuk is under renown 14
+
+DFREN|maruuk;2503;14| shows if you your maruuk is at or over 14
 [[Back to top]](#top)
 
 ### <a name="achievement">|ACH| – Achievement</a>
