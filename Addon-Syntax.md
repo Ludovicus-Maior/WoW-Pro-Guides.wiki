@@ -24,7 +24,7 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [H – Hearth](#run)
     *   [K – Kill](#notetype)
     *   [l - Loot](#notetype)
-    *   [L - Level](#notetype)
+    *   [LVL - Level](#notetype)
     *   [N - Note](#notetype)
     *   [P – Portal](#run)
     *   [r – Repair/Restock](#repair)
