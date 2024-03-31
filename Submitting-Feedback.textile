@@ -1,6 +1,6 @@
 **All bugs should be submitted to "GitHub":http://github.com/Ludovicus-Maior/WoW-Pro-Guides/issues/.** or Discord
 
-<iframe src="https://discord.com/widget?id=195531185403854848&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+<pre><code><iframe src="https://discord.com/widget?id=195531185403854848&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe></code></pre>
 
 Please look over the list first to make sure your issue isn't listed. 
 
