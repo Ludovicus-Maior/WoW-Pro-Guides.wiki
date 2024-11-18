@@ -487,6 +487,15 @@ C Bursting the Bubble|QID|62225|M|61.55,63.96|Z|Icecrown|QO|1<2|N|Pick up a plag
 C Bursting the Bubble|QID|62225|M|62.25,63.37|Z|Icecrown|QO|1<3|N|Pick up a plague barrel and toss it in the cauldron.|
 </pre>
 
+You can also track the status of a % done progress bar, for example:
+
+<pre class="bb-code-block">
+C Tat Big Meanie|QID|84144|QO|2=25|M|62.1,51.7|Z|71; Tanaris|N|Redhair|EAB|
+C Tat Big Meanie|QID|84144|QO|2=50|M|62.0,51.5|Z|71; Tanaris|N|Historic Tales|EAB|
+C Tat Big Meanie|QID|84144|QO|2=75|M|64.0,51.7|Z|71; Tanaris|N|Ratts|EAB|
+C Tat Big Meanie|QID|84144|QO|2=100|M|63.6,47.9|Z|71; Tanaris|N|Strange Torch|EAB|
+</pre>
+
 Auto-Completion:
 *	Auto-completes when the addon detects the the QO # or the exact QO text in the QID quest's leaderboard in the user's quest log. Spelling and capitalization is very crucial here! (As mentioned above, quest text only works with older content)
 [[Back to top]](#top)
