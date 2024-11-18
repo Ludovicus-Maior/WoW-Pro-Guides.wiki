@@ -254,6 +254,7 @@ Modifications:
 *   Use a |CHAT| tag to mark the step as chat, giving it a chat icon instead of crossed swords.
 *   Use a |QO| tag to make the step complete based on one quest objective rather than all of them.
 	+ You can also use|QO| to track each requirement of an objective count. For example if you have a quest the requires you to destroy 3 towers that are always in the same position you can you use |QO|1<1| for the first, |QO|1<2 | for the 2nd and |QO|1<3| for the last. If it shows you have 0/3 towers detstroyed you are saying, with |1<1| if Objective 1 is less than 1 (which is 0, and your progress is 0/3), likewise the final |1<3| you are saying if Objective 1 is less than 3 (your progress is 2/3 towers destroyed).
+       + You can also track the status of a % done progress bar. For example |QO|1<42| will complete a step one it reaches 42%.
 
 [[Back to top]](#top)
 
