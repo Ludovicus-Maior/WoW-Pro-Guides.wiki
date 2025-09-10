@@ -156,9 +156,16 @@ The guide registration functions are what tells the addon the overall informatio
 ### <a name="description">Guide Registration Functions Descriptions</a>
 
 *   __WoWPro:GuideLevels(guide, start_level, end_level, mean_level)__\
-	This is now Optional.\
+	This is Optional.\
 	The starting, ending and average level for the quests in the guide. It is not what level you will end up at by doing the guide, it is the required level to get the quests even if you have XP locked down.\
-	The start_level controls when a guide will be offered to the user. The mean level sets the "color" of the guide to indicate difficulty. The end_level controls a warning to XP locked users that not all quests in the guide can be completed.
+	The start_level controls when a guide will be offered to the user. The mean level sets the "color" of the guide to indicate difficulty. The end_level controls a warning to XP locked users that not all quests in the guide can be completed.\
+        This should not be used in the same guide as WoWPro:GuideUseMapLevels.
+
+*   __WoWPro:GuideUseMapLevels(guide, mapID)__\
+	This is Optional.\
+        Set the starting, ending and average levels for the quests in the guide based on the level range for the supplied map.\
+        This will automatically adjust for Chromie Time and Adventure mode but is only checked on a full guide reload.\
+        This should not be used in the same guide as WoWPro:GuideLevels.
 
 *   __WoWPro:GuideIcon(guide, icon_type, icon_reference)__\
 	The icon to associate with the guide. With an icon_type of "ACH", the icon_reference is the achievment number (like the "Did ## quests in Tanaris").\
