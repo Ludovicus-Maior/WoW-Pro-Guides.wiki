@@ -47,7 +47,6 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [|CN| – Coordinate No Auto-complete](#waycomplete)
     *   [|CS| – Coordinate Auto-complete in Sequence](#waycomplete)
     *   [|DFREN| - Dragonflight Renown Level](#dfren)    
-    *   [|TWWREN| - The War Within Renown Level](#twwren) ** Not written yet **  
     *   [|FLY| – Skip travel step](#fly)
     *   [|H| - Hand icon](#noncombat)
     *   [|I| - Inspection icon](#noncombat)
