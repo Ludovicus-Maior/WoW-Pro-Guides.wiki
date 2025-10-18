@@ -17,7 +17,7 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [A – Quest Accept](#accept)
     *   [b – Boat/Zeppelin](#run)
     *   [B – Buy](#notetype)
-    *   [C – Quest Complete](#complete)
+    *   [C – Quest action](#complete)
     *   [f – Get Flight Point](#getfp)
     *   [F – Fly](#run)
     *   [h – Set Hearth](#sethearth)
