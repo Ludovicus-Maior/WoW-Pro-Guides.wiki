@@ -642,6 +642,9 @@ Auto-Completion:
 ### <a name="target">|T| – Target</a>
 
 Follow by the name of the mob or NPC you want the user to be able to target.
+You can get Fancy and do an emote after the target as shown here.
+
+C A Blade Fit For A Champion|QID|13673|M|60.4,52.0|Z|Grizzly Hills|T|Lake Frog,kiss|U|44986|L|44981|N|Kiss frogs till you get a princess.  Then ask for the blade.|
 
 [[Back to top]](#top)
 
