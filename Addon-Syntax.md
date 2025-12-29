@@ -469,7 +469,7 @@ Auto-Completion:
 
 [[Back to top]](#top)
 
-### <a name="questobjective">|QO|1| – Quest Objective</a>
+### <a name="questobjective">|QO|#| – Quest Objective</a>
 
 This is used for quests where you won’t be completing all objectives at the same time or when the objective locations are very specific and static.
 
@@ -513,7 +513,7 @@ Auto-Completion:
 
 This tag makes the step optional and will only show if the player has the quest in their quest log.
 
-Use this on an Accept step with a Use tag and it will only show if the player has the item in their bags, useful for quests that come from items.
+Use this on an Accept (or a Use) step with a Use tag and it will only show if the player has the item in their bags, useful for quests that come from items.
 
 You can also use the |PRE| tag with it to only display the objective if the quest with the QID listed in the |PRE| tag has been completed.
 
@@ -531,13 +531,10 @@ You don’t need to include previous steps in the chain with this tag, just the 
 
 Used when you need to make sure the player has a specific item or amount of an item in their bags. Add the quantity after the item number with a space in between. If you only need one of an item, you do not need to specify a quantity.
 
-Note that in some quests you loot an item, but it may not appear in your bags.
+Using this on a C step will change the step icon to the loot icon and will auto-complete the step when the amount of specific item is in their bags. 
+
+Note that in some cases when you loot an item, it may not appear in your bags.
 If so, you need to use the a QO tag instead.
-
-Please do not use this along with a C type step or with QO tags, as it will cause issues in the tracking display.
-
-Auto-Completion:
-*	Causes the step to complete when the user has the specified item in their bag.
 
 [[Back to top]](#top)
 
@@ -610,6 +607,8 @@ Auto-Completion:
 
 Use this tag to show an item related to the step. The icon (which can be moused over for details) and the item name will be prepended to the note text. (i.e. placed in front of the text that follows the |N|) Usually this would be the drop from the rare mob or treasure. This is a link, not a clickable "use" item. (for Use items use the |U| tag)
 
+When used on a C step with an L|itemID#| tag, it will prepend the note text with 'Kill and loot ' followed by the rest of the note.
+ 
 [[Back to top]](#top)
 
 ### <a name="inzone">|IZ|Zone| – IZ - followed by zone name</a>
