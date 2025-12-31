@@ -342,7 +342,7 @@ Auto-Completion:
 
 None of these steps auto-complete on their own. They all behave exactly the same, and you should supply a tag to help them auto-complete if at all possible. Avoid the N type step as much as possible since it doesn't give the user any visual cue on what to do.
 
-A Use step **must **include a |U|xxxx| tag to tell it what the item being used is.
+Use steps **must** include a |U| tag to tell it what the item being used is.
 
 Example:
 
@@ -517,7 +517,7 @@ This tag makes the step optional and will only show if the player has the quest 
 
 Use this on an Accept step with a |U| tag and it will only show if the player has the item in their bags, useful for quests that come from items.
 
-Use this on a Use step with a |U| tag and it will **only **show if you have _looted enough items_ as indicated by the |L|xxxx #| tag that you need to include.
+Use this on a Use step with a |U| tag and it will **only** show if you have _looted enough items_ as indicated by the |L|xxxx #| tag that you need to include.
 
 You can also use the |PRE| tag with it to only display the objective if the quest with the QID listed in the |PRE| tag has been completed.
 
