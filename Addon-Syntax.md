@@ -52,7 +52,7 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [|I| - Inspection icon](#noncombat)
     *   [|ITEM| - Shows item picture and a mouseover note at the beginning of the step note](#item)
     *   [|IZ| - Current zone test](#inzone)  
-    *   [|L| – Loot](#loot)
+    *   [|L| – Loot item](#loot)
     *   [|LEAD| – QID Breadcrumb Quest availability test](#lead)
     *   [|LVL| – Level test](#level)
     *   [|N| – Step note](#note)
@@ -515,11 +515,11 @@ Auto-Completion:
 
 This tag makes the step optional and will only show if the player has the quest in their quest log.
 
-Use this on an Accept step with a |U| tag and it will only show if the player has the item in their bags, useful for quests that come from items.
+Use this on an Accept step with a [[|U| tag]](#use) and it will only show if the player has the item in their bags, useful for quests that come from items.
 
-Use this on a Use step with a |U| tag and it will **only** show if you have _looted enough items_ as indicated by the |L|xxxx #| tag that you need to include.
+Use this on a Use step with a [[|U| tag]](#use) and it will **only** show if you have _looted enough items_ as indicated by the [[|L|xxxx #| tag]](#loot) that you need to include.
 
-You can also use the |PRE| tag with it to only display the objective if the quest with the QID listed in the |PRE| tag has been completed.
+You can also use the [[|PRE| tag]](#pre) with it to only display the objective if the quest with the QID listed in the |PRE| tag has been completed.
 
 [[Back to top]](#top)
 
@@ -535,10 +535,12 @@ You don’t need to include previous steps in the chain with this tag, just the 
 
 Used when you need to make sure the player has a specific item or amount of an item in their bags. Add the quantity after the item number with a space in between. If you only need one of an item, you do not need to specify a quantity.
 
+Multiple items can be listed as long as you use a "**;**" to separate them. The quantity can be added as you would normally.
+
 Using this on a C step will change the step icon to the loot icon and will auto-complete the step when the amount of specific item is in their bags. 
 
 Note that in some cases when you loot an item, it may not appear in your bags.
-If so, you need to use the a QO tag instead.
+If so, you need to use the a [[QO tag]](#questobjective) instead.
 
 [[Back to top]](#top)
 
@@ -546,7 +548,7 @@ If so, you need to use the a QO tag instead.
 
 This will create a button for the item specified so you don’t have to dig through your bags to find it.
 
-You don't need to list this on hearth type steps, it's added automatically.
+[[Hearth steps]](#run) will automatically provide a use button for the hearthstone and do not need the tag.
 
 [[Back to top]](#top)
 
