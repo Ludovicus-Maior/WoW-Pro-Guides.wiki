@@ -2,6 +2,8 @@
 
 Feel Free to join the "Discord Community":https://discord.gg/aarduk7
 
+This project is not affiliated with the owner of the wow-pro.com domain any longer and the version hosted on that site is horribly out of date and not supported. Please download directly from here or Curse.
+
 h2. Features
 
 * Automatic detection of objective completion
