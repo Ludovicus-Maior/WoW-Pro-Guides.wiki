@@ -625,6 +625,12 @@ where the mobs are only found in a particular Zone or Sub-zone.
 
 [[Back to top]](#top)
 
+### <a name="faction">|FACTION|Horde| – faction - followed by Horde or Alliance</a>
+
+This tag specifies the faction for which the guide is intended. For example, |FACTION|Horde] will only show that Step to Horde Players
+
+[[Back to top]](#top)
+
 ### <a name="level">|LVL| – Level</a>
 
 Use this tag to denote a step that requires a particular level. There is also a step type, L, to denote a step that completes once the user levels up.
