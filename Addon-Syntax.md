@@ -627,7 +627,7 @@ where the mobs are only found in a particular Zone or Sub-zone.
 
 ### <a name="faction">|FACTION|Horde| – faction</a>
 
-This tag specifies the faction for which the guide is intended. For example, |FACTION|Horde] will only show that Step to Horde Players and |FACTION|Alliance] will only show for Alliance players.
+This tag specifies the faction for which the step is intended. For example, |FACTION|Horde] will only show that Step to Horde Players and |FACTION|Alliance] will only show for Alliance players.
 
 [[Back to top]](#top)
 
