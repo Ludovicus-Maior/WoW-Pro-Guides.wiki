@@ -47,7 +47,7 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [|CN| – Coordinate No Auto-complete](#waycomplete)
     *   [|CS| – Coordinate Auto-complete in Sequence](#waycomplete)
     *   [|DFREN| - Dragonflight Renown Level](#dfren)   
-    *   [|FACTION| – This tag specifies the faction for which the guide is intended.(#faction) 
+    *   [|FACTION| – This tag specifies the faction for which the guide is intended](#faction) 
     *   [|FLY| – Skip travel step](#fly)
     *   [|H| - Hand icon](#noncombat)
     *   [|I| - Inspection icon](#noncombat)
