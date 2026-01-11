@@ -614,20 +614,29 @@ Auto-Completion:
 
 Use this tag to show an item related to the step. The icon (which can be moused over for details) and the item name will be prepended to the note text. (i.e. placed in front of the text that follows the |N|) Usually this would be the drop from the rare mob or treasure. This is a link, not a clickable "use" item. (for Use items use the |U| tag)
 
-When used on a C step with an L|itemID#| tag, it will prepend the note text with 'Kill and loot ' followed by the rest of the note.
+When using this tag, a corresponding [L tag](#loot) **MUST** be used.
+
+When used on a C step with an L tag, it will prepend the note text with 'Kill and loot ' followed by the rest of the note. Using one of the 'icon' tags (CHAT, NC, etc) will negate this behavior.
+
+When using this tag, a corresponding L tag MUST be used.
  
 [[Back to top]](#top)
 
 ### <a name="inzone">|IZ|Zone| – IZ - followed by zone name</a>
 
-Use this tag to show a step only when in a particular zone.  This can be used with floating stickies S!US or C steps
-where the mobs are only found in a particular Zone or Sub-zone.
+Use this tag as a suppression tool when you want to show/hide a step based on their current location. It works with both zone and subzone names.
+For example, this tag can be used with floating stickies ([S!US](#nounsticky)) or C steps where the mobs are only found in a particular Zone or Sub-zone.
+
+If you wish to have more than one location, use '^' to separate them. Adding a '-' will flip the logic and only show as long as they are **not** there. 
+
+Keep in mind when using multiple locations, if any of one them are true, the step will show.
+In this example, _|IZ|Boulderslide Cavern^Boulderslide Ravine|_, if either one of them are true, the step will be shown.
 
 [[Back to top]](#top)
 
-### <a name="faction">|FACTION|Horde| – faction</a>
+### <a name="faction">|FACTION| – faction</a>
 
-This tag specifies the faction for which the step is intended. For example, |FACTION|Horde] will only show that Step to Horde Players and |FACTION|Alliance] will only show for Alliance players.
+Use this tag in Neutral guides when you want to restrict a step to a specific faction. |FACTION|Horde] will only show that Step to Horde Players and |FACTION|Alliance] will only show for Alliance players.
 
 [[Back to top]](#top)
 
