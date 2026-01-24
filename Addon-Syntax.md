@@ -869,6 +869,8 @@ Buffs, those things that appear at the top, like Sayge's Dark Fortune of Strengt
 <pre class="bb-code-block">N Sayge's Dark Fortunes|M|52.94,75.94|BUFF|23735^23736^23737^23738^23766^23767^23768^23769|N|Sayge offers different 2 hour buffs.  Pick one and elect to get a written fortune for a chance at a quest item! We pre-select based on your class.|
 </pre>
 
+IMPORTANT: Starting with 12.0.0  we cannot detect buffs in combat or instances - use with extreme caution!
+
 [[Back to top]](#top)
 
 ### <a name="pet">|PET| – Pet Detect</a>
