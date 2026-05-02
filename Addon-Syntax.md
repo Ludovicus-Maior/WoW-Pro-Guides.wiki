@@ -255,16 +255,20 @@ Example:
 
 Auto-Completion:
 * When the quest of the specified QID is marked (complete) in the user's quest log.
-Modifications:
+Icon Modifications (Crossed sword replacement):
 
-*   Use a |CHAT| tag to mark the step as chat, giving it a chat icon instead of crossed swords.
-*   Use a |H| tag to mark a step as something that needs picked up, giving it a hand icon, instead of crossed swords.
-*   Use a |I| tag to mark a step as something that needs inspected or examined, giving it a spy glass icon, instead of crossed swords.
-*   Use a |NC| tag to mark the step as non-combat, giving it a cog icon instead of crossed swords.
-*   Use a |QO| tag to make the step complete based on one quest objective rather than all of them.
-	+ You can also use|QO| to track each requirement of an objective count. For example if you have a quest the requires you to destroy 3 towers that are always in the same position you can you use |QO|1<1| for the first, |QO|1<2 | for the 2nd and |QO|1<3| for the last. If it shows you have 0/3 towers detstroyed you are saying, with |1<1| if Objective 1 is less than 1 (which is 0, and your progress is 0/3), likewise the final |1<3| you are saying if Objective 1 is less than 3 (your progress is 2/3 towers destroyed).
-       + You can also track the status of a % done progress bar. For example |QO|1<42| will complete a step one it reaches 42%.
-*   Use a |V| tag to mark the step as getting into a vehicle, giving it a green curved arrow icon instead of crossed swords.
+*   Use a <a name="chat">|CHAT|</a> tag to give it a chat icon.
+*   Use a |H| tag to mark a step as something that needs picked up, giving it a hand icon.
+*   Use a |I| tag to mark a step as something that needs inspected or examined, giving it a spy glass icon.
+*   Use a |NC| tag to mark the step as non-combat, giving it a cog icon.
+*   Use a |QO| tag to make the step complete based on one (or more) specific quest objective(s) rather than all of them.
+	+ You can also use|QO| to track each requirement of an objective count.
+	+ For example:
+		- if you have a quest the requires you to destroy 3 towers that are always in the same position you can you use |QO|1<1| for the first, |QO|1<2 | for the 2nd and |QO|1<3| for the last.  
+If it shows you have 0/3 towers destroyed, you are saying, with |1<1| if Objective 1 is less than 1 (which is 0, and your progress is 0/3), likewise the final |1<3| you are saying if Objective 1 is less than 3 (your progress is 2/3 towers destroyed).
+	+ You can also track the status of a % done progress bar. 
+		- For example, |QO|1<42| will complete a step once it reaches 42%.
+*   Use a |V| tag to mark the step as an "enter vehicle" with a green curved arrow icon.
 
 [[Back to top]](#top)
 
@@ -293,7 +297,7 @@ Skipping:
 
 These steps are all really variations on the same type – a location change.
 
-Hearth steps will automatically provide a use button with the hearth stone on it.
+Hearth steps will automatically provide a use button with the hearthstone on it.
 
 Example:
 
@@ -321,7 +325,8 @@ Example:
 </pre>
 
 Auto-Completion:
-*	Auto-completes on the message “TOWNNAME is now your home.” TOWNNAME is the name of the subzone showing on your minimap when you are standing at this location, sometimes this is the name of the inn or something else more specific than actual townname
+*	Auto-completes on the message “TOWNNAME is now your home.” TOWNNAME is the name of the subzone showing on your minimap when you are standing at this location, sometimes this is the name of the inn or something else more specific than the actual town name
+*	A QID filter (ACTIVE/AVAILABLE/etc.) should be used with it to limit the scope of the step to that section of the guide.
 
 [[Back to top]](#top)
 
