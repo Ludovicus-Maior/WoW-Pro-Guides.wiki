@@ -29,11 +29,11 @@ Remember, if you have any specific questions about the addon's syntax, feel free
     *   [P – Portal](#run)
     *   [r – Repair/Restock](#repair)
     *   [R – Run](#run)
-    *   [t – Quest Turn-in (suppressible)](#supressturnin)
     *   [T – Quest Turn-in](#turnin)
+    *   [t – Quest Turn-in (suppressible)](#turnin)
     *   [U – Use](#notetype)
     *   [; - Comment](#commentstep)
-    *   [$ - Treasure](#treaurestep)
+    *   [$ - Treasure](#treasurestep)
     *   [* - Trash Item](#trash)
 3.  [Tags](#spells)
     *   [|ACH| – Achievement](#achievement)
@@ -233,181 +233,239 @@ After the step text come the tags, and this is where most of the "coding" comes 
 
 * * *
 
-### <a name="accept">A – Quest Accept</a>
+### <a name="accept">A - Quest Accept</a>
+
 Use this every time you direct the player to accept a step.
 
 Example:
-
-<pre class="bb-code-block">A Wanted: Dreadtalon |QID|12091|N|From the Wanted Poster just outside the door.|
-</pre>
+`A Wanted: Dreadtalon |QID|12091|N|From the Wanted Poster just outside the door.|`
 
 Auto-Completion:
-* When a quest of the specified QID newly appears in the user's quest log.
+- When a quest of the specified [`|QID|`](#qid--quest-id) newly appears in the user's quest log.
+
+Notes:
+- [`|QID|`](#qid--quest-id) is required.
+- When paired with an `ELITE` tag, it changes the icon style.
+- There's also an `a` step for repeatable quest accepts.
+  - This is treated like a regular `A` step with one exception, when completed, the step is unchecked and becomes available again.
+  - This step requires filters to limit the scope due to the nature of its function.
 
 [[Back to top]](#top)
 
-### <a name="complete">C – Quest Complete</a>
-Use this when the player is completing a quest (or part of a quest)
+### <a name="complete">C - Quest Action</a>
+
+Use this when the player is completing a quest objective or doing a quest action.
+
 Example:
 
-<pre class="bb-code-block">C Blood Oath of the Horde |QID|11983|N|Talk to the Taunka'le Refugees.|
-</pre>
+`C Blood Oath of the Horde |QID|11983|N|Talk to the Taunka'le Refugees.|`
 
 Auto-Completion:
-* When the quest of the specified QID is marked (complete) in the user's quest log.
-Icon Modifications (Crossed sword replacement):
 
-*   Use a <a name="chat">|CHAT|</a> tag to give it a chat icon.
-*   Use a |H| tag to mark a step as something that needs picked up, giving it a hand icon.
-*   Use a |I| tag to mark a step as something that needs inspected or examined, giving it a spy glass icon.
-*   Use a |NC| tag to mark the step as non-combat, giving it a cog icon.
-*   Use a |QO| tag to make the step complete based on one (or more) specific quest objective(s) rather than all of them.
-	+ You can also use|QO| to track each requirement of an objective count.
-	+ For example:
-		- if you have a quest the requires you to destroy 3 towers that are always in the same position you can you use |QO|1<1| for the first, |QO|1<2 | for the 2nd and |QO|1<3| for the last.  
-If it shows you have 0/3 towers destroyed, you are saying, with |1<1| if Objective 1 is less than 1 (which is 0, and your progress is 0/3), likewise the final |1<3| you are saying if Objective 1 is less than 3 (your progress is 2/3 towers destroyed).
-	+ You can also track the status of a % done progress bar. 
-		- For example, |QO|1<42| will complete a step once it reaches 42%.
-*   Use a |V| tag to mark the step as an "enter vehicle" with a green curved arrow icon.
+- Completes when the quest with the specified `|QID|` is marked complete in the quest log.
+- If `|QO|` is present, the step completes when that objective is complete.
+
+Modifications:
+
+- [`|QO|`](#qo--quest-objective) can be used to track a specific quest objective rather than the whole quest.
+- [`|L|`](#l--loot) changes the icon to loot and can auto-complete when the item count is reached.
+- [`|CHAT|`](#chat--chat) changes the icon to gossip.
+- [`|H|`](#nc--non-combat-h---hand--i-inspect) changes the icon to a hand.
+- [`|I|`](#nc--non-combat-h---hand--i-inspect) changes the icon to inspect.
+- [`|NC|`](#nc--non-combat-h---hand--i-inspect) changes the icon to non-combat and indicates the step is an interact/examine action.
+- [`|V|`](#v--use-vehicle) changes the icon to vehicle-use.
+
+Notes:
+
+- `C` steps do not auto-complete on their own without a quest state or detectable tag.
+- Use `|QID|` and, when needed, `|QO|`, `|L|`, or one of these icon modifiers to make completion reliable.
 
 [[Back to top]](#top)
 
 ### <a name="turnin">T – Quest Turn-in</a>
 
-### <a name="supressturnin">t – Quest Turn-in (suppressible)</a>
-
-Use this every time you direct the player to turn in a step. FYI Be aware, abandoning the quest will also cause T steps to autocomplete, if that happens you need to manually un-check.
+Use this every time you direct the player to turn in a step.
 
 Example:
 
-<pre class="bb-code-block">T The Flesh-Bound Tome |QID|12057|N|Back at Agmar's Hammer.|
-t Test Your Strength|QID|29433|M|48.06,67.05|N|To Kerri Hicks.|
-</pre>
+`T The Flesh-Bound Tome |QID|12057|N|Back at Agmar's Hammer.|`
 
 Auto-Completion:
-*	When the quest of the specified QID disappears from the user's quest log or after viewing the completion page for the quest.
 
-Skipping:
-*	For a "T" step, if the completion criteria for the quest have not been met, the step will not be skipped. So use a C step if you need it done.
-*	For a "t" step, if the completion criteria for the quest have not been met, the step will be skipped. When it is completed, the "t" will step magically reappear.
+- Completes when the quest with the specified [`|QID|`](#qid--quest-id) disappears from the player's quest log.
+- It can also complete when the quest is marked complete internally by the turn-in dialog.
+
+Notes:
+
+- `|QID|` is required for T steps.
+- A `T` step becomes visible once the quest QID is in the log, even if the quest is not fully completed.
+- Use `t` when you want a suppressible turn-in step that can stay hidden until the quest is actually ready to turn in.
+- `t` is best placed as close to its corresponding `A` step as possible.
 
 [[Back to top]](#top)
 
 ### <a name="run">R – Run ; F – Fly ; b – Boat/Zeppelin ; H – Hearth ; P - Portal</a>
 
-These steps are all really variations on the same type – a location change.
+Use these travel steps when directing the player to move from one place to another.
 
-Hearth steps will automatically provide a use button with the hearthstone on it.
+- `R` is a run/ride step. Use it for normal travel to a zone or subzone by foot, mount, or ground movement.
+- `F` is a fly step. Use it when the player is taking a flightpath between flight points.
+- `b` is a boat/zeppelin step. Use it for water travel or zeppelin routes.
+- `H` is a hearth step. Use it when the player should use their hearthstone to return to their bind location.
+- `P` is a portal step. Use it for portals, teleports, or other instant-travel gateways.
 
 Example:
 
-<pre class="bb-code-block">H Warsong Hold |QID|11686|U|6948|
-</pre>
+`R Run to Goldshire |QID|12345|M|42.00,65.00|N|Follow the road to Goldshire.|`
 
 Auto-Completion:
-*	When the subzone or zone name matches the specified one.
+
+- These steps usually complete when the player reaches the target zone or subzone named in the step.
+- `F` steps complete when the player disembarks at the final destination and it matches the step title.
+  - Use [`|TZ|`](#tz--minimap-subzone) when the step title does not match the destination name.
+  - Some flight points use a different name in the map UI than the actual arrival location, so [`|TZ|`](#tz--minimap-subzone) helps the step auto-complete correctly.
+- `H` steps complete when the hearthstone is used to return to the specified location.
+  - If the hearthstone cannot be used, make the step title the destination city/subzone and use `|TZ|` for a more specific area name; the step will auto-complete if either value matches.
+- `P` steps complete when the player uses the portal or arrives at the destination.
 
 Modifications:
 
-*   Use a |CC| tag to make the step complete when the user reaches a coordinate, rather than a zone name.
-*   Use a |CS| tag to make the step complete when the user passes through a series of coordinates, rather than based on the zone name.
-*   also see [|TZ| alternate subzone name](#tzone)
+- Travel steps are often used with coordinates via [`|M|`](#m--mapping); when using coordinates add one of:
+  - [`|CC|`](#cc--coordinate-auto-complete) — coordinate auto-complete at the target coordinate.
+  - [`|CS|`](#cs--coordinate-auto-complete-in-sequence) — coordinate auto-complete in sequence.
+  - [`|CN|`](#cn--no-coordinate-auto-complete) — disable coordinate auto-complete so completion relies on name/zone matching.
+
+Notes:
+
+- These steps _**must**_ have at least one QID filter ([`|ACTIVE|`](#active--active-quest-id)/[`|AVAILABLE|`](#available--available-quest-id)/etc.) to limit their scope and not appear at the wrong time.
+- You can also use these travel steps in place of a `C` step to change the icon context. Use a [`|QO|`](#qo--quest-objective) tag to directly associate the step with the quest for auto-completion.
 
 [[Back to top]](#top)
 
 ### <a name="sethearth">h – Set Hearth</a>
 
-Instructs the user to set their hearthstone. Make sure to spell the town’s name exactly correctly, or it won’t auto complete correctly.
+Instructs the user to set their hearthstone.
 
 Example:
 
-<pre class="bb-code-block">h Warsong Hold |QID|11598|N|At the innkeeper.|
-</pre>
+`h Warsong Hold |QID|11598|N|At the innkeeper.|`
 
 Auto-Completion:
-*	Auto-completes on the message “TOWNNAME is now your home.” TOWNNAME is the name of the subzone showing on your minimap when you are standing at this location, sometimes this is the name of the inn or something else more specific than the actual town name
-*	A QID filter (ACTIVE/AVAILABLE/etc.) should be used with it to limit the scope of the step to that section of the guide.
+
+- Auto-completes when the hearthstone destination matches the step title.
+  - Spell the town/subzone name exactly as shown on the minimap at that location.
+  - Once the hearthstone is set, this step will auto-complete as long as the destination matches the step title, no matter where it is in the guide.
+    - A QID filter (`|ACTIVE|`/`|AVAILABLE|`/etc.) is required for this reason.
 
 [[Back to top]](#top)
 
 ### <a name="getfp">f – Get Flight Point</a>
 
-Instructs the user to get the flightpath. While convention suggests you use the subzone name as the step text, it's not required.
+Tells the player to discover this flightpoint by interacting with the NPC.
 
 Example:
 
-<pre class="bb-code-block">f Moa'ki Harbor|QID|11585|Z|Dragonblight|
-</pre>
+<pre class="bb-code-block">f Moa'ki Harbor|QID|11585|Z|Dragonblight|</pre>
 
 Auto-Completion:
-*	Auto-completes on the UI message "New flight point discovered". Does not require or use a subzone name.
+
+- Auto-completes on the UI message "New flight point discovered".
+  - Auto-completion is based solely on getting the chat message. Location has no bearing on it.
+- A QID filter (`|ACTIVE|`/`|AVAILABLE|`/etc.) should be used to limit the step’s scope so it does not reactivate later in the guide.
+
+Notes:
+
+- The flightpoint is discovered at the flightmaster, but it is only learned/registered when the Flight Map UI is opened after discovery.
 
 [[Back to top]](#top)
 
-### <a name="notetype">K – Kill ; U – Use ; B – Buy ; l - Loot ; L - Level ; N - Note</a>
+### <a name="notetype">K – Kill ; U – Use ; B – Buy ; l – Loot ; L – Level ; N – Note</a>
 
-None of these steps auto-complete on their own. They all behave exactly the same, and you should supply a tag to help them auto-complete if at all possible. Avoid the N type step as much as possible since it doesn't give the user any visual cue on what to do.
+Use these icon-alias steps to tell the player what to do while using the icon as context.
 
-Use steps **must** include a |U| tag to tell it what the item being used is.
+- Use `K` steps as an icon-alias to add kill context.
+  - It’s like a `C` step and only changes the icon/context.
+- Use `U` steps to tell the player to use an item or object.
+  - It must have a [`|U|xxxx|`](#u--use-item) tag.
+- Use `B` steps to tell the player to buy an item.
+  - It can use an `ITEM` tag to show an item button in the UI.
+  - If the step name is the item and no `|L|` loot tag is specified, it completes when that item is already in the player’s bags.
+- Use `l` steps as an icon-alias to tell the player to loot an item by adding context to the icon.
+  - It’s like a `C` step, except it’s not in the quest log yet and requires an `|L|` tag to give it real purpose.
+- Use `L` steps to tell the player to reach a target level.
+  - It must have a [`|LVL|`](#lvl--level) tag and completes when the player reaches the required level or XP threshold.
+- Use `N` steps to tell the player something important or provide information.
+  - It requires additional notation to tell the player how to proceed because it has no indication otherwise.
 
 Example:
 
-<pre class="bb-code-block">K Fjord Crows |QID|11227|L|33238 5|N|Until you have 5 Crow meat.|
-</pre>
+`U Open the Cookbook|QID|14037|L|46807|N|Open the cookbook to get at the recipes.|U|46810|`
+`N Dismount|AVAILABLE|10041|N|You can't be on your mount for the next quest.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|`
 
 Auto-Completion:
 
-*	IMPORTANT: This step has no auto-completion on it's own! You'll need to supply a tag to do that. Commonly used tags include |L| and |QO|. The above example uses a |L| tag. You can also effectively auto-complete with the use of an |ACTIVE| or |AVAILABLE| tag followed by a QID, note: -QID means when the quest is NOT active. For Note, Fly, or Run steps, using an ACTIVE tag instead of the QID will make sure that step is only active when that quest is active. Similarly, using an AVAILABLE when those steps lead you to an Accept step will complete them once the quest gets in your quest log. The only tricky thing is when an Run or Portal step is part of a quest and it involves a loading screen. Sometimes if you are lucky there is a QO tag that you may be able to use to auto-complete the step or using the zone name as the step name to complete on that basis.
+- `K`, `U`, `B`, `l`, and `L` steps usually auto-complete based on objective, item, or level conditions such as `|QO|`, `|L|`, or `|LVL|`.
+- `N` steps do not auto-complete on their own.
+  - A `QID` or a QID filter is required to assist with completion.
+
+Notes:
+
+- Use a QID filter ([`|ACTIVE|`](#active--active-quest-id)/[`|AVAILABLE|`](#available--available-quest-id)/etc.) so the step appears at the right time.
+- Use [`|QO|`](#qo--quest-objective) to tie the step to a specific quest objective if needed.
 
 [[Back to top]](#top)
 
 ### <a name="repair">r - Repair</a>
+Use this step for repair/restock instructions.
 
-This step will auto-complete when the player opens the vendor window from a NPC that can repair.
+Auto-Completion:
+- Auto-completes only when the player opens a merchant window and that NPC has the ability to repair.
+  - include a note telling the player they need to manually advance the step when they are done so the guide can continue.
 
 Example:
-
-<pre class="bb-code-block">
-r Sell Junk|ACTIVE|179|M|30.06,71.52|N|Sell your junk to Adlin Pridedrift.|
-</pre>
+    r Sell Junk|ACTIVE|179|M|30.06,71.52|N|Sell your junk to Adlin Pridedrift.|
+Notes:
+- Use QID or zone filters to limit the scope of the step.
 
 [[Back to top]](#top)
 
 ### <a name="commentstep">; - Comment Step</a>
 
-Use this to put a comment into the guide. Since the guide lines are in a LUA bracket quote pair, you can not use a LUA double hyphen (--) to comment out a line.
-
+Use this step to add a comment line to the guide.
+- The parser records the line, but the step has no effect in-game.
+- It is completed immediately and not shown as an actionable step.
 Example:
-
-<pre class="bb-code-block">; Begin Class specific training quests for Level 3
-A Steady Shot|QID|14007|M|60.26,77.54|N|From Bamm Megabomb.|Z|Kezan|C|Hunter|
-</pre>
-
-When the parser encounters a comment step, it records the line, but does nothing with it. Empty lines or lines of just whitespace are discarded. Use of comments by guide writers is encouraged, particularly when you do something clever or complicated. A ; after a step also starts a comment, but is discarded by the parser. Hence, the first type of comment is visible when viewing the guide step in game if debug mode is enabled, but the second is not.
+    ; This is a comment line in the guide
 
 [[Back to top]](#top)
 
-### <a name="treaurestep">$ - Treasure Step</a>
+### <a name="treasurestep">$ - Treasure Step</a>
+Use this step for treasure-related objectives.
+- Most treasure steps use hidden QIDs that won’t appear in the player’s quest log.
 
-Use this to register a quest tagged treasure in the game. Many treasures in the game have a flag quest behind them that is completed upon looting the treasure.
+Auto-Completion:
+- Completes only when the treasure is detected by the addon.
+- If `Enable Treasures` is turned off, non-rare treasure steps are completed automatically and skipped.
+- Rare treasure steps are handled by the normal rare-step rules.
 
 Example:
-
-<pre class="bb-code-block">$ Gurun|QID|34839|M|47.00,55.20|Z|Frostfire Ridge|ITEM|111955|N|And [money=120.00]|
-</pre>
-
-A QID is required for this type of step. The primary item should be indicated in the ITEM tag. Any secondary rewards should be in the note.
+    $ Treasure Chest|QID|34839|M|47.00,55.20|Z|Frostfire Ridge|ITEM|111955|N|And [money=120.00]|
 
 [[Back to top]](#top)
 
 ### <a name="trash">* - Trash Step</a>
+Use this step to delete an inventory item.
+- Requires a `U|xxxx|` tag for the item to be trashed.
+    - Shown only while the                                                                                                                                                                                                                                                                                                                       `|U|` item exists in the bags.
+    - Skipped if the item is not present.
 
-Use this to delete an item in your inventory. It requires a U tag. If the item is in your inventory, you will be prompted to get rid of the item. The step will auto complete if you delete the item or cancel the delete or if you never had the item in the first place.
+Auto-Completion:
+- Completes only when the trash dialog is closed.
+  - If the player accepts, the item is deleted and the step completes.
+  - If the player cancels, the step also completes.
 
 Example:
-
-<pre class="bb-code-block">* Bauble Dump|QID|6608|U|6529|N|If you got a Bauble, trash it.|
-</pre>
+    * Bauble Dump|QID|6608|N|If you got a Bauble, trash it.|U|6529|
 
 [[Back to top]](#top)
 
