@@ -93,13 +93,13 @@ Remember, if you have any specific questions about the addon's syntax, feel free
 
 To start with, I suggest working with a guide that has already been coded, rather than trying to start from scratch.
 
-### <a name="opening">Opening a File to Edit</a>
+## <a name="opening">Opening a File to Edit</a>
 
 I highly recommend the free program [Notepad++](http://notepad-plus.sourceforge.net/uk/site.htm), as do most addon authors - it's very powerful yet simple for beginners, with a very user-friendly interface.
 
 [[Back to top]](#top)
 
-### <a name="anatomy">Anatomy of a Guide File</a>
+## <a name="anatomy">Anatomy of a Guide File</a>
 
 <pre class="bb-code-block">local guide = WoWPro:RegisterGuide("LudoExpDaS","Achievements","Darkshore","Ludovicus", "Neutral")
 WoWPro:GuideLevels(guide,20,90)
@@ -116,7 +116,7 @@ In the example, where I say "INSERT GUIDE CODE HERE", you'll see many lines of c
 
 [[Back to top]](#top)
 
-### <a name="registration">Guide Registration Function</a>
+## <a name="registration">Guide Registration Function</a>
 
 The guide registration functions are what tells the addon the overall information about the guide. It contains several important parts, as follows:
 
@@ -153,7 +153,7 @@ The guide registration functions are what tells the addon the overall informatio
 
 [[Back to top]](#top)
 
-### <a name="description">Guide Registration Functions Descriptions</a>
+## <a name="description">Guide Registration Functions Descriptions</a>
 
 *   __WoWPro:GuideLevels(guide, start_level, end_level, mean_level)__\
 	This is Optional.\
@@ -215,7 +215,7 @@ The guide registration functions are what tells the addon the overall informatio
 
 [[Back to top]](#top)
 
-### <a name="code">The Guide Code</a>
+## <a name="code">The Guide Code</a>
 
 Finally, to the meat of the guide. Each line of code represents one step in the guide. You can have blank lines if you like to help break up the big block of code, but make sure they are COMPLETELY blank. A single space on an otherwise blank line can cause the guide to not load!
 
@@ -233,17 +233,17 @@ After the step text come the tags, and this is where most of the "coding" comes 
 
 * * *
 
-### <a name="accept">A - Quest Accept</a>
+## <a name="accept">A - Quest Accept</a>
 
 Use this every time you direct the player to accept a step.
 
 Example:
 `A Wanted: Dreadtalon |QID|12091|N|From the Wanted Poster just outside the door.|`
 
-Auto-Completion:
+**<u>Auto-Completion:</u>**
 - When a quest of the specified [`|QID|`](#qid--quest-id) newly appears in the user's quest log.
 
-Notes:
+**<u>Notes:</u>**
 - [`|QID|`](#qid--quest-id) is required.
 - When paired with an `ELITE` tag, it changes the icon style.
 - There's also an `a` step for repeatable quest accepts.
@@ -252,7 +252,7 @@ Notes:
 
 [[Back to top]](#top)
 
-### <a name="complete">C - Quest Action</a>
+## <a name="complete">C - Quest Action</a>
 
 Use this when the player is completing a quest objective or doing a quest action.
 
@@ -260,12 +260,12 @@ Example:
 
 `C Blood Oath of the Horde |QID|11983|N|Talk to the Taunka'le Refugees.|`
 
-Auto-Completion:
+**<u>Auto-Completion:</u>**
 
 - Completes when the quest with the specified `|QID|` is marked complete in the quest log.
 - If `|QO|` is present, the step completes when that objective is complete.
 
-Modifications:
+**<u>Modifications:</u>**
 
 - [`|QO|`](#qo--quest-objective) can be used to track a specific quest objective rather than the whole quest.
 - [`|L|`](#l--loot) changes the icon to loot and can auto-complete when the item count is reached.
@@ -275,14 +275,14 @@ Modifications:
 - [`|NC|`](#nc--non-combat-h---hand--i-inspect) changes the icon to non-combat and indicates the step is an interact/examine action.
 - [`|V|`](#v--use-vehicle) changes the icon to vehicle-use.
 
-Notes:
+**<u>Notes:</u>**
 
 - `C` steps do not auto-complete on their own without a quest state or detectable tag.
 - Use `|QID|` and, when needed, `|QO|`, `|L|`, or one of these icon modifiers to make completion reliable.
 
 [[Back to top]](#top)
 
-### <a name="turnin">T – Quest Turn-in</a>
+## <a name="turnin">T – Quest Turn-in</a>
 
 Use this every time you direct the player to turn in a step.
 
@@ -290,12 +290,12 @@ Example:
 
 `T The Flesh-Bound Tome |QID|12057|N|Back at Agmar's Hammer.|`
 
-Auto-Completion:
+**<u>Auto-Completion:</u>**
 
 - Completes when the quest with the specified [`|QID|`](#qid--quest-id) disappears from the player's quest log.
 - It can also complete when the quest is marked complete internally by the turn-in dialog.
 
-Notes:
+**<u>Notes:</u>**
 
 - `|QID|` is required for T steps.
 - A `T` step becomes visible once the quest QID is in the log, even if the quest is not fully completed.
@@ -304,7 +304,7 @@ Notes:
 
 [[Back to top]](#top)
 
-### <a name="run">R – Run ; F – Fly ; b – Boat/Zeppelin ; H – Hearth ; P - Portal</a>
+## <a name="run">R – Run ; F – Fly ; b – Boat/Zeppelin ; H – Hearth ; P - Portal</a>
 
 Use these travel steps when directing the player to move from one place to another.
 
@@ -318,7 +318,7 @@ Example:
 
 `R Run to Goldshire |QID|12345|M|42.00,65.00|N|Follow the road to Goldshire.|`
 
-Auto-Completion:
+**<u>Auto-Completion:</u>**
 
 - These steps usually complete when the player reaches the target zone or subzone named in the step.
 - `F` steps complete when the player disembarks at the final destination and it matches the step title.
@@ -328,21 +328,20 @@ Auto-Completion:
   - If the hearthstone cannot be used, make the step title the destination city/subzone and use `|TZ|` for a more specific area name; the step will auto-complete if either value matches.
 - `P` steps complete when the player uses the portal or arrives at the destination.
 
-Modifications:
+**<u>Modifications:</u>**
 
 - Travel steps are often used with coordinates via [`|M|`](#m--mapping); when using coordinates add one of:
   - [`|CC|`](#cc--coordinate-auto-complete) — coordinate auto-complete at the target coordinate.
   - [`|CS|`](#cs--coordinate-auto-complete-in-sequence) — coordinate auto-complete in sequence.
   - [`|CN|`](#cn--no-coordinate-auto-complete) — disable coordinate auto-complete so completion relies on name/zone matching.
 
-Notes:
-
+**<u>Notes:</u>**
 - These steps _**must**_ have at least one QID filter ([`|ACTIVE|`](#active--active-quest-id)/[`|AVAILABLE|`](#available--available-quest-id)/etc.) to limit their scope and not appear at the wrong time.
 - You can also use these travel steps in place of a `C` step to change the icon context. Use a [`|QO|`](#qo--quest-objective) tag to directly associate the step with the quest for auto-completion.
 
 [[Back to top]](#top)
 
-### <a name="sethearth">h – Set Hearth</a>
+## <a name="sethearth">h – Set Hearth</a>
 
 Instructs the user to set their hearthstone.
 
@@ -350,8 +349,7 @@ Example:
 
 `h Warsong Hold |QID|11598|N|At the innkeeper.|`
 
-Auto-Completion:
-
+**<u>Auto-Completion:</u>**
 - Auto-completes when the hearthstone destination matches the step title.
   - Spell the town/subzone name exactly as shown on the minimap at that location.
   - Once the hearthstone is set, this step will auto-complete as long as the destination matches the step title, no matter where it is in the guide.
@@ -359,7 +357,7 @@ Auto-Completion:
 
 [[Back to top]](#top)
 
-### <a name="getfp">f – Get Flight Point</a>
+## <a name="getfp">f – Get Flight Point</a>
 
 Tells the player to discover this flightpoint by interacting with the NPC.
 
@@ -367,19 +365,17 @@ Example:
 
 <pre class="bb-code-block">f Moa'ki Harbor|QID|11585|Z|Dragonblight|</pre>
 
-Auto-Completion:
-
+**<u>Auto-Completion:</u>**
 - Auto-completes on the UI message "New flight point discovered".
   - Auto-completion is based solely on getting the chat message. Location has no bearing on it.
 - A QID filter (`|ACTIVE|`/`|AVAILABLE|`/etc.) should be used to limit the step’s scope so it does not reactivate later in the guide.
 
-Notes:
-
+**<u>Notes:</u>**
 - The flightpoint is discovered at the flightmaster, but it is only learned/registered when the Flight Map UI is opened after discovery.
 
 [[Back to top]](#top)
 
-### <a name="notetype">K – Kill ; U – Use ; B – Buy ; l – Loot ; L – Level ; N – Note</a>
+## <a name="notetype">K – Kill ; U – Use ; B – Buy ; l – Loot ; L – Level ; N – Note</a>
 
 Use these icon-alias steps to tell the player what to do while using the icon as context.
 
@@ -402,48 +398,47 @@ Example:
 `U Open the Cookbook|QID|14037|L|46807|N|Open the cookbook to get at the recipes.|U|46810|`
 `N Dismount|AVAILABLE|10041|N|You can't be on your mount for the next quest.\n[color=FF0000]NOTE: [/color]Manually check this step off to continue.|`
 
-Auto-Completion:
-
+**<u>Auto-Completion:</u>**
 - `K`, `U`, `B`, `l`, and `L` steps usually auto-complete based on objective, item, or level conditions such as `|QO|`, `|L|`, or `|LVL|`.
 - `N` steps do not auto-complete on their own.
   - A `QID` or a QID filter is required to assist with completion.
 
-Notes:
-
+**<u>Notes:</u>**
 - Use a QID filter ([`|ACTIVE|`](#active--active-quest-id)/[`|AVAILABLE|`](#available--available-quest-id)/etc.) so the step appears at the right time.
 - Use [`|QO|`](#qo--quest-objective) to tie the step to a specific quest objective if needed.
 
 [[Back to top]](#top)
 
-### <a name="repair">r - Repair</a>
+## <a name="repair">r - Repair</a>
 Use this step for repair/restock instructions.
 
-Auto-Completion:
+**<u>Auto-Completion:</u>**
 - Auto-completes only when the player opens a merchant window and that NPC has the ability to repair.
   - include a note telling the player they need to manually advance the step when they are done so the guide can continue.
 
 Example:
     r Sell Junk|ACTIVE|179|M|30.06,71.52|N|Sell your junk to Adlin Pridedrift.|
-Notes:
+**<u>Notes:</u>**
 - Use QID or zone filters to limit the scope of the step.
 
 [[Back to top]](#top)
 
-### <a name="commentstep">; - Comment Step</a>
+## <a name="commentstep">; - Comment Step</a>
 
 Use this step to add a comment line to the guide.
 - The parser records the line, but the step has no effect in-game.
 - It is completed immediately and not shown as an actionable step.
-Example:
+
+Example:  
     ; This is a comment line in the guide
 
 [[Back to top]](#top)
 
-### <a name="treasurestep">$ - Treasure Step</a>
+## <a name="treasurestep">$ - Treasure Step</a>
 Use this step for treasure-related objectives.
 - Most treasure steps use hidden QIDs that won’t appear in the player’s quest log.
 
-Auto-Completion:
+**<u>Auto-Completion:</u>**
 - Completes only when the treasure is detected by the addon.
 - If `Enable Treasures` is turned off, non-rare treasure steps are completed automatically and skipped.
 - Rare treasure steps are handled by the normal rare-step rules.
@@ -453,13 +448,13 @@ Example:
 
 [[Back to top]](#top)
 
-### <a name="trash">* - Trash Step</a>
+## <a name="trash">* - Trash Step</a>
 Use this step to delete an inventory item.
 - Requires a `U|xxxx|` tag for the item to be trashed.
     - Shown only while the                                                                                                                                                                                                                                                                                                                       `|U|` item exists in the bags.
     - Skipped if the item is not present.
 
-Auto-Completion:
+**<u>Auto-Completion:</u>**
 - Completes only when the trash dialog is closed.
   - If the player accepts, the item is deleted and the step completes.
   - If the player cancels, the step also completes.
@@ -475,7 +470,7 @@ Example:
 
 * * *
 
-### <a name="qid">|QID|####| – Quest ID</a>
+## <a name="qid">|QID|####| – Quest ID</a>
 
 QID, ACTIVE or AVAILABLE tag is REQUIRED for every step.
 
@@ -486,12 +481,12 @@ Example:
 <pre class="bb-code-block">A Wanted: Dreadtalon |QID|12091|N|From the Wanted Poster just outside the door.|
 </pre>
 
-Auto-Completion:
+**<u>Auto-Completion:</u>**
 *	Regardless of what other tags the step has, if the addon detects that the QID quest has been turned in, this step will complete.
 
 [[Back to top]](#top)
 
-### <a name="active">|ACTIVE|####| – Active Quest ID</a>
+## <a name="active">|ACTIVE|####| – Active Quest ID</a>
 
 This tag will skip the step if the given quest is not active. I.e. you need to be on this quest, but not have completed it. This ID can be prepended with "-" sign to mean not active. You can have more than one QID here, separated by either _&_ for AND, or _^_ for OR.
 
@@ -502,7 +497,7 @@ Example:
 
 [[Back to top]](#top)
 
-### <a name="available">|AVAILABLE|####| – Available Quest ID</a>
+## <a name="available">|AVAILABLE|####| – Available Quest ID</a>
 
 This tag will skip the step if the given quest is not available. I.e. you need to not be on the quest or have completed it. You can have more than one QID here, separated by either _&_ for AND, or _^_ for OR.
 
@@ -513,7 +508,7 @@ Example:
 
 [[Back to top]](#top)
 
-### <a name="questgossip">|QG|Some text| – Quest Gossip</a>
+## <a name="questgossip">|QG|Some text| – Quest Gossip</a>
 
 This is used for quests where the NPC will ask you a question and then you need to supply an answer. In the Timeless Isle, for example, Senior Historian Evelyna has a trivia quiz. Here is am excerpt from the quiz
 
@@ -531,51 +526,60 @@ T A Timeless Question|QID|33211|M|65,50.6|N|To Senior Historian Evelyna.|
 
 When you are interacting with an NPC between the GOSSIP_OPEN/_CLOSED states, the addon samples the text and matches it against the text in the QG tag. The match is case insensitive. If it matches, the step is not skipped, if it does not match, the step is skipped. If we are not interacting with an NPC between the GOSSIP_OPEN/_CLOSED states, then the tag has no effect.
 
-Auto-Completion:
-
 [[Back to top]](#top)
 
-### <a name="questobjective">|QO|#| – Quest Objective</a>
+## <a name="questobjective">|QO|#| – Quest Objective</a>
 
-This is used for quests where you won’t be completing all objectives at the same time or when the objective locations are very specific and static.
+This is used for when a step should track one or more specific quest objectives instead of the whole quest. It lets the addon watch the exact objective number from the quest log, so the step completes only when that objective is finished.
 
-Please note that the addon is smart enough to know that when you use a QO tag, you want it to behave like a QO step, NOT a C step – so you can still use the C step type to get the nice icon for users to see. The quest tracker will only track the correct quest objective, and the step will auto-complete when that objective is complete. Remember also that you can change the step text to be something other than the quest name and it won't hurt anything!
+* QO|1| means “track objective 1.”
+* QO|2| means “track objective 2.”
+* QO|1;2| means “track objective 1 and objective 2 in the same step.”
 
-You can also list multiple quest objectives in one step, and the step will complete when all of them are complete. Just separate them with a semicolon ";".
+The addon is smart enough to treat a step with `QO` as an objective-tracking step no matter what the action is, and will auto-complete when the listed objective(s) complete.
 
-You must use a number instead of text. The number is the ordinal of the quest of objective. The addon will use the localized text to display the goal so people playing on non-English game clients will have a better idea of what to do. (Older guides for older content may use text instead of the ordinal number, but as Blizzard has changed how they display quest objectives, this usage should be discontinued.)
+If a step uses `QO|1|`, it is tied to that `QID` and that specific objective only.
+- The step completes when objective 1 is done, even if the other objectives on the same quest are still incomplete.
+If you want one step to complete only after two separate objectives are done, use `QO|1;2|`. 
+If you want two separate steps, each for its own objective, use `QO|1|` on one step and `QO|2|` on the other.
+- using `QO|1|` and `QO|2;3|` is also a possibility.
+- Example:<pre class="bb-code-block">C Containing the Threat|QID|9569|QO|4|M|41.6,29.8|Z|1950;Bloodmyst Isle|L|23863 5|N|Collect them from the small, red crystals.|S|
+C Containing the Threat|QID|9569|QO|2;3|M|41.6,29.8|Z|1950;Bloodmyst Isle|N|Kill Hellcallers and Shadowstalkers.|S|
+C Containing the Threat|QID|9569|QO|1|M|41.91,29.56|Z|1950;Bloodmyst Isle|N|Kill Zevrax at the monument in Axxarien.|</pre>
+- Combining `QO` with a QID filter (`ACTIVE`) on a travel (`F`/`R`) step will tie it directly to that specific objective.
+- Example:
+    R Investigate An'daroth|QID|9160|QO|2|M|37.42,16.42|Z|0095; Ghostlands|N|Investigate the area at An'daroth.|
+    - This step requires you travel to a location. This format changes the icon for context and auto-completes based upon completion of the QO; never to reset unless you drop the quest.
 
-Example:
+You can write the step text however you like; it doesn't have to match the quest name, and changing it will not break the tracking.
+It's preferred that you use the quest title on `C` steps, but not required. Use the `|N|` text to explain the exact action or location for the objective.
 
-<pre class="bb-code-block">C Watchtower Burned|QID|11285|QO|2|U|33472|N|Use torch on Winterskorn Watchtower.|
-C Bridge Burned|QID|11285|QO|3|U|33472|N|Use torch on Winterskorn Bridge.|
-C Dwelling Burned |QID|11285|QO|1|U|33472|N|Use torch on Winterskorn Dwelling.|
-C Barracks Burned |QID|11285|QO|4|U|33472|N|Use torch on Winterskorn Barracks.|
-</pre>
+**<u>Special Uses:</u>**  
+You can use|QO| to track each requirement of an objective count. 
+- For example if you have a quest the requires you to destroy 3 towers that are always in the same position you can you use:
+    - `QO|1>0|` for the first, `QO|1>1|` for the second and `QO|1>2|` for the last.
+    - That means the first step becomes true once objective 1 reaches 1, the second once it reaches 2, and the last once it reaches 3. So at 2/3 progress, QO|1>2| is still false and waiting completion.
+- Another example, these three lines still refer to the same quest objective:<pre class="bb-code-block">C Devil's in the Details|QID|84458|QO|1>0|M|30.35,38.24|Z|2366;The Wandering Isle|N|Check out the Bananas.|NC|
+C Devil's in the Details|QID|84458|QO|1>1|M|31.60,41.81|Z|2366;The Wandering Isle|N|Talk to the Morning Breeze Witness.|CHAT|
+C Devil's in the Details|QID|84458|QO|1>2|M|28.47,42.73|Z|2366;The Wandering Isle|N|Examine the patches of fur in the house.|H|</pre>
 
-You can also use|QO| to track each requirement of an objective count. For example if you have a quest the requires you to destroy 3 towers that are always in the same position you can you use |QO|1<1| for the first, |QO|1<2 | for the 2nd and |QO|1<3| for the last. If it shows you have 0/3 towers detstroyed you are saying, with |1<1| if Objective 1 is less than 1 (which is 0, and your progress is 0/3), likewise the final |1<3| you are saying if Objective 1 is less than 3 (your progress is 2/3 towers destroyed).
-
-Example:
-
-<pre class="bb-code-block">C Bursting the Bubble|QID|62225|M|60.85,63.39|Z|Icecrown|QO|1<1|N|Pick up a plague barrel and toss it in the cauldron.|
-C Bursting the Bubble|QID|62225|M|61.55,63.96|Z|Icecrown|QO|1<2|N|Pick up a plague barrel and toss it in the cauldron.|
-C Bursting the Bubble|QID|62225|M|62.25,63.37|Z|Icecrown|QO|1<3|N|Pick up a plague barrel and toss it in the cauldron.|
-</pre>
-
-You can also track the status of a % done progress bar, for example:
-
-<pre class="bb-code-block">
-C Tat Big Meanie|QID|84144|QO|2=25|M|62.1,51.7|Z|71; Tanaris|N|Redhair|EAB|
+You can track the status of a "% done progress bar"
+- Example:<pre class="bb-code-block">C Tat Big Meanie|QID|84144|QO|2=25|M|62.1,51.7|Z|71; Tanaris|N|Redhair|EAB|
 C Tat Big Meanie|QID|84144|QO|2=50|M|62.0,51.5|Z|71; Tanaris|N|Historic Tales|EAB|
 C Tat Big Meanie|QID|84144|QO|2=75|M|64.0,51.7|Z|71; Tanaris|N|Ratts|EAB|
-C Tat Big Meanie|QID|84144|QO|2=100|M|63.6,47.9|Z|71; Tanaris|N|Strange Torch|EAB|
-</pre>
+C Tat Big Meanie|QID|84144|QO|2=100|M|63.6,47.9|Z|71; Tanaris|N|Strange Torch|EAB|</pre>
 
-Auto-Completion:
-*	Auto-completes when the addon detects the the QO # or the exact QO text in the QID quest's leaderboard in the user's quest log. Spelling and capitalization is very crucial here! (As mentioned above, quest text only works with older content)
+**<u>Reminder:</u>**
+- always use numbers, not objective text, inside QO. The addon uses the quest log’s localized objective text for display, which works correctly for players on non-English clients. 
+    - Older guides may still use objective text, but that is locale dependant.
+
+**<u>Auto-Completion:</u>**
+- Auto-completes when the addon detects that the QO # (or the exact QO text in the QID quest's leaderboard - if you're going old school) in the user's quest log.
+    - Spelling and capitalization is very crucial here! (As mentioned above, quest text only works with older content)
+
 [[Back to top]](#top)
 
-### <a name="optional">|O| – Optional</a>
+## <a name="optional">|O| – Optional</a>
 
 This tag makes the step optional and will only show if the player has the quest in their quest log.
 
@@ -587,7 +591,7 @@ You can also use the [[|PRE| tag]](#pre) with it to only display the objective i
 
 [[Back to top]](#top)
 
-### <a name="pre">|PRE|####| – Prerequisite</a>
+## <a name="pre">|PRE|####| – Prerequisite</a>
 
 This is used in quest skipping logic, so please use it for every quest that has a prerequisite, optional or not! You only need to use this on Accept steps, the guide will extrapolate from there.
 
@@ -595,7 +599,7 @@ You don’t need to include previous steps in the chain with this tag, just the 
 
 [[Back to top]](#top)
 
-### <a name="loot">|L|####| – Loot</a>
+## <a name="loot">|L|####| – Loot</a>
 
 Used when you need to make sure the player has a specific item or amount of an item in their bags. Add the quantity after the item number with a space in between. If you only need one of an item, you do not need to specify a quantity.
 
@@ -608,7 +612,7 @@ If so, you need to use the a [[QO tag]](#questobjective) instead.
 
 [[Back to top]](#top)
 
-### <a name="use">|U|####| – Use</a>
+## <a name="use">|U|####| – Use</a>
 
 This will create a button for the item specified so you don’t have to dig through your bags to find it.
 
@@ -616,19 +620,19 @@ This will create a button for the item specified so you don’t have to dig thro
 
 [[Back to top]](#top)
 
-### <a name="classrace">|C|Priest,Mage,…| – Class |R|Orc,Troll,…| – Race</a>
+## <a name="classrace">|C|Priest,Mage,…| – Class |R|Orc,Troll,…| – Race</a>
 
 These will only show the step if you are playing the specified class/race. Use commas to separate entries to list more than one race or class.
 
 [[Back to top]](#top)
 
-### <a name="note">|N|…| – Note</a>
+## <a name="note">|N|…| – Note</a>
 
 A general note for the step to add additional information. Please try to limit these to one or two sentences.
 
 [[Back to top]](#top)
 
-### <a name="coord">|M|55.55,55.55| – Mapping</a>
+## <a name="coord">|M|55.55,55.55| – Mapping</a>
 
 List coordinates here. You can list multiple coordinates by separating them with semicolons ";". Make sure you list coordinates for every step! The addon CAN get coordinates from the in-game quest blobs, but we'd rather have our own coordinates listed.
 
@@ -636,7 +640,7 @@ If you have more than one coordinate, you need to specify one of the |CS|CC|CN| 
 
 [[Back to top]](#top)
 
-### <a name="zone">|Z|Zone Name| – Zone</a>
+## <a name="zone">|Z|Zone Name| – Zone</a>
 
 Use this tag if the step goes outside the zone for the guide. IMPORTANT – if you don’t use this tag and the coordinates are not in the guide’s title zone, they will show up WRONG.
 
@@ -646,7 +650,7 @@ also see [|TZ| alternate subzone name](#tzone)
 
 [[Back to top]](#top)
 
-### <a name="sticky">|S| – Sticky |US| – Un-Sticky</a>
+## <a name="sticky">|S| – Sticky |US| – Un-Sticky</a>
 
 These are for do-as-you-go steps. Use |S| on the do as you go message. Use |US| on a step with the same name when you want to have the user actually complete the step.
 
@@ -659,21 +663,21 @@ C Galgar's Cactus|QID|4402|N|Loot Cactus Apples from Cacti|US|M|44.7,57.7|
 
 In this example, the user is instructed to pick up cactus apples while killing vile familiars. Once they kill all the familiars they need, the stickied cactus apple step becomes a normal step.
 
-Auto-Completion:
+**<u>Auto-Completion:</u>**
 *	|S| tagged steps auto-complete when the corresponding |US| type step becomes active, so only one will be active at a time.
 
 [[Back to top]](#top)
 
-### <a name="nounsticky">|S!US| - Sticky without corresponding unsticky</a>
+## <a name="nounsticky">|S!US| - Sticky without corresponding unsticky</a>
 
 Use this tag when you want something to stay sticky indefinitely until completed, such as find a group for the Elite kills or collecting the tortollan scrolls that will take several hours to find.
 
-Auto-Completion:
+**<u>Auto-Completion:</u>**
 * |S!US| tagged steps auto-complete when the corresponding quest (or quest objective) is completed.
 
 [[Back to top]](#top)
 
-### <a name="item">|ITEM|######| – Item - followed by item number</a>
+## <a name="item">|ITEM|######| – Item - followed by item number</a>
 
 Use this tag to show an item related to the step. The icon (which can be moused over for details) and the item name will be prepended to the note text. (i.e. placed in front of the text that follows the |N|) Usually this would be the drop from the rare mob or treasure. This is a link, not a clickable "use" item. (for Use items use the |U| tag)
 
@@ -685,7 +689,7 @@ When using this tag, a corresponding L tag MUST be used.
  
 [[Back to top]](#top)
 
-### <a name="inzone">|IZ|Zone| – IZ - followed by zone name</a>
+## <a name="inzone">|IZ|Zone| – IZ - followed by zone name</a>
 
 Use this tag as a suppression tool when you want to show/hide a step based on their current location. It works with both zone and subzone names.
 For example, this tag can be used with floating stickies ([S!US](#nounsticky)) or C steps where the mobs are only found in a particular Zone or Sub-zone.
@@ -697,36 +701,35 @@ In this example, _|IZ|Boulderslide Cavern^Boulderslide Ravine|_, if either one o
 
 [[Back to top]](#top)
 
-### <a name="faction">|FACTION| – faction</a>
+## <a name="faction">|FACTION| – faction</a>
 
 Use this tag in Neutral guides when you want to restrict a step to a specific faction. |FACTION|Horde] will only show that Step to Horde Players and |FACTION|Alliance] will only show for Alliance players.
 
 [[Back to top]](#top)
 
-### <a name="level">|LVL| – Level</a>
+## <a name="level">|LVL| – Level</a>
 
 Use this tag to denote a step that requires a particular level. There is also a step type, L, to denote a step that completes once the user levels up.
 
-Auto-Completion:
+**<u>Auto-Completion:</u>**
 *	For L steps, completes when the user reaches the specified level.
-Step-Enabling:
+**<u>Step-Enabling:</u>**
 *	For non-L steps, enable the step if the user is at least the specified level.
-Alternate usage - Step - hiding:
+Alternate usage - Step hiding:
 * prepend the level with a minus "-" sign to cause the step to not display if the user is over the specified level. (|LVL|-109|)
 
 [[Back to top]](#top)
 
-### <a name="lead">|LEAD| – Lead In Quest</a>
+## <a name="lead">|LEAD| – Lead In Quest</a>
 
 Use for lead in or breadcrumb type quests, followed by the QID for the quest it leads to. This step will be checked off if the user has already completed the quest it leads up to or has the quest it leads up to active in their log.
 
-Auto-Completion:
-
+**<u>Auto-Completion:</u>**
 *	Completes when the user completes the specified QID quest (sort of like a second QID).
 
 [[Back to top]](#top)
 
-### <a name="target">|T| – Target</a>
+## <a name="target">|T| – Target</a>
 
 Follow by the name of the mob or NPC you want the user to be able to target.
 You can get Fancy and do an emote after the target as shown here.
@@ -736,7 +739,7 @@ You can get Fancy and do an emote after the target as shown here.
 
 [[Back to top]](#top)
 
-### <a name="profession">|P| – Profession</a>
+## <a name="profession">|P| – Profession</a>
 
 Two arguments are required: the name of the profession and its "number". There are three optional arguments that follow:
 
@@ -788,7 +791,7 @@ If this is an "M" step, any racial modifiers will be subtracted from the profess
 
 [[Back to top]](#top)
 
-### <a name="waycomplete">|CC| – Coordinate Auto-complete |CS| – Coordinate Auto-complete in Sequence |CN| – No Coordinate Auto-complete</a>
+## <a name="waycomplete">|CC| – Coordinate Auto-complete |CS| – Coordinate Auto-complete in Sequence |CN| – No Coordinate Auto-complete</a>
 
 Use either CC or CS in order to auto-complete an r/R/N step when the coordinate (or set of coordinates), given in the |M| tag, is reached. If you are using a set of coordinates, the |CS| tag will make the step auto-complete only when the player follows the coordinates in sequence, from the first to last (final) coordinate, and the |CC| tag will make it auto-complete when the player reaches the final coordinate, regardless of the previous ones.
 
@@ -803,12 +806,13 @@ Other step types will present the waypoints, but will not auto-complete when the
 
 [[Back to top]](#top)
 
-### <a name="rank">|RANK| – Rank</a>
+## <a name="rank">|RANK| – Rank</a>
+
 This tag should be used as much as possible from now on, and denotes how important a quest is. 1 is the most important and will NEVER be skipped. 3 is the least important. Vital quest chains with great XP and item rewards should be marked 1. Things that are neutral in rewards but which are convenient to do should be a 2. Things that take you out of your way and aren’t particularly rewarding should be marked a 3. Anything unmarked will be considered a 1. In general, a character with heirlooms and RAF should be able to get through the guide on a setting of 1, while a character with none of these bonuses and who doesn’t do instances or have rested would need a setting of 2. 3 is more for completionists trying to get as many quests done as possible.
 
 The only other note to this: If you use a rank tag, you must make sure all quests following that one in a chain must have the same rank or higher. We don’t want the user to be instructed to pick up a quest that he or she has not done the prerequisites for.
 
-More specific descriptions:
+**<u>More specific descriptions:</u>**
 
 |RANK|1|
 *	You don’t need to use it, it’s implied if no rank is listed. Never skipped no matter what setting. Use for quest chains that lead to the “final” quest in the zone. I’m not sure how the high level zones go, but for the mid level ones there is usually one quest that yields very high quality rewards and “finishes” the story for that zone. All quests leading up to and including this kind of a quest should be rank 1.
@@ -824,7 +828,8 @@ More specific descriptions:
 
 [[Back to top]](#top)
 
-### <a name="noncombat">|NC| – Non-Combat; |H| - Hand:  |I| Inspect</a>
+## <a name="noncombat">|NC| – Non-Combat; |H| - Hand:  |I| Inspect</a>
+
 Used with the C step, |H| changes the step icon to a hand
 Used with the C step, |I| changes the step icon to a spyglass
 Used with the C step, |NC| changes the step icon to a cog
@@ -832,25 +837,25 @@ All of these are to give a visual clue that the user needs to click on something
 
 [[Back to top]](#top)
 
-### <a name="notauto">|NA| – Not Automatic</a>
+## <a name="notauto">|NA| – Not Automatic</a>
 
 If a guide is marked as an auto-switching guide using WoWPro:GuideAutoSwitch(guide), this tag is used to make this particular quest as not triggering an auto-switch. This is used for things like dungeon quests or other quests that are going to hang around in your quest log for a long time and could result in many irritating offers to switch guides.
 
 [[Back to top]](#top)
 
-### <a name="chat">|CHAT| – Chat</a>
+## <a name="chat">|CHAT| – Chat</a>
 
 Used with the C step, this changes the icon to the Gossip icon, so you know you need to talk to someone.
 
 [[Back to top]](#top)
 
-### <a name="vehicle">|V| – Use vehicle</a>
+## <a name="vehicle">|V| – Use vehicle</a>
 
 Used with the C step, this changes the icon to the Mount Vehicle icon, so you know you need to click on the unit to mount a vehicle
 
 [[Back to top]](#top)
 
-### <a name="reputation">|REP| – Reputation</a>
+## <a name="reputation">|REP| – Reputation</a>
 
 Takes a set of two required arguments and up to two optional ones. Lets take an example:
 
@@ -879,7 +884,7 @@ A reputation range is separated by a '-' like neutral-exalted. If only one eleme
 
 [[Back to top]](#top)
 
-### <a name="dfren">|DFREN| - Dragonflight Renown
+## <a name="dfren">|DFREN| - Dragonflight Renown
 
 This is used to limit a step from being active based on the character's renown level with the major dragonflight factions.
 
@@ -898,7 +903,7 @@ DFREN|maruuk;2503;14| shows if you your maruuk is at or over 14
 
 [[Back to top]](#top)
 
-### <a name="achievement">|ACH| – Achievement</a>
+## <a name="achievement">|ACH| – Achievement</a>
 
 Takes a set of one required arguments and two optional ones. Lets take a few examples:
 
@@ -923,7 +928,7 @@ Takes a set of one required arguments and two optional ones. Lets take a few exa
 
 [[Back to top]](#top)
 
-### <a name="buff">|BUFF| – Unit Buff</a>
+## <a name="buff">|BUFF| – Unit Buff</a>
 
 [Sayge's Dark Fortune of Strength](http://www.wowhead.com/spell=23735)
 
@@ -932,11 +937,12 @@ Buffs, those things that appear at the top, like Sayge's Dark Fortune of Strengt
 <pre class="bb-code-block">N Sayge's Dark Fortunes|M|52.94,75.94|BUFF|23735^23736^23737^23738^23766^23767^23768^23769|N|Sayge offers different 2 hour buffs.  Pick one and elect to get a written fortune for a chance at a quest item! We pre-select based on your class.|
 </pre>
 
-IMPORTANT: Starting with 12.0.0 this tag will not be able to complete steps when inside an instance!
+**<u>IMPORTANT:</u>** 
+- Starting with 12.0.0 this tag will not be able to complete steps when inside an instance!
 
 [[Back to top]](#top)
 
-### <a name="pet">|PET| – Pet Detect</a>
+## <a name="pet">|PET| – Pet Detect</a>
 
 The PET tag takes one, two or three arguments, depending on what you are up to. The second and third arguments default to 3;false if not specified.
 
@@ -949,7 +955,7 @@ The PET tag takes one, two or three arguments, depending on what you are up to. 
 |PET|6031;1;true|
 *	In the three argument form, this tests to see if you have >= 1 of the indicated pet. A true value flips the sense of the test.
 
-### <a name="PET1_PET2_PET3__Pet_Selection">|PET1| |PET2| |PET3| – Pet Selection</a>
+## <a name="PET1_PET2_PET3__Pet_Selection">|PET1| |PET2| |PET3| – Pet Selection</a>
 
 The PET1, PET2 and PET3 tags takes up to four perimeters to select a pet that meets the given criteria.
 
@@ -960,10 +966,10 @@ The PET1, PET2 and PET3 tags takes up to four perimeters to select a pet that me
 *	The third argument indicates what abilities to put into which slots, 1 means select the first ability in that slot, 2 the second. 1+2+1 means select the first, second and first abilities in the first, second and third columns.
 
 |PET1|Leveling;;;|
-*	This will select a pet for levelling
+*	This will select a pet for leveling
 
 |PET1|Leveling;;;H>200C|
-*	This will select a pet for levelling that meets the selected attributes, in this case select a pet with more than 200 health with Critter attributes.
+*	This will select a pet for leveling that meets the selected attributes, in this case select a pet with more than 200 health with Critter attributes.
 
 The allowed values for the attributes are:
 
@@ -987,7 +993,8 @@ The first letter of each pet type is the modifier
 
 [[Back to top]](#top)
 
-### <a name="building">|BUILDING| – Building Detect</a>
+## <a name="building">|BUILDING| – Building Detect</a>
+
 The BUILDING tag takes two or more arguments, depending on what you are up to. The first argument is ignored and is used for documentation and second and following arguments are building numbers. You can find a list of building numbers for WoD at [http://wod.wowhead.com/buildings](http://wod.wowhead.com/buildings) . If you have none of the buildings specified, then the step is skipped. As a special bonus, if the step does not have a |M| tag, one for the building location will be added. The addon uses the building locations on your Garrison map, so it won't be perfect, but it is pretty good.
 
 |BUILDING|Lumberyard;40|
@@ -1004,18 +1011,17 @@ The BUILDING tag takes two or more arguments, depending on what you are up to. T
 
 [[Back to top]](#top)
 
-### <a name="recipe">|RECIPE| – Recipe Detect</a>
+## <a name="recipe">|RECIPE| – Recipe Detect</a>
 
-The RECIPE tag is used with tradeskills to detect if you have a recipe in your profession "book".
+The RECIPE tag is used with trade skills to detect if you have a recipe in your profession "book".
 
-Usage:
-B Recipe: Koi-Scented Stormray|M|71.61,48.87|P|Cooking;185|RECIPE|201503|L|133819|N|From Markus Hjolbruk.|
-
-This detects if you have the recipe (Koi Scented Stormray Spell ID: 201503) and if not to buy it. You should include the profession tag with skill level required. The number in the |L| tag is the item id of the recipe (133819) you buy and then click to learn it.
+**<u>Example:</u>**
+- B Recipe: Koi-Scented Stormray|M|71.61,48.87|P|Cooking;185|RECIPE|201503|L|133819|N|From Markus Hjolbruk.|
+    - This detects if you have the recipe (Koi Scented Stormray Spell ID: 201503) and if not to buy it. You should include the profession tag with skill level required. The number in the |L| tag is the item id of the recipe (133819) you buy and then click to learn it.
 
 [[Back to top]](#top)
 
-### <a name="fly">|FLY|XXX|</a>
+## <a name="fly">|FLY|XXX|</a>
 
 This tag allows a step to not be enabled (displayed) if the character can fly in the referenced content. This is useful for when run steps involve complicated maneuvers that can be avoided by flying above the obstruction.
 
@@ -1029,7 +1035,7 @@ This tag allows a step to not be enabled (displayed) if the character can fly in
 
 [[Back to top]](#top)
 
-### <a name="TAXI">|TAXI|flightpath name| - flight path detection </a>
+## <a name="TAXI">|TAXI|flightpath name| - flight path detection </a>
 
 a step with |TAXI|flightpath name| will only show if you have the flightpath specified. When you open the flightpath UI at a flightmaster, and hover over the flightpaths, the names have to match there.
 
@@ -1038,14 +1044,17 @@ A negative sign before the name i.e. |TAXI|-flightpath name| will negate the ste
 This is implicit in f/F steps, and would primarily be used in R steps to give directions on how to get to a flightpath for someone who didn't have it, 
 
 [[Back to top]](#top)
-### <a name="tzone">|TZ|Subzone Name| – minimap subzone</a>
+
+## <a name="tzone">|TZ|Subzone Name| – minimap subzone</a>
 
 Use this tag if the name for completion of a R, b, H, F step is for some reason other than what the step text is. Especially useful for you want a step to complete if they fly to a spot where the name at the flight master is NOT the same name as the minimap when they arrive, so you can have completion whether they fly from a flight path or travel there some other way.
 
 also see [R Run, etc](#run)
 
 [[Back to top]](#top)
-### <a name="spell">|SPELL|Spell NickName;Spell ID#; Flip| – detects spells in character's spellbook</a>
+
+## <a name="spell">|SPELL|Spell NickName;Spell ID#; Flip| – detects spells in character's spellbook</a>
+
 Use this tag to detect if a character has learned a spell or skill.
 
 *   Spell NickName: The name of the spell, for humans. Not used by the addon. (required)
@@ -1057,11 +1066,15 @@ Warning: not all spells are detectable by this method. Blizzard is not consisten
 This tests for Spells you can put on a button, essentially.
 
 [[Back to top]](#top)
-### <a name="nocache">|NOCACHE| - detects if a step is completed by QID vs checked off</a>
+
+## <a name="nocache">|NOCACHE| - detects if a step is completed by QID vs checked off</a>
+
 The NOCACHE tag is used for guides to not assume a quest is compete when reloaded.   I need to add code use the right check for A and T steps to use NOCACHE to control the query for quest completion and not to record as completed unless the API says it is completed.
 
 [[Back to top]](#top)
-### <a name="mid">|MID| - detects if mission has been started at the user's mission table</a>
+
+## <a name="mid">|MID| - detects if mission has been started at the user's mission table</a>
+
 The MID tag is used to detect if a Mission has been started, so the step can complete before the mission completes. 
 
 [[Back to top]](#top)
