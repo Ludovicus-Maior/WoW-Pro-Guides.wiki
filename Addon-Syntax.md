@@ -703,7 +703,7 @@ In this example, _|IZ|Boulderslide Cavern^Boulderslide Ravine|_, if either one o
 
 ## <a name="faction">|FACTION| – faction</a>
 
-Use this tag in Neutral guides when you want to restrict a step to a specific faction. |FACTION|Horde] will only show that Step to Horde Players and |FACTION|Alliance] will only show for Alliance players.
+Use this tag in Neutral guides when you want to restrict a step to a specific faction. |FACTION|Horde| will only show that Step to Horde Players and |FACTION|Alliance| will only show for Alliance players.
 
 [[Back to top]](#top)
 
